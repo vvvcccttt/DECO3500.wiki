@@ -4,6 +4,6 @@ Team members: Jiawen Li(IT) ,Wei Liu(Com/IT),He Zong(IT),Weiduo Lin（IT）,Yao 
 
 
 # Outline
-![](https://github.com/UQdeco3500/Team16_/blob/main/Outline.jpg)
+![]()
 
 ## Connect to our content ##
