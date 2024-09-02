@@ -24,7 +24,8 @@ Our target audience includes family groups of all ages, such as newlyweds, famil
 ## Research Papers
 
 ## Existing Solutions
-### Advantages ### Disadvantages
+### Advantages 
+### Disadvantages
 ### Solutions
 
 ## Potential Solutions
