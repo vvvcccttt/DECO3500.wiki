@@ -3,6 +3,10 @@
 ## Week4
 ## Week5
 ## Week6
+1. reate and compete our presentation slides
+2. Integrat our presentation scripts
+3. Submit and ensure our presentation slides & scripts focus on the right points
+4. Incorporate the info of each team members and and finalize the Team charter
 ## Week7
 1. Discuss our 4a. Design Prototype: Stand-up assignment and edit WIKI pages
 2. Have an on campus meeting on Tuesday night (Meeting log see Appendix-B)
