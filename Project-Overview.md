@@ -10,3 +10,11 @@ Our project aims to address the following issue: the planning of family road tri
 Our target audience includes family groups of all ages, such as newlyweds, families with young children, multi-generational families, and those who love camping. The system is designed to ensure that every type of family can enjoy a tailored and satisfying road trip experience.
 
 ### User Stories
+
+## Research Methods
+
+## Research Papers
+
+## Existing Solutions
+
+## Potential Solutions
