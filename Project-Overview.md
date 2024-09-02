@@ -6,6 +6,11 @@ Team members: Jiawen Li(IT) ,Wei Liu(Com/IT),He Zong(IT),Weiduo Lin（IT）,Yao 
 # Project Outline
 Our project aims to address the following issue: the planning of family road trips differs significantly from that of both self-guided and group tours. This is due to the diverse range of individual preferences within a family, which makes it challenging to develop a concrete plan that accommodates the travel preferences of all family members
 
+## Prototypes
+### Prototype version 1
+### Prototype version 2
+### Prototype version 3
+
 ## Target audience
 Our target audience includes family groups of all ages, such as newlyweds, families with young children, multi-generational families, and those who love camping. The system is designed to ensure that every type of family can enjoy a tailored and satisfying road trip experience.
 
