@@ -19,7 +19,8 @@ Our target audience includes family groups of all ages, such as newlyweds, famil
 ## Research Methods
 
 ### Interviews
-Interview funding: When we first designed the software, we wanted to use AI calculations to rank multiple user needs in order of priority, but through interviews, we realized that in a family, users may prefer that everyone's ideas be taken into account, and that our design should not be about determining which need is more important, but about how to make a plan that can consolidate multiple, different needs in a single plan 
+Interview funding:(1) When we first designed the software, we wanted to use AI calculations to rank multiple user needs in order of priority, but through interviews, we realized that in a family, users may prefer that everyone's ideas be taken into account, and that our design should not be about determining which need is more important, but about how to make a plan that can consolidate multiple, different needs in a single plan.
+(2)
      Most of the existing software on the market in recommending attractions will give priority to recommending popular attractions, we want to design a more personalized recommendation according to the user's needs to recommend rather than blindly recommend, for example, some families want their trip more casual and relaxed, some families want to go to the cost-effective some of the attractions of the tour.
 
 ### Observations
