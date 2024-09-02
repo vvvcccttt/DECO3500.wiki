@@ -13,6 +13,9 @@ Our target audience includes family groups of all ages, such as newlyweds, famil
 
 ## Research Methods
 
+### Interviews
+### Observations
+
 ## Research Papers
 
 ## Existing Solutions
