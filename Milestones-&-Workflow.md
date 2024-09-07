@@ -1,7 +1,10 @@
 # Milestones
 # Workflow
 ## Week4
+1. Form a team, let all the people know each other and have a understanding of each other's advantages
+2. 
 ## Week5
+
 ## Week6
 1. reate and compete our presentation slides
 2. Integrat our presentation scripts
