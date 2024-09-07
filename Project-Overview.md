@@ -41,27 +41,18 @@ From Tommy’s interview, "…Also, to balance everyone’s ideas is difficult. 
 From Isabelle’s interview, "…If we vote, uh, we don’t need to talk so much. Like, we can just choose and see the result. If everyone sees that most people like one thing, then… it’s decided." The app may need to provide a voting feature to help family members make decisions through voting when there are different opinions.
 
 Based on the collected information, we have identified 11 different features:
-*Personalized route planning
+- Personalized route planning
+- Budget management and control
+- Real-time road conditions and flexible adjustments
+- Multi-language support and communication tools
+- Visual decision support
+- Child-friendly features
+- Simple and easy-to-use interface
+- Comprehensive attractions and dining recommendations
+- Built-in navigation and safety reminders
+- Priority sorting among family members
+- Voting feature for route changes during the trip
 
-Budget management and control
-
-Real-time road conditions and flexible adjustments
-
-Multi-language support and communication tools
-
-Visual decision support
-
-Child-friendly features
-
-Simple and easy-to-use interface
-
-Comprehensive attractions and dining recommendations
-
-Built-in navigation and safety reminders
-
-Priority sorting among family members
-
-Voting feature for route changes during the trip
 
 
 ### Observations
