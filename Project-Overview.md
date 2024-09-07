@@ -42,7 +42,7 @@ From Isabelle’s interview, "…If we vote, uh, we don’t need to talk so much
 
 Based on the collected information, we have identified 11 different features:
 
-Personalized route planning
+-Personalized route planning
 
 Budget management and control
 
