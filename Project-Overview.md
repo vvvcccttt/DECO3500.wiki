@@ -41,6 +41,8 @@ Evaluations
 ![74460c68c87c1129e712432c3c4fad0](https://github.com/user-attachments/assets/64402a90-0945-41fe-90f5-57241eeb6693)
 
 ### Low-field prototype version 2
+
+![pro2](https://github.com/user-attachments/assets/bd8e6fa2-61bf-44ab-89bd-b07c1c21eb6f)
 ### Medium-field prototype
 
 ### high-field prototype
