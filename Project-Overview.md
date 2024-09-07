@@ -23,8 +23,12 @@ Evaluations
 ### A/B test
 Evaluations
 ### Probes
+Overall, through the analysis of the travel locations marked by different families, we can gain insight into varying preferences and patterns in family road trips. Some families tend to plan medium to long-distance trips, exploring more natural landscapes. Others prefer relaxed short-distance trips, focusing on local nature and leisure spots. Some families also place a higher emphasis on vacation experiences and eco-tourism.
 
+In terms of prototype design and iteration, several useful insights have been gained.
 
+Route Planning: The prototype can include flexible short- and long-distance route planning features, covering facilities like gas stations, restaurants, and other services that provide travel convenience and logistical support.
+Personalized Recommendations and Diverse Needs: Based on the user’s interests and needs, the prototype can offer personalized location recommendations, such as natural landscapes, family entertainment, or adult leisure activities, ensuring that the varying needs of different family members are met.
 
 ![First Person](https://github.com/user-attachments/assets/c150201c-64eb-4bce-be85-cf52a6119607)
 The primary travel locations marked by the family are mainly situated in Brisbane, with a particular focus on natural areas and well-known attractions, such as Kangaroo Point and South Bank Parklands. This indicates that the family’s travel planning leans toward leisure areas near the city and natural scenery. These travel destinations are mostly suitable for family members to participate together (for instance, the Lone Pine Koala Sanctuary demonstrates an interest in wildlife, making it an ideal travel activity for families and children) and are suited for relaxed activities that do not require intense physical exertion. The marking of Shell gas stations suggests that the family values the convenience of facilities and transportation in the travel area. The distribution of locations shows that the travel range is relatively short, possibly due to limited time for self-driving trips, leading the family to prefer local short-distance trips.
