@@ -41,6 +41,7 @@ From Tommy’s interview, "…Also, to balance everyone’s ideas is difficult. 
 From Isabelle’s interview, "…If we vote, uh, we don’t need to talk so much. Like, we can just choose and see the result. If everyone sees that most people like one thing, then… it’s decided." The app may need to provide a voting feature to help family members make decisions through voting when there are different opinions.
 
 Based on the collected information, we have identified 11 different features:
+
 Personalized route planning
 
 Budget management and control
