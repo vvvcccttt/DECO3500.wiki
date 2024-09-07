@@ -42,16 +42,27 @@ From Isabelle’s interview, "…If we vote, uh, we don’t need to talk so much
 
 Based on the collected information, we have identified 11 different features:
 Personalized route planning
+
 Budget management and control
+
 Real-time road conditions and flexible adjustments
+
 Multi-language support and communication tools
+
 Visual decision support
+
 Child-friendly features
+
 Simple and easy-to-use interface
+
 Comprehensive attractions and dining recommendations
+
 Built-in navigation and safety reminders
+
 Priority sorting among family members
+
 Voting feature for route changes during the trip
+
 
 ### Observations
 Evaluations
