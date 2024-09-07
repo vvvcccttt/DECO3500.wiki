@@ -37,11 +37,11 @@ Evaluations
 ## Potential Solutions
 
 ## Prototypes
-### Low-field prototype
+### Low-field prototype version 1
 <img width="872" alt="pro1" src="https://github.com/user-attachments/assets/7f3c1e92-6339-4173-be84-654b126d69fc">
-
-### Medium-field prototype
+### Low-field prototype version 2
 ![pro2](https://github.com/user-attachments/assets/683d349d-8a03-46bb-af68-3d0a31448c18)
+### Medium-field prototype
 
 ### high-field prototype
 
