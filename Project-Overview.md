@@ -18,6 +18,41 @@ Mike is a student in his twenties from Australia, and his family goes on road tr
 Interview funding:(1) When we first designed the software, we wanted to use AI calculations to rank multiple user needs in order of priority, but through interviews, we realized that in a family, users may prefer that everyone's ideas be taken into account, and that our design should not be about determining which need is more important, but about how to make a plan that can consolidate multiple, different needs in a single plan.
 (2)Most of the existing software on the market in recommending attractions will give priority to recommending popular attractions, we want to design a more personalized recommendation according to the user's needs to recommend rather than blindly recommend, for example, some families want their trip more casual and relaxed, some families want to go to the cost-effective some of the attractions of the tour.
 
+Based on Tommy’s interview, "If the app can put all this in one plan, that would be good. Because then we all get something, and maybe my parents won’t only do city things." The app needs to provide personalized route planning based on the different needs of family members. For example, parents may prefer natural landscapes and affordable dining and accommodations, while children may be more interested in entertainment facilities like amusement parks or zoos. The app could automatically generate a balanced itinerary that meets the needs of all family members based on these preferences.
+
+From Danny’s interview, "…If we could set a total budget, then the app could recommend accommodation and activities that fit within those limits while still making sure everyone’s needs are met. …" The app should offer budget control features, allowing users to set a total budget and recommend suitable accommodations, dining, and activities within the budget, ensuring needs are met without overspending.
+
+From Yun Zhou’s interview, "…real-time updated road condition information is also important, as we often need to adjust the route en route.…" In a road trip, users may encounter traffic jams or other unforeseen events. The app needs to provide real-time road condition updates to help users avoid congested or dangerous areas. Additionally, the app should allow flexible itinerary adjustments so users can modify routes or reschedule activities based on real-time conditions.
+
+From Tommy’s interview, "…My parents… they don’t understand English well, so if there is something that helps, uh, translate, it is good. Or if I can write in Chinese, and the app understands?…" Since some family members may have different levels of language proficiency, the app needs to offer multi-language support, especially with a Chinese interface or automatic translation, so that all family members can use it easily.
+
+From Tommy’s interview, "…for decisions, maybe it can help us choose by showing pictures. My mum likes to see pictures more than read, so if the app can show places with good photos, it will help her to decide easier." and Isabelle’s interview, "…If the app can show video for kids, I think she will choose faster.…" Many family members prefer to make decisions through images or videos, especially in cases where there is a language barrier or a large amount of information. The app should provide rich images and concise text descriptions to help users make decisions quickly.
+
+From Isabelle’s interview, "…My sister, she watches videos on YouTube to see where she wants to go.…" For families with children, the app should offer child-friendly recommendations, such as fun attractions and activities. Additionally, the app should provide child-friendly images or videos to help children participate in the decision-making process.
+
+From Isabelle’s interview, "…the hardest part is, uh, keeping it simple. My family doesn’t like too many options. We want it easy to use, like just show what we need and nothing extra.…" The interviewee emphasized the importance of simplicity. The app’s interface should be simple and clear, avoiding too many options and complex operations to improve user experience and make it easy for family members of all ages to use.
+
+From Na Ma’s interview, "…The most valued factors in our family are the scenery and dining options along the way. My father pays special attention to food, he likes to try the local special food,…" and Hui Liao’s interview, "…We usually consider traffic conditions, travel time, and the attractions along the way.…" The app should combine recommendations for attractions and dining, especially those that offer scenic views, affordability, and family-friendly options. By integrating various needs, the app can provide an all-in-one travel solution for family members.
+
+From Danny’s interview, "…Maybe even throw in some flexibility — you know, like, suggest some backup plans in case the weather turns bad or something." and Zheyu Wu’s interview, "…The weather, whether the destination has parking, and if it’s a long trip, I make sure to have extra fuel.…" The app needs to integrate navigation functions and provide safety reminders during the road trip, such as real-time weather forecasts and road condition updates, to ensure smooth travel. For long trips, the app should also recommend rest stops or gas stations.
+
+From Tommy’s interview, "…Also, to balance everyone’s ideas is difficult. … The app needs to find a way that, um, helps us all, but not make anyone feel, uh, unhappy or left out." and Isabelle’s interview, "…It’s difficult because we need to make her enjoy first, then think about us." The app may need to prioritize satisfying certain members’ needs when offering plans, distinguishing the priority of different demands to meet the needs of all members as much as possible.
+
+From Isabelle’s interview, "…If we vote, uh, we don’t need to talk so much. Like, we can just choose and see the result. If everyone sees that most people like one thing, then… it’s decided." The app may need to provide a voting feature to help family members make decisions through voting when there are different opinions.
+
+Based on the collected information, we have identified 11 different features:
+Personalized route planning
+Budget management and control
+Real-time road conditions and flexible adjustments
+Multi-language support and communication tools
+Visual decision support
+Child-friendly features
+Simple and easy-to-use interface
+Comprehensive attractions and dining recommendations
+Built-in navigation and safety reminders
+Priority sorting among family members
+Voting feature for route changes during the trip
+
 ### Observations
 Evaluations
 ### A/B test
