@@ -27,7 +27,9 @@ Evaluations
 
 
 ![First Person](https://github.com/user-attachments/assets/c150201c-64eb-4bce-be85-cf52a6119607)
+The primary travel locations marked by the family are mainly situated in Brisbane, with a particular focus on natural areas and well-known attractions, such as Kangaroo Point and South Bank Parklands. This indicates that the family’s travel planning leans toward leisure areas near the city and natural scenery. These travel destinations are mostly suitable for family members to participate together (for instance, the Lone Pine Koala Sanctuary demonstrates an interest in wildlife, making it an ideal travel activity for families and children) and are suited for relaxed activities that do not require intense physical exertion. The marking of Shell gas stations suggests that the family values the convenience of facilities and transportation in the travel area. The distribution of locations shows that the travel range is relatively short, possibly due to limited time for self-driving trips, leading the family to prefer local short-distance trips.
 
+Design insights: In future iterations, the group’s project could incorporate a local tourism recommendation feature, especially one that aggregates various natural attractions and family-friendly activities in the area, along with nearby convenience facility recommendations (such as gas stations or parking lots near tourist spots). This would assist users in efficiently planning short-distance trips.
 
 ![Second Person](https://github.com/user-attachments/assets/d40826a1-70ec-4094-baea-b44fc736a8ea)
 
