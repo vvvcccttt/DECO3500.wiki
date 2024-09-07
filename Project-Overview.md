@@ -38,7 +38,8 @@ Evaluations
 
 ## Prototypes
 ### Low-field prototype version 1
-<img width="872" alt="pro1" src="https://github.com/user-attachments/assets/7f3c1e92-6339-4173-be84-654b126d69fc">
+![74460c68c87c1129e712432c3c4fad0](https://github.com/user-attachments/assets/64402a90-0945-41fe-90f5-57241eeb6693)
+
 ### Low-field prototype version 2
 ### Medium-field prototype
 
