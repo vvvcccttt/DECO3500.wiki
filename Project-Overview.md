@@ -39,7 +39,9 @@ Design insights: In future iterations of the prototype, attention could be given
 
 
 ![Third Person](https://github.com/user-attachments/assets/2ee19d2a-e2ff-445d-83d3-2ffe83a8f5a1)
+The third recorded family shows a strong interest in nature reserves and wildlife attractions, such as Billabong Zoo, Solitary Islands Marine Park, Koala Hospital Track, and Worimi Conservation Lands. Their travel destinations also focus on several beaches and resorts, indicating their emphasis on seaside relaxation and a preference for a blend of comfort and nature.
 
+Design insights: The family has marked locations ranging from cities to nature reserves and resorts, which suggests diverse travel needs. Therefore, the functionality of our project should include flexible customizable route options to accommodate their varied interests, from urban areas to natural reserves.
 ## Research Papers
 (3)https://dl.acm.org/doi/10.1145/2536714.2536722
 (4)https://dl.acm.org/doi/10.1145/3631967
