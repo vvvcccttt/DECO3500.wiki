@@ -28,6 +28,7 @@ Overall, through the analysis of the travel locations marked by different famili
 In terms of prototype design and iteration, several useful insights have been gained.
 
 Route Planning: The prototype can include flexible short- and long-distance route planning features, covering facilities like gas stations, restaurants, and other services that provide travel convenience and logistical support.
+
 Personalized Recommendations and Diverse Needs: Based on the user’s interests and needs, the prototype can offer personalized location recommendations, such as natural landscapes, family entertainment, or adult leisure activities, ensuring that the varying needs of different family members are met.
 
 ![First Person](https://github.com/user-attachments/assets/c150201c-64eb-4bce-be85-cf52a6119607)
