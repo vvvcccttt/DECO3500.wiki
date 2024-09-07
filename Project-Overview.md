@@ -23,6 +23,8 @@ Evaluations
 ### A/B test
 Evaluations
 ### Probes
+This overlaps to some extent with the conclusions we derived from the interviews, but still provides some useful insights.
+
 Overall, through the analysis of the travel locations marked by different families, we can gain insight into varying preferences and patterns in family road trips. Some families tend to plan medium to long-distance trips, exploring more natural landscapes. Others prefer relaxed short-distance trips, focusing on local nature and leisure spots. Some families also place a higher emphasis on vacation experiences and eco-tourism.
 
 In terms of prototype design and iteration, several useful insights have been gained.
