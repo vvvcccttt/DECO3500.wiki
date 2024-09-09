@@ -59,6 +59,19 @@ Based on the collected information, we have identified 11 different features:
 
 
 ### Observations
+Observation:
+1.Families have diverse needs and preferences, and it is crucial for the app to consolidate these into a single, cohesive plan. This requires a balance between individual family member preferences and collective needs.
+2.Users prefer personalized recommendations tailored to their specific needs rather than generic, popular attractions. The app should prioritize user-specific preferences over popularity.
+3.Families value budget-friendly options and want the app to help them manage expenses by recommending suitable accommodations, dining, and activities within their set budget.
+4. Real-time updates on road conditions, traffic, and weather are essential for users to make informed decisions and adjust their itineraries as needed. The app should provide this information and allow for flexible itinerary changes.
+5. The app should offer multi-language support to ensure all family members can use it easily.
+6.Many family tourist prefer to make decisions based on images and videos. The app should provide rich visual content to facilitate quick and informed decision-making.
+7.For families with children, the app should offer child-friendly recommendations and content to engage  them during the decision-making process.
+8.Emphasize the importance of a simple and easy-to-use interface. The app should avoid complexity and provide only essential options to improve the user experience.
+9.The app should combine recommendations for attractions, dining, and scenic views, ensuring affordability and family-friendliness.
+10.The app should be able to prioritize certain family members' special needs and provide a voting feature to help family resolve differences in opinions and make collective decisions.
+11. Integrated navigation functions and safety reminders, such as real-time weather forecasts and road condition updates, are crucial for ensuring smooth and safe travel. The app should also recommend rest stops and gas stations for long trips.
+
 Evaluations
 ### A/B test
 Evaluations
@@ -87,10 +100,25 @@ Design insights: In future iterations of the prototype, attention could be given
 The third recorded family shows a strong interest in nature reserves and wildlife attractions, such as Billabong Zoo, Solitary Islands Marine Park, Koala Hospital Track, and Worimi Conservation Lands. Their travel destinations also focus on several beaches and resorts, indicating their emphasis on seaside relaxation and a preference for a blend of comfort and nature.
 
 Design insights: The family has marked locations ranging from cities to nature reserves and resorts, which suggests diverse travel needs. Therefore, the functionality of our project should include flexible customizable route options to accommodate their varied interests, from urban areas to natural reserves.
+
 ## Research Papers
 (3)https://dl.acm.org/doi/10.1145/2536714.2536722
 (4)https://dl.acm.org/doi/10.1145/3631967
 (4)https://dl.acm.org/doi/10.1145/3640544.3645220
+
+9.Reference: Gollapudi, S., Kollias, K., & Panigrahi, D. (2022). The pit stop problem: How to plan your next road trip. Proceedings of the 30th International Conference on Advances in Geographic Information Systems, 1–9. https://doi.org/10.1145/3557915.3560982
+Abstract: Many online trip planning and navigation software need to routinely solve the problem of deciding where to take stops during a journey for various services such as refueling (or EV charging), rest stops, food, etc. The goal is to minimize the overhead of these stops while ensuring that the traveller is not starved of any essential resource (such as fuel, rest, or food) during the journey. In this paper, we formally model this problem and call it the pit stop problem. We design algorithms for this problem under various settings: single vs multiple types of stops, and offline vs online optimization (i.e., in advance of or during the trip). Our algorithms achieve provable guarantees in terms of approximating the optimal solution. We then extensively evaluate our algorithms on real world data and demonstrate that they significantly outperform baseline solutions.
+Implication: 
+
+Reference: Dao, M.-S., & Zettsu, K. (2024). Near-Miss Accident Prediction on the Edge: A Real-Time System for Safer Driving. Proceedings of the 2024 International Conference on Multimedia Retrieval, 1165–1169. https://doi.org/10.1145/3652583.3657623
+Abstract: This paper presents an innovative approach to predicting near-miss accidents, vital for proactive accident prevention. Leveraging dashcam footage and weather sensor data, our model integrates camera calibration, collision point prediction, heuristic knowledge, and analysis of near-miss accident patterns. We propose a comprehensive method to detect and predict potential collisions within the ego-vehicle's safe zone, utilizing a combination of machine learning techniques including DeepHough, YOLOv8, and LSTM. Furthermore, we introduce heuristic rules to handle sudden changes in object behavior and enhance object detection accuracy under challenging conditions like low visibility. Our approach identifies common near-miss accident patterns and achieves a prediction accuracy of 96.01% with support from hard brake detection. Comparative analysis demonstrates the superior performance of our method against existing benchmarks. Moreover, our lightweight model is designed for deployment on edge clients, ensuring real-time assistance to drivers. Collaboratively developed with government and industry stakeholders, our approach contributes to creating cost-effective smart driving assistance systems with wide-ranging applications in traffic safety and accident analysis.
+
+Implication: 
+
+10.
+Reference: Mao, X., Zhuang, S., Koopman, B., & Zuccon, G. (2024). Dense Retrieval with Continuous Explicit Feedback for Systematic Review Screening Prioritisation. Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval, 2357–2362. https://doi.org/10.1145/3626772.3657921
+Abstract: The goal of screening prioritization in systematic reviews is to identify relevant documents with high recall and rank them in early positions for review. This saves reviewing effort if paired with a stopping criterion and speeds up review completion if performed alongside downstream tasks. Recent studies have shown that neural models have good potential in this task, but their time-consuming fine-tuning and inference discourage their widespread use for screening prioritization. In this paper, we propose an alternative approach that still relies on neural models but leverages dense representations and relevance feedback to enhance screening prioritization without the need for costly model fine-tuning and inference. This method exploits continuous relevance feedback from reviewers during document screening to efficiently update the dense query representation, which is then applied to rank the remaining documents to be screened. We evaluate this approach across the CLEF TAR datasets for this task. Results suggest that the investigated dense query-driven approach is more efficient than directly using neural models and shows promising effectiveness compared to previous methods developed on the considered datasets.
+Implication:
 
 ## Existing Solutions
 ### Advantages 
