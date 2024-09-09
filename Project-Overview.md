@@ -127,6 +127,10 @@ Implication:
 ## Existing Solutions
 Analytic hierarchy process
 ### Advantages
+1. Structured Decision-Making
+This structured approach ensures that all relevant factors are considered and helps in balancing diverse preferences within the family.
+2. Prioritizes Needs and Preferences
+This prioritization ensures that the most critical aspects of the trip are addressed first, leading to a more balanced and satisfying travel experience.
 ### Disadvantages
 ### Solutions
 
