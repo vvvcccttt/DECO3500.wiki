@@ -384,15 +384,19 @@ Eleven interviewee – Seraph
 **Question 1. Have you ever traveled as a family? If so, how often?**
 
 C: Yes, around once a year.
+
 **Question 2: How do the family members distribute the traveling tasks?**
 
   C: My parents take turns driving. I booked hotel and tickets.
+
 **Question 3: What are your family members' travel preferences?**
 
 C: Parents tend to choose destinations that are scenic and fun for the whole family. I like to go to zoos, science museums or theme parks.
+
 **Question 4: How do you usually make decisions before traveling on a family driving trip? Is there any solution in case of disagreement in the family?**
 
- C: Discuss where is better, compromise choice
+C: Discuss where is better, compromise choice
+
 **Question 5: If there is an APP on the market that can help you plan some problems of family self-driving trip, what problems of the trip do you hope this APP can solve?**
 
  C: When there are some problems that cannot be solved at hand at the moment, do you want to have an integrated software that can edit the importance by yourself and provide suggestions to help
