@@ -236,8 +236,11 @@ The most valued factors in our family are the scenery and dining options along t
 We don't usually have differences in our family, because we are all for each other's sake. In our family, we respect everyone's opinion. For example, although my mother is more economical, if she really needs to spend money to experience good food, she will do so. You know, the view, everybody liked it.
  
 **Question 3: What tools do you use to help you plan your route？**
+
 I used GaoDemap to plan my route, Meituan Dianping to check out food, and Ctrip and Flying Pig to check out hotels. We also use the little red book to read other people's shared travel plans.
+
 **Question 4: What do you think are the shortcomings of existing self-driving travel tools?**
+
 Sometimes existing planning tools come up with recommendations that aren't quite right for our families, such as overly popular attractions or expensive dining options. And they don't do a good enough job of integrating multiple needs (budget, diet, landscape).
 **Question 5: If you had a planning tool specifically designed for family road trips, what features would you want it to have?**
 I hope it can better combine the needs of our families and provide personalized route recommendations, such as recommending some special food places, cost-effective accommodation, and scenic spots suitable for rest. It is also hoped that it can update road conditions in real time to help us avoid traffic jams and dangerous roads.
@@ -250,11 +253,17 @@ We focus on dining and entertainment options along the way. Kids love to have fu
 
  
 My husband doesn't care too much about traveling, basically anything, my brother likes to find some interesting places, my brother and I will discuss the route together. The nephews sometimes come up with ideas, but on the whole they are obedient and we try to arrange activities that interest them.
+
 **Question 3: What tools do you use to help you plan your route？**
+
 I will read the travel tips shared by others in the little Red Book. The above sharing is very complete, including eating, drinking and fun.
+
 **Question 4: What do you think are the shortcomings of existing self-driving travel tools?**
+
 Sometimes the restaurants and attractions recommended by the tool are more commercial, such as the recommended attractions on Meituan, and are not the kind of experience we really want. There is also a lack of flexibility in itinerary planning, especially when we need to temporarily change the route or adjust the itinerary. We change routes like that all the time
+
 **Question 5: If you had a planning tool specifically designed for family road trips, what features would you want it to have?**
+
 I hope the tool will provide more personalized recommendations, such as family-friendly attractions, cost-effective dining and accommodation options. In addition, real-time updated road condition information is also important, as we often need to adjust the route en route. Also, it can help us balance the trip better and not make everyone feel too tired.
  
 Sixth  interviewee -- Hui Liao
