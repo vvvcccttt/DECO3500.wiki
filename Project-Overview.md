@@ -260,18 +260,23 @@ I hope the tool will provide more personalized recommendations, such as family-f
 Sixth  interviewee -- Hui Liao
 
 **Can you describe your most recent road trip experience with your family?**
+
 Our most recent road trip was between Sydney and Brisbane. This is a classic road trip route, and it took us about a day, with three refueling stops and an overnight stay at a motel. We usually plan the route before departure, but we don’t always stick to a strict schedule for visiting attractions. We avoid making it feel like a work task, so sometimes we decide to stay longer at a spot if it catches our interest.
 
 **What factors do you consider when planning a route?**
+
 We usually consider traffic conditions, travel time, and the attractions along the way. Sometimes we check social media to see if there are any recommended restaurants or popular spots nearby. Additionally, it’s crucial to have enough gas stations and rest areas along the route, as long driving hours can make me very tired, and the car also needs refueling.
  
 **Do you use any route planning tools?**
+
 I’m not sure if Google Maps counts as a route planning tool, but we frequently use it for planning our routes. However, it sometimes has issues, like estimating a shorter driving time than what we actually experience. Therefore, we use Google Maps as a reference and often allocate extra time for driving.
  
 **Would you prefer a shorter route or one with better attractions when planning a route? Why?**
+
 It depends on the situation. If we have enough vacation time, my wife and I would consider taking a route with better attractions. However, if there are unexpected events or if time is tight, we would prioritize a shorter route.
  
 **What concerns do you have during a road trip, and how do you try to address them?**
+
 Our biggest concern during a road trip is encountering a traffic accident ahead, which could cause a significant delay due to road congestion. If the congestion is prolonged, we might have to stay at a rest area for an extended period. This waiting period can be very boring, and I usually try to pass the time by reading news on my phone. Besides that, I’m not sure of any good ways to deal with the boredom caused by traffic jams. Additionally, since many routes are unfamiliar to us, I occasionally take a wrong turn while following Google Maps. When I realize I’m on the wrong route, I have to turn back and start over.
  
 **How do you allocate driving time during a road trip?**
@@ -283,9 +288,11 @@ Thank you for your cooperation.
 
 Seventh  interviewee -- Weiqing Zhang
 **Can you describe your most recent road trip experience with your family?**
+
  Our most recent road trip was to Mount Hua. We started from Fujian, China, and traveled through many highways and rural roads. The scenery along the way was stunning, and we could clearly feel the impact of different climates on various regions in China. As we moved towards areas with less rainfall, the vegetation noticeably decreased. We stayed in the Tongguan area for a day and visited the classic ancient city ruins.
  
 **What factors do you consider when planning a road trip route?**
+
  The first thing we consider is traffic conditions, as some tourist spots in China can be quite congested during holidays. Additionally, I prefer historical buildings with cultural significance, while my children are more interested in natural scenery, so I have to balance these factors when planning the route.
  
 **Do you use any route planning tools? If so, how do you find them?**
