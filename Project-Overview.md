@@ -171,100 +171,110 @@ Appendix A:
 Interview record:
 First interviewee -- Tommy
 **Question 1: How does your family manage different opinions during a road trip?**
+
 Hmm… yes, in my family… how to say, uh, we don’t talk about plan so much. My parents just choose most things, and I follow them. Like, last time, we went from Brisbane to Sydney, and, um, my mum — she loves, uh, big cities, like, with shopping malls. So, she plan for us to stay in Sydney for three days. But me… uh, I want more nature, maybe beach or mountain? It was hard for me to say this because, uh, in my culture, it’s not normal to tell parents they are wrong. You know? So… we go shopping. A lot.
 I think maybe it would be better if we, uh, use app? Because then I can show her some ideas without… uh… speaking too directly. Maybe she will like it better if she sees the options?
-**Question 2: How do you think a planning app could improve your family’s road trip experience?
+
+**Question 2: How do you think a planning app could improve your family’s road trip experience?**
 I think, um, the app will help because, for us, we don’t plan together. But if the app can show activities for all of us, it’s, uh, easier to choose, I think. Like, my dad — he is very simple, he doesn’t care so much, but he likes cheap things. Maybe the app can show him, uh, cheap places to eat or stay. And for my mum, maybe some, uh, shopping centers or restaurants. Then I can find nature spots… like, uh, beach or park.
 If the app can put all this in one plan, that would be good. Because then we all get something, and maybe my parents won’t only do city things.
-**Question 3: What kind of problems did you have in past family road trips?
+
+**Question 3: What kind of problems did you have in past family road trips?**
 Oh… problem, yes. Many problems! Last time, when we drive to Sydney, uh, we have no idea about the places. My dad, he drives for hours but doesn’t know where to stop. Like, we missed a good place to eat because, uh, we didn’t search before. I try to use Google Maps, but my English is not so good… so, I, uh, couldn’t understand reviews or details. We just end up eating at random places, not so good.
 Also, I feel bored sometimes because, uh, we just go shopping, but nothing for me. If I say something, my mum thinks I don’t appreciate, so it’s… uh, awkward. If there was, like, an app to show places near us, maybe I can show them in a way that doesn’t make her upset.
-**Question 4: How could social technology be useful for your family in planning?
+
+**Question 4: How could social technology be useful for your family in planning?**
 Hmm, social… like, we don’t really use much technology together. Maybe in China, we have, uh, WeChat. I think if we use app here, maybe something similar? Like, WeChat group where we talk about the plan, maybe send links to places. My parents… they don’t understand English well, so if there is something that helps, uh, translate, it is good. Or if I can write in Chinese, and the app understands?
 Also, for decisions, maybe it can help us choose by showing pictures. My mum likes to see pictures more than read, so if the app can show places with good photo, it will help her to decide easier.
-**Question 5: What do you think is the hardest part of building an app for family road trips?
+
+**Question 5: What do you think is the hardest part of building an app for family road trips?**
 Hmm… I think maybe the hardest thing is, uh, making it simple? For me, I don’t like too many options because it’s hard to understand in English. If the app is too complicated, my family won’t use it. So, it needs to be simple, easy for everyone, with, uh, pictures and maybe short text.
 Also, to balance everyone’s ideas is difficult. Because, like I said, my mum and I want very different things. The app needs to find a way that, um, helps us all, but not make anyone feel, uh, unhappy or left out.
 
 Second interviewee -- Danny
-**Question 1: How do you handle differing preferences in your family when planning a road trip?
+**Question 1: How do you handle differing preferences in your family when planning a road trip?**
 Well, yeah, this is where it gets tricky, hey? So, in my family, it’s always a bit of a balancing act. My dad is super into nature stuff — like, he’ll want to camp near a national park or go hiking. Meanwhile, my mum prefers a nice, cozy hotel and good food, like she’s looking for somewhere with a fancy breakfast included, you know? Then there’s my younger brother who’s all about adventure, like he’ll want to hit up some extreme sports or water activities. Me and my older sister? We just wanna chill, maybe go to some cool cafes or art galleries.
 To handle that, we usually start by each putting in our non-negotiables, like one thing we have to do. Then we try to compromise around that, and sometimes, I won’t lie, it’s a bit of give and take. There’s definitely some grumbling, but having those key things makes the trip more bearable for everyone. It's kinda like a mini-negotiation, but we make it work.
-**Question 2: How would a trip planning app help in these situations?
+
+**Question 2: How would a trip planning app help in these situations?**
 Honestly, an app could be a lifesaver! If it could take all our preferences and automatically suggest itineraries that balance things out, that would be amazing. Like, imagine if it could weigh everyone's must-haves and then figure out the best days for us to hit up a hiking trail in the morning for Dad and find a good cafe for me and my sis by lunch. Maybe even throw in some flexibility — you know, like, suggest some backup plans in case the weather turns bad or something.
 The app could even add budgeting tools — ‘cause, let’s be real, one of the biggest arguments we have is about how much we’re spending. If we could set a total budget, then the app could recommend accommodation and activities that fit within those limits while still making sure everyone’s needs are met. Like, it might say, "Okay, you’ve saved some money by staying in a cabin for two nights, so you can splurge on a nicer hotel later in the trip." That would be so helpful for keeping everyone happy, without blowing the budget.
-**Question 3: What’s the biggest challenge you’ve faced during a family road trip?
+
+**Question 3: What’s the biggest challenge you’ve faced during a family road trip?**
 Hmm, I’d say the biggest challenge is probably just managing expectations. For example, we did this road trip down to the Great Ocean Road last year. I thought we’d all agreed that we’d be doing a lot of sightseeing and spending time at beaches, but my dad had other plans and wanted to go inland to some hiking spots. My sister wasn’t too thrilled because she hates bugs, and my brother was annoyed that there wasn’t enough "action" — like no jet skiing or anything like that. So yeah, things got a bit tense because everyone’s idea of fun was totally different.
 If we had a better way of planning, like using an app that could suggest activities and break the day down into a schedule where everyone gets a bit of what they want, it would have saved us some headaches. We eventually compromised, but it was more stressful than it needed to be. I feel like tech could’ve helped us avoid those arguments by making sure everyone knew what to expect and what the plan was from the get-go.
-**Question 4: How would social technology play a role in this?
+
+**Question 4: How would social technology play a role in this?**
 I think social technology could be super handy, especially for keeping everyone connected and involved in the planning process. Like, if we could all use an app that allowed us to vote on certain activities or places to stay — maybe even comment on suggestions before the trip starts — that would make everyone feel like they’ve got a say. It would be less of, "Oh, Mum decided this, and I don’t want to go," and more like, "Okay, I see why we’re doing this because we all kinda agreed on it."
 Even during the trip, having a group chat feature within the app would be cool. You could keep the communication going, share location updates, or remind people of upcoming activities. My family isn’t the best at sticking to plans (we’ve definitely missed a few activities because someone was late getting out of bed), so having that level of organization would be a game-changer.
-**Question 5: What do you think would be the most difficult aspect of designing this app?
+
+**Question 5: What do you think would be the most difficult aspect of designing this app?**
 Man, the hardest part would probably be getting the app to handle all the different preferences without overwhelming the user. Like, if you have a family with four or five people all wanting different things, how do you make the process smooth and easy to understand? You don’t want people to feel like they’re just filling out endless surveys or getting bogged down in too many options.
 Another tough part would be making sure the app can balance things in a way that feels fair. If the app just kept recommending stuff for the same person all the time, the rest of the family might feel left out. So, I think figuring out the algorithm to distribute activities evenly and finding ways to prioritize based on the whole family’s preferences would be key. Maybe there’s even some AI involved to learn what each person likes as the trip goes on, so it keeps adapting to the group’s vibe
 
 Third Interviewee: Isabelle
-**Question 1: "How does your family decide on the road trip plans?"
+**Question 1: "How does your family decide on the road trip plans?"**
 Uh… we talk a lot. My parents, they like to ask me and my sister what we want. Like, for example, last trip we went to Gold Coast. My sister wanted to go to, uh, amusement park. I wanted more quiet place, maybe near beach, right? So, we talk and, uh, compromise. We went to amusement park first, then spent rest of time at beach. It’s… uh, like that. We try to make everyone happy.
-**Question 2: Do you think an app could help your family plan trips better?"
+
+**Question 2: Do you think an app could help your family plan trips better?"**
 Maybe… it can help, yes. I think if the app can, uh, show options for everyone, then it’s easier to decide. Like, for my sister, it can show places fun for kids. And for me, uh, maybe quiet places, relaxing. My parents, they like places with food. If the app can show all this, then we choose faster. Less talking, more planning.
-**Question 3: What’s the most difficult part about planning trips with a younger sibling?
+**Question 3: What’s the most difficult part about planning trips with a younger sibling?**
 Uh… she’s picky. Always wants something fun. Like, when we travel, she complains if we go somewhere boring for kids. Also, she can’t wait too long… gets bored in car. So, it’s hard to find places that make her happy but also… not too noisy for me. It’s difficult because we need to make her enjoy first, then think about us.
 Follow-up: How do you make sure your sister enjoys the trip without ruining it for you?
 Hmm… usually, we give her first choice. Like, if she wants to go to amusement park or, uh, zoo, we go there first. Then, after she is happy, I can choose something for me. It’s about timing… if she gets tired, she won’t complain anymore. Then, I can relax. So, if the app can, uh, plan that kind of balance, it’s good.
-**Question 4: How does your family use technology when planning trips?
+**Question 4: How does your family use technology when planning trips?**
 We use phones a lot. My dad likes to, uh, search on Chinese apps, like Ctrip, for hotels and stuff. But for places to go, we usually just use Google. My sister, she watches videos on YouTube to see where she wants to go. If the app can show video for kids, I think she will choose faster. Also, if we can all, like, vote in the app, maybe easier for decisions.
 Follow-up: Do you think voting in the app would help your family make decisions quicker?
 Yes, I think so. If we vote, uh, we don’t need to talk so much. Like, we can just choose and see result. If everyone sees that most people like one thing, then… it’s decided. My sister, she likes to feel, uh, important, so if she can vote, she will be happy too.
-**Question 5: What do you think would be the hardest part of making this app work for families like yours?
+**Question 5: What do you think would be the hardest part of making this app work for families like yours?**
 I think… the hardest part is, uh, keeping it simple. My family doesn’t like too much options. We want it easy to use, like just show what we need and nothing extra. If too many choices, we get confused and, uh, take too long. Also, it needs to work for kids, like easy to see pictures, maybe videos. For adults, we need more, uh, details. Balancing both is hard.
 Fourth interviewee -- Na Ma
-**Question 1: How do family members divide travel tasks?
+**Question 1: How do family members divide travel tasks?**
 When we were on road trips, I would take turns driving with my dad, and each would drive about 3-4 hours a day. The mother is usually responsible for preparing some snacks for the road and finding information about meals and accommodation along the way. I also help plan the route and find some information about the attractions, because my parents are not so good at social media, so I have to help her.
-**Question 2: What travel preferences do your family members have? How to balance the needs of each family member
+**Question 2: What travel preferences do your family members have? How to balance the needs of each family member?**
 The most valued factors in our family are the scenery and dining options along the way. My father pays special attention to food, he likes to try the local special food, my mother is more economical. She watches her budget and wants to find good value for money on meals and accommodation. Personally, I prefer outdoor landscapes, so we often choose some routes with natural scenery.
 We don't usually have differences in our family, because we are all for each other's sake. In our family, we respect everyone's opinion. For example, although my mother is more economical, if she really needs to spend money to experience good food, she will do so. You know, the view, everybody liked it.
  
-**Question 3: What tools do you use to help you plan your route？
+**Question 3: What tools do you use to help you plan your route？**
 I used GaoDemap to plan my route, Meituan Dianping to check out food, and Ctrip and Flying Pig to check out hotels. We also use the little red book to read other people's shared travel plans.
-**Question 4: What do you think are the shortcomings of existing self-driving travel tools?
+**Question 4: What do you think are the shortcomings of existing self-driving travel tools?**
 Sometimes existing planning tools come up with recommendations that aren't quite right for our families, such as overly popular attractions or expensive dining options. And they don't do a good enough job of integrating multiple needs (budget, diet, landscape).
-**Question 5: If you had a planning tool specifically designed for family road trips, what features would you want it to have?
+**Question 5: If you had a planning tool specifically designed for family road trips, what features would you want it to have?**
 I hope it can better combine the needs of our families and provide personalized route recommendations, such as recommending some special food places, cost-effective accommodation, and scenic spots suitable for rest. It is also hoped that it can update road conditions in real time to help us avoid traffic jams and dangerous roads.
  
 Fifth interviewee -- Yun Zhou
-**Question 1: How do family members divide travel tasks?
+**Question 1: How do family members divide travel tasks?**
 On this road trip, my husband and I will take turns driving. My brother will look up the local food because he is interested in eating. My brother is a fun-loving person, so he is mainly responsible for finding some fun places. I was responsible for the overall route planning and coordinating everyone's opinions. I would take my two nephews out, and although they were young, they would suggest places they wanted to go, and we would try to accommodate them.
-**Question 2: What travel preferences do your family members have? How to balance the needs of each family member
+**Question 2: What travel preferences do your family members have? How to balance the needs of each family member**
 We focus on dining and entertainment options along the way. Kids love to have fun, so we'll prioritize some fun attractions, while also making sure to eat well and stay comfortable. In addition, we do not want the schedule to be too intense and have more rest time.
 
  
 My husband doesn't care too much about traveling, basically anything, my brother likes to find some interesting places, my brother and I will discuss the route together. The nephews sometimes come up with ideas, but on the whole they are obedient and we try to arrange activities that interest them.
-**Question 3: What tools do you use to help you plan your route？
+**Question 3: What tools do you use to help you plan your route？**
 I will read the travel tips shared by others in the little Red Book. The above sharing is very complete, including eating, drinking and fun.
-**Question 4: What do you think are the shortcomings of existing self-driving travel tools?
+**Question 4: What do you think are the shortcomings of existing self-driving travel tools?**
 Sometimes the restaurants and attractions recommended by the tool are more commercial, such as the recommended attractions on Meituan, and are not the kind of experience we really want. There is also a lack of flexibility in itinerary planning, especially when we need to temporarily change the route or adjust the itinerary. We change routes like that all the time
-**Question 5: If you had a planning tool specifically designed for family road trips, what features would you want it to have?
+**Question 5: If you had a planning tool specifically designed for family road trips, what features would you want it to have?**
 I hope the tool will provide more personalized recommendations, such as family-friendly attractions, cost-effective dining and accommodation options. In addition, real-time updated road condition information is also important, as we often need to adjust the route en route. Also, it can help us balance the trip better and not make everyone feel too tired.
  
 Sixth  interviewee -- Hui Liao
 
-**Can you describe your most recent road trip experience with your family?
+**Can you describe your most recent road trip experience with your family?**
 Our most recent road trip was between Sydney and Brisbane. This is a classic road trip route, and it took us about a day, with three refueling stops and an overnight stay at a motel. We usually plan the route before departure, but we don’t always stick to a strict schedule for visiting attractions. We avoid making it feel like a work task, so sometimes we decide to stay longer at a spot if it catches our interest.
 
-**What factors do you consider when planning a route?
+**What factors do you consider when planning a route?**
 We usually consider traffic conditions, travel time, and the attractions along the way. Sometimes we check social media to see if there are any recommended restaurants or popular spots nearby. Additionally, it’s crucial to have enough gas stations and rest areas along the route, as long driving hours can make me very tired, and the car also needs refueling.
  
-**Do you use any route planning tools?
+**Do you use any route planning tools?**
 I’m not sure if Google Maps counts as a route planning tool, but we frequently use it for planning our routes. However, it sometimes has issues, like estimating a shorter driving time than what we actually experience. Therefore, we use Google Maps as a reference and often allocate extra time for driving.
  
-**Would you prefer a shorter route or one with better attractions when planning a route? Why?
+**Would you prefer a shorter route or one with better attractions when planning a route? Why?**
 It depends on the situation. If we have enough vacation time, my wife and I would consider taking a route with better attractions. However, if there are unexpected events or if time is tight, we would prioritize a shorter route.
  
-**What concerns do you have during a road trip, and how do you try to address them?
+**What concerns do you have during a road trip, and how do you try to address them?**
 Our biggest concern during a road trip is encountering a traffic accident ahead, which could cause a significant delay due to road congestion. If the congestion is prolonged, we might have to stay at a rest area for an extended period. This waiting period can be very boring, and I usually try to pass the time by reading news on my phone. Besides that, I’m not sure of any good ways to deal with the boredom caused by traffic jams. Additionally, since many routes are unfamiliar to us, I occasionally take a wrong turn while following Google Maps. When I realize I’m on the wrong route, I have to turn back and start over.
  
-**How do you allocate driving time during a road trip?
+**How do you allocate driving time during a road trip?**
  
 My wife is currently learning to drive, so on previous road trips, I was mainly responsible for driving. I look for nearby rest areas when I start to feel tired. I tend to get more fatigued in the afternoon and during nighttime driving.
  
@@ -272,23 +282,23 @@ Thank you for your cooperation.
 
 
 Seventh  interviewee -- Weiqing Zhang
-**Can you describe your most recent road trip experience with your family?
+**Can you describe your most recent road trip experience with your family?**
  Our most recent road trip was to Mount Hua. We started from Fujian, China, and traveled through many highways and rural roads. The scenery along the way was stunning, and we could clearly feel the impact of different climates on various regions in China. As we moved towards areas with less rainfall, the vegetation noticeably decreased. We stayed in the Tongguan area for a day and visited the classic ancient city ruins.
  
-**What factors do you consider when planning a road trip route?
+**What factors do you consider when planning a road trip route?**
  The first thing we consider is traffic conditions, as some tourist spots in China can be quite congested during holidays. Additionally, I prefer historical buildings with cultural significance, while my children are more interested in natural scenery, so I have to balance these factors when planning the route.
  
-**Do you use any route planning tools? If so, how do you find them?
+**Do you use any route planning tools? If so, how do you find them?**
  I use Amap for route planning, which is essentially the Chinese equivalent of Google Maps. I find it quite useful; it helps us plan routes and shows current traffic conditions. The only downside is that sometimes we struggle to find parking spots.
  
-**What concerns do you have during a road trip, and how do you try to address them?
+**What concerns do you have during a road trip, and how do you try to address them?**
  My main concerns are road safety and weather conditions, especially in the case of heavy rain or fog, which can affect our safety, particularly in mountainous areas. Therefore, I check the weather forecast in advance, although it’s not always accurate.
  
-**Have you ever changed your route on the road? What was the reason?
+**Have you ever changed your route on the road? What was the reason?**
  
 Yes, when we were leaving Sanming City in Fujian, we noticed a local tea academy and decided to visit it spontaneously. We ended up enjoying an excellent tea performance and even bought some pomelo tea to take home.
  
-**How do you allocate driving time during a road trip?
+**How do you allocate driving time during a road trip?**
  
 My wife and I usually switch places every two hours, taking turns driving so that everyone gets a chance to rest. We also sometimes plan short trips to places of interest along the way.
  
@@ -296,46 +306,46 @@ Thank you for your answers.
  
 
 Eight  interviewee -- He Zong
-**1.Please take some time to answer the following questions. Are you ready? Yes.Do you like traveling?
+**1.Please take some time to answer the following questions. Are you ready? Yes.Do you like traveling?**
 
 Yes. I like traveling. Traveling can relax my self and broadens my horizons.
 
 
-**2.How often do you travelling?
+**2.How often do you travelling?**
 
 
 Around four to five times a year.
 
 
-**3.Do you like traveling with your family?
+**3.Do you like traveling with your family?**
 
 
 Yes. I think my parents work very hard and I wish I could travel with them more often to make them relax. I also want to spend more time to accompanying my parents.
 
 
-**4.How do the family members divide the traveling tasks?
+**4.How do the family members divide the traveling tasks?**
 
 
 My parents take turns driving. My brother I am responsible for planning the trip, while my brother handles the booking.
 
 
-**5.What apps or websites would you consider using to help you build your plan?
+**5.What apps or websites would you consider using to help you build your plan?**
 I often use "Xiaohongshu" and “meituan”. “xiaohongshu” is an app which sharing the comment and sharing the travel plan from user. “meituan” has the same function and it can buy tickets online.
 
 
-**6.What travel preferences do your family members have? How to balance the needs of each family member?
+**6.What travel preferences do your family members have? How to balance the needs of each family member?**
 
 
 My parents prefer to enjoy natural scenery and engage in leisurely activities like visiting parks. On the other hand, my brother and I are inclined towards amusement parks with thrilling rides and entertainment facilities.
 
 
-**7.How do you plan your family's travel plans? What factors do you take into consideration?
+**7.How do you plan your family's travel plans? What factors do you take into consideration?**
 
 
 When I make a plan, I need to consider everyone's interests and needs, such as the balance of natural beauty and exciting activities. At the same time, I will make sure to create a detailed plan and book the accommodations and transportation for a enjoyable trip.
 
 
-**8.For those planning a family road trip, do you have any special tips or apps or tools you recommend?
+**8.For those planning a family road trip, do you have any special tips or apps or tools you recommend?**
 
 
 The most important thing about traveling is to have fun, and the main reason for a family trip is to be able to spend more time with your family. Don't damage the mood of the trip by arguing, and don't hurt your family's feelings.
@@ -344,13 +354,13 @@ The most important thing about traveling is to have fun, and the main reason for
 Thank you for participating in this interview, have a nice day.
 
 Nine interviewee – XueYi
-**Question: 1. Have you ever traveled as a family? If so, how often?
+**Question: 1. Have you ever traveled as a family? If so, how often?**
 A: Yes, at least once a year
-**Question 2: How do the family members divide the traveling tasks?
+**Question 2: How do the family members divide the traveling tasks?**
   A: My wife and I take turns driving. The kids are usually just ready to play before they go out for snacks
-**Question 3: What are your family members' travel preferences?
+**Question 3: What are your family members' travel preferences?**
   A：My wife and I prefer to walk around the parks and see the nature, the kids prefer to go to places with lots of rides or go to the zoo
-**Question 4: How do you usually make decisions before a family self-drive trip? Is there any solution in case of disagreement in the family?
+**Question 4: How do you usually make decisions before a family self-drive trip? Is there any solution in case of disagreement in the family?**
 A. Going to a different place every year, family opinion minority follows majority
 **Question 5. If there is an APP on the market that can help you plan some problems of family self-driving trip, what problems of the trip do you hope this APP can solve?
 A: Transportation and daily consumption. If you plan transportation, you mainly hope to solve the problem of road congestion, and if you spend money, you hope that you can check the charges of some scenic spots or parking spaces in advance.
