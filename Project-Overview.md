@@ -141,6 +141,10 @@ This structured approach ensures that all relevant factors are considered and he
 2. Prioritizes Needs and Preferences
 This prioritization ensures that the most critical aspects of the trip are addressed first, leading to a more balanced and satisfying travel experience.
 ### Disadvantages
+1. Complexity in Setups
+The initial setup might require significant effort and expertise to accurately capture and weigh all relevant factors.
+2. Dependence on Quality of Input
+Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisfaction with the final trip plan.
 ### Solutions
 
 ## Potential Solutions
