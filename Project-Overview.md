@@ -354,6 +354,7 @@ Thank you for your answers.
  
 
 Eight  interviewee -- He Zong
+
 **1.Please take some time to answer the following questions. Are you ready? Yes.Do you like traveling?**
 
 Yes. I like traveling. Traveling can relax my self and broadens my horizons.
@@ -433,7 +434,7 @@ B: Make a plan in advance, I guess, watch Shakeology or something to decide wher
 
 B: 1. planning self-driving trip routes, to clarify the driving speed, some drivers are not so good at driving, not fast enough, sometimes easy to keep up with the daily schedule
 
-2.I hope that according to the driving speed in each stop along the way to recommend some good hotels and living location, can let me live a little more comfortable, and preferably in some cities, so that you can go to the city in the evening to stroll around, eat local food and so on. It is best not to recommend to the deserted places, and afraid and no food, takeaway can’t be ordered!
+2. I hope that according to the driving speed in each stop along the way to recommend some good hotels and living location, can let me live a little more comfortable, and preferably in some cities, so that you can go to the city in the evening to stroll around, eat local food and so on. It is best not to recommend to the deserted places, and afraid and no food, takeaway can’t be ordered!
 
 3. Introduce the scenic spots along the way, don't let the user miss the good scenery, improve the efficiency of traveling.
 
@@ -447,7 +448,7 @@ C: Yes, around once a year.
 
 **Question 2: How do the family members distribute the traveling tasks?**
 
-  C: My parents take turns driving. I booked hotel and tickets.
+C: My parents take turns driving. I booked hotel and tickets.
 
 **Question 3: What are your family members' travel preferences?**
 
