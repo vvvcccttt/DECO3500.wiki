@@ -170,6 +170,7 @@ Appendix A:
 
 Interview record:
 First interviewee -- Tommy
+
 **Question 1: How does your family manage different opinions during a road trip?**
 
 Hmm… yes, in my family… how to say, uh, we don’t talk about plan so much. My parents just choose most things, and I follow them. Like, last time, we went from Brisbane to Sydney, and, um, my mum — she loves, uh, big cities, like, with shopping malls. So, she plan for us to stay in Sydney for three days. But me… uh, I want more nature, maybe beach or mountain? It was hard for me to say this because, uh, in my culture, it’s not normal to tell parents they are wrong. You know? So… we go shopping. A lot.
