@@ -197,6 +197,7 @@ Hmm… I think maybe the hardest thing is, uh, making it simple? For me, I don�
 Also, to balance everyone’s ideas is difficult. Because, like I said, my mum and I want very different things. The app needs to find a way that, um, helps us all, but not make anyone feel, uh, unhappy or left out.
 
 Second interviewee -- Danny
+
 **Question 1: How do you handle differing preferences in your family when planning a road trip?**
 
 Well, yeah, this is where it gets tricky, hey? So, in my family, it’s always a bit of a balancing act. My dad is super into nature stuff — like, he’ll want to camp near a national park or go hiking. Meanwhile, my mum prefers a nice, cozy hotel and good food, like she’s looking for somewhere with a fancy breakfast included, you know? Then there’s my younger brother who’s all about adventure, like he’ll want to hit up some extreme sports or water activities. Me and my older sister? We just wanna chill, maybe go to some cool cafes or art galleries.
