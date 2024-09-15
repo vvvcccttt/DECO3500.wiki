@@ -93,13 +93,15 @@ The primary travel locations marked by the family are mainly situated in Brisban
 
 Design insights: In future iterations, the group’s project could incorporate a local tourism recommendation feature, especially one that aggregates various natural attractions and family-friendly activities in the area, along with nearby convenience facility recommendations (such as gas stations or parking lots near tourist spots). This would assist users in efficiently planning short-distance trips.
 
+<img src="https://github.com/user-attachments/assets/d40826a1-70ec-4094-baea-b44fc736a8ea" alt="Second Person" width="500">
+
 ![Second Person](https://github.com/user-attachments/assets/d40826a1-70ec-4094-baea-b44fc736a8ea)
 In addition to enjoying natural scenery (such as Newcastle Beach and Yengo National Park), the second recorded family also has a strong preference for adult leisure activities. For example, the McGuigan Wines Cellar Door indicates a keen interest in wine tasting, highlighting unique adult-specific needs. The travel locations range from Sydney to the Central Coast and Hunter Valley, suggesting that this family favors medium to long-distance road trips. Additionally, the marking of BP gas stations reflects their emphasis on refueling needs during longer journeys.
 
 Design insights: In future iterations of the prototype, attention could be given to features that cater to both natural scenery and adult-oriented travel destinations, while also enhancing recommendations for convenience facilities along the travel routes.
 
 
-
+<img src="https://github.com/user-attachments/assets/2ee19d2a-e2ff-445d-83d3-2ffe83a8f5a1" alt="Third Person" width="500">
 ![Third Person](https://github.com/user-attachments/assets/2ee19d2a-e2ff-445d-83d3-2ffe83a8f5a1)
 The third recorded family shows a strong interest in nature reserves and wildlife attractions, such as Billabong Zoo, Solitary Islands Marine Park, Koala Hospital Track, and Worimi Conservation Lands. Their travel destinations also focus on several beaches and resorts, indicating their emphasis on seaside relaxation and a preference for a blend of comfort and nature.
 
