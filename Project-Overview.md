@@ -397,45 +397,45 @@ Nine interviewee – XueYi
 
 **Question: 1. Have you ever traveled as a family? If so, how often?**
 
-A: Yes, at least once a year
+Yes, at least once a year
 
 **Question 2: How do the family members divide the traveling tasks?**
 
-  A: My wife and I take turns driving. The kids are usually just ready to play before they go out for snacks
+My wife and I take turns driving. The kids are usually just ready to play before they go out for snacks
 
 **Question 3: What are your family members' travel preferences?**
 
-  A：My wife and I prefer to walk around the parks and see the nature, the kids prefer to go to places with lots of rides or go to the zoo
+My wife and I prefer to walk around the parks and see the nature, the kids prefer to go to places with lots of rides or go to the zoo
 
 **Question 4: How do you usually make decisions before a family self-drive trip? Is there any solution in case of disagreement in the family?**
 
-A. Going to a different place every year, family opinion minority follows majority
+Going to a different place every year, family opinion minority follows majority
 
 **Question 5. If there is an APP on the market that can help you plan some problems of family self-driving trip, what problems of the trip do you hope this APP can solve?**
 
-A: Transportation and daily consumption. If you plan transportation, you mainly hope to solve the problem of road congestion, and if you spend money, you hope that you can check the charges of some scenic spots or parking spaces in advance.
+Transportation and daily consumption. If you plan transportation, you mainly hope to solve the problem of road congestion, and if you spend money, you hope that you can check the charges of some scenic spots or parking spaces in advance.
  
 Ten interviewee – XiaoLin
 
 **Question 1. Have you ever traveled as a family? If so, how often?**
 
-B: Yes. I go around Zhengzhou about once every two weeks.
+Yes. I go around Zhengzhou about once every two weeks.
 
 **Question 2: How do family members divide up the traveling tasks?**
 
-B: My father is the decision maker and my mother is the driver. I am the who responsible for making specific plan.
+My father is the decision maker and my mother is the driver. I am the who responsible for making specific plan.
 
 **Question 3: What are your family members' travel preferences?**
 
-B: I like places with lots of food and I like beauty places with more natural as well. My mom prefers places where she can shop and my dad prefers places of interest.
+I like places with lots of food and I like beauty places with more natural as well. My mom prefers places where she can shop and my dad prefers places of interest.
 
 **Question 4. How do you usually make decisions before traveling on a family self-drive trip? Is there any solution in case of disagreement in the family?**
 
-B: Make a plan in advance, I guess, watch Shakeology or something to decide where to go, then book tickets in advance and bring your student ID. Usually my dad used to decide, but now I decide a bit more, and if there's a disagreement, we'll reason it out and start arguing.
+Make a plan in advance, I guess, watch Shakeology or something to decide where to go, then book tickets in advance and bring your student ID. Usually my dad used to decide, but now I decide a bit more, and if there's a disagreement, we'll reason it out and start arguing.
 
 **Question 5. If an APP appeared on the market that could help you plan some of your family's self-driving trips, what problems of traveling would you like this APP to solve?**
 
-B: 
+
 1. planning self-driving trip routes, to clarify the driving speed, some drivers are not so good at driving, not fast enough, sometimes easy to keep up with the daily schedule
 
 2. I hope that according to the driving speed in each stop along the way to recommend some good hotels and living location, can let me live a little more comfortable, and preferably in some cities, so that you can go to the city in the evening to stroll around, eat local food and so on. It is best not to recommend to the deserted places, and afraid and no food, takeaway can’t be ordered!
@@ -448,22 +448,22 @@ Eleven interviewee – Seraph
 
 **Question 1. Have you ever traveled as a family? If so, how often?**
 
-C: Yes, around once a year.
+Yes, around once a year.
 
 **Question 2: How do the family members distribute the traveling tasks?**
 
-C: My parents take turns driving. I booked hotel and tickets.
+My parents take turns driving. I booked hotel and tickets.
 
 **Question 3: What are your family members' travel preferences?**
 
-C: Parents tend to choose destinations that are scenic and fun for the whole family. I like to go to zoos, science museums or theme parks.
+Parents tend to choose destinations that are scenic and fun for the whole family. I like to go to zoos, science museums or theme parks.
 
 **Question 4: How do you usually make decisions before traveling on a family driving trip? Is there any solution in case of disagreement in the family?**
 
-C: Discuss where is better, compromise choice
+Discuss where is better, compromise choice
 
 **Question 5: If there is an APP on the market that can help you plan some problems of family self-driving trip, what problems of the trip do you hope this APP can solve?**
 
- C: When there are some problems that cannot be solved at hand at the moment, do you want to have an integrated software that can edit the importance by yourself and provide suggestions to help
+When there are some problems that cannot be solved at hand at the moment, do you want to have an integrated software that can edit the importance by yourself and provide suggestions to help
 
 
