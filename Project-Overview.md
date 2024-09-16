@@ -106,12 +106,14 @@ Design insights: The family has marked locations ranging from cities to nature r
 
 ## Research Papers
 (3)https://dl.acm.org/doi/10.1145/2536714.2536722
-(3)https://dl.acm.org/doi/10.1145/3129292.3129296
 (4)https://dl.acm.org/doi/10.1145/3640544.3645220
 3.Abstract:Transport authorities have been deploying and utilising sensor infrastructures in order to improve upon the level of transport-related services within cities. As existing resources are more and more constrained, novel means of utilising the data originating from these sensors are sought. Advanced IT infrastructures enable real-time processing use cases, such as travel time estimations along defined corridors. One major challenge is to deploy general purpose machine learning algorithms that are able to learn relationships between the covariates and a defined response variable. We introduce a data fusion approach using generalised additive models (GAM) to estimate journey times online in a real-time streaming platform. We experiments with bluetooth sensors and weather information to improve the estimation of journey times along a defined A3 corridor in south-central London. Our approach is able to continuously improve the journey time estimation as new (high-frequency) data becomes available. Our fusion platform also generalises to be able to process more data sources and it scales to city-wide deployments. This way, existing legacy sensor deployments can be utilised for novel value-added services and investments into infrastructural sensor deployments can be assessed in a data-driven way and on a needs basis.
+Implication:
 
 4.Multi-language support and communication tools
-Messaging apps, such as Telegram and WhatsApp, are routinely used to communicate, chat and make decisions. Group Recommender Systems (GRSs) have been introduced as self standing tools to support group interactions and decision-making. We present here a TelegramBot, named CHARM, that supports groups to make a decision on an arbitrary topic by leveraging GRSs techniques. CHARM helps elicit the group members’ preferences, ranks the items that the members have suggested to be considered, provides a summary of the current status of the discussion, and finally recommends a fair choice. A focus group study has revealed that the designed functionality includes features that users expect to find in a bot aimed at supporting group decision-making.
+Abstract:Messaging apps, such as Telegram and WhatsApp, are routinely used to communicate, chat and make decisions. Group Recommender Systems (GRSs) have been introduced as self standing tools to support group interactions and decision-making. We present here a TelegramBot, named CHARM, that supports groups to make a decision on an arbitrary topic by leveraging GRSs techniques. CHARM helps elicit the group members’ preferences, ranks the items that the members have suggested to be considered, provides a summary of the current status of the discussion, and finally recommends a fair choice. A focus group study has revealed that the designed functionality includes features that users expect to find in a bot aimed at supporting group decision-making.
+Implication:
+
 
 8.Supporting visual analytics in decision support system: a systematic mapping study.
 
