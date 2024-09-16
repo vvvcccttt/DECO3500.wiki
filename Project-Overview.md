@@ -360,36 +360,36 @@ Thank you for your answers.
 
 Eight  interviewee -- He Zong
 
-**1.Please take some time to answer the following questions. Are you ready? Yes.Do you like traveling?**
+**Question 1：Please take some time to answer the following questions. Are you ready? Yes.Do you like traveling?**
 
 Yes. I like traveling. Traveling can relax my self and broadens my horizons.
 
-**2.How often do you travelling?**
+**Question 2：How often do you travelling?**
 
 Around four to five times a year.
 
-**3.Do you like traveling with your family?**
+**Question 3:Do you like traveling with your family?**
 
 Yes. I think my parents work very hard and I wish I could travel with them more often to make them relax. I also want to spend more time to accompanying my parents.
 
-**4.How do the family members divide the traveling tasks?**
+**Question 4:How do the family members divide the traveling tasks?**
 
 My parents take turns driving. My brother I am responsible for planning the trip, while my brother handles the booking.
 
-**5.What apps or websites would you consider using to help you build your plan?**
+**Question 5:What apps or websites would you consider using to help you build your plan?**
 
 I often use "Xiaohongshu" and “meituan”. “xiaohongshu” is an app which sharing the comment and sharing the travel plan from user. “meituan” has the same function and it can buy tickets online.
 
 
-**6.What travel preferences do your family members have? How to balance the needs of each family member?**
+**Question 6:What travel preferences do your family members have? How to balance the needs of each family member?**
 
 My parents prefer to enjoy natural scenery and engage in leisurely activities like visiting parks. On the other hand, my brother and I are inclined towards amusement parks with thrilling rides and entertainment facilities.
 
-**7.How do you plan your family's travel plans? What factors do you take into consideration?**
+**Question 7:How do you plan your family's travel plans? What factors do you take into consideration?**
 
 When I make a plan, I need to consider everyone's interests and needs, such as the balance of natural beauty and exciting activities. At the same time, I will make sure to create a detailed plan and book the accommodations and transportation for a enjoyable trip.
 
-**8.For those planning a family road trip, do you have any special tips or apps or tools you recommend?**
+**Question 8:For those planning a family road trip, do you have any special tips or apps or tools you recommend?**
 
 The most important thing about traveling is to have fun, and the main reason for a family trip is to be able to spend more time with your family. Don't damage the mood of the trip by arguing, and don't hurt your family's feelings.
 
