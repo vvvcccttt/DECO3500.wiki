@@ -253,6 +253,7 @@ Yes, I think so. If we vote, uh, we don’t need to talk so much. Like, we can j
 **Question 5: What do you think would be the hardest part of making this app work for families like yours?**
 
 I think… the hardest part is, uh, keeping it simple. My family doesn’t like too much options. We want it easy to use, like just show what we need and nothing extra. If too many choices, we get confused and, uh, take too long. Also, it needs to work for kids, like easy to see pictures, maybe videos. For adults, we need more, uh, details. Balancing both is hard.
+
 Fourth interviewee -- Na Ma
 
 **Question 1: How do family members divide travel tasks?**
