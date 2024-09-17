@@ -166,20 +166,21 @@ Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisf
 
 "Input" Page: On this page, users input preferences such as the number of people, duration, travel budget, etc. The page has a "Save" button to confirm the input information. At the bottom of the page, there is a "Share" button that allows users to share the information with other users or family members.
 
-"Vote" Page: This page is for family members to vote. The voting items and the final voting results are displayed in boxes.
+"Vote"interface: This page is for family members to vote. The voting items and the final voting results are displayed in boxes.
 
-"Outline" Page: This page presents the overall travel itinerary broken down by day, showing the places to visit or sights to see in a simple format.
+"Outline"interface: This page presents the overall travel itinerary broken down by day, showing the places to visit or sights to see in a simple format.
 
-"Recommend" Page (1): The page shows recommended restaurants, providing information on ratings, distance, price, and more. Users can choose restaurants based on these recommendations.
+"Recommend"interface (1): The page shows recommended restaurants, providing information on ratings, distance, price, and more. Users can choose restaurants based on these recommendations.
 
-"Recommend" Page (2): This page shows pictures of recommended scenic spots, with a "Near" option to help users select nearby attractions.
+"Recommend"interface (2): This page shows pictures of recommended scenic spots, with a "Near" option to help users select nearby attractions.
 
-"Search" Page: This page provides a search function where users can search for attractions or restaurants, with results displayed in list form.
+"Search" interface: This page provides a search function where users can search for attractions or restaurants, with results displayed in list form.
 
-"Personal" Page: Users can view personal information and settings, as well as history or saved preferences on this page.
+"Personal" interface: Users can view personal information and settings, as well as history or saved preferences on this page.
 
-"Family Chat" Page: Users can communicate with different family members and see the specific voting status of each member on this page.
+"Family Chat" interface: Users can communicate with different family members and see the specific voting status of each member on this page.
 
+"Planning" interface: Lists the schedule of activities for each specific time of day.
 
 ### Low-field prototype version 2
 
