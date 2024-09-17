@@ -160,6 +160,27 @@ Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisf
 ### Low-field prototype version 1
 ![74460c68c87c1129e712432c3c4fad0](https://github.com/user-attachments/assets/64402a90-0945-41fe-90f5-57241eeb6693)
 
+"Sign in" Page: The page provides "Sign in" and "Sign up" buttons, allowing people to perform registration or login actions.
+
+"Homepage" Page: The main page users see after entering the app, primarily prompting users to create a family travel plan. It displays options like "Place" and "Food."
+
+"Input" Page: On this page, users input preferences such as the number of people, duration, travel budget, etc. The page has a "Save" button to confirm the input information. At the bottom of the page, there is a "Share" button that allows users to share the information with other users or family members.
+
+"Vote" Page: This page is for family members to vote. The voting items and the final voting results are displayed in boxes.
+
+"Outline" Page: This page presents the overall travel itinerary broken down by day, showing the places to visit or sights to see in a simple format.
+
+"Recommend" Page (1): The page shows recommended restaurants, providing information on ratings, distance, price, and more. Users can choose restaurants based on these recommendations.
+
+"Recommend" Page (2): This page shows pictures of recommended scenic spots, with a "Near" option to help users select nearby attractions.
+
+"Search" Page: This page provides a search function where users can search for attractions or restaurants, with results displayed in list form.
+
+"Personal" Page: Users can view personal information and settings, as well as history or saved preferences on this page.
+
+"Family Chat" Page: Users can communicate with different family members and see the specific voting status of each member on this page.
+
+
 ### Low-field prototype version 2
 
 ![pro2](https://github.com/user-attachments/assets/bd8e6fa2-61bf-44ab-89bd-b07c1c21eb6f)
