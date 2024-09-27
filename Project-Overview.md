@@ -184,6 +184,38 @@ Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisf
 
 ### Low-field prototype version 2
 
+**"Road" Interface**: Displays real-time traffic information, helping users avoid entering dangerous or congested areas.
+
+**"Outline" Interface**: Presents the overall itinerary by day, showing daily travel or sightseeing destinations in a concise format.
+
+**"Planning" Interface**: Lists the specific daily schedule of activities.
+
+**"Family Chat" Interface**: Allows users to communicate with different family members, share the locations of various attractions, and display the specific voting status of different members.
+
+**"Position" Interface (1)**: Family members can view how far the shared attractions are from the family.
+
+**"Position" Interface (2)**: Displays more detailed distance information.
+
+**"Sign in" Interface**: The page provides "Sign in" and "Sign up" buttons, allowing people to either register or log in.
+
+**"Homepage" Interface**: The main page users see when entering the app. This page mainly prompts users to create a family travel plan and displays options like "Place" and "Food." The boxes and buttons at the bottom correspond to the main functions of different interfaces.
+
+**"Input" Interface**: Users input preferences on this page, including the number of people, days, travel budget, etc. The page has a "Save" button to confirm the input information. At the bottom of the interface is a "Share" button, allowing users to share with other users or family members.
+
+**"Vote" Interface**: A page for family members to vote, where the voting items and final results are displayed in a box.
+
+**"Recommend" Interface (1)**: The page displays recommended restaurants, providing information such as restaurant ratings, distance, and prices. Users can choose restaurants based on these recommendations.
+
+**"Recommend" Interface (2)**: Displays images of recommended scenic spots, with a "Near" option to help users select nearby attractions.
+
+**"Search" Interface**: Provides a search function where users can search for attractions or restaurants, and the results are displayed in list form.
+
+**"Personal" Interface**: Users can view personal information and settings, as well as history or saved preferences.
+
+**"Chat Manage" Interface**: Manages different conversations and groups in family chats, helping users view and manage communication information between family members.
+
+
+
 ![pro2](https://github.com/user-attachments/assets/bd8e6fa2-61bf-44ab-89bd-b07c1c21eb6f)
 ### Medium-field prototype
 
