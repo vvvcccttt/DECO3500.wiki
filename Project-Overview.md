@@ -183,6 +183,7 @@ Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisf
 **"Planning" interface**: Lists the schedule of activities for each specific time of day.
 
 ### Low-field prototype version 2
+![pro2](https://github.com/user-attachments/assets/bd8e6fa2-61bf-44ab-89bd-b07c1c21eb6f)
 
 **"Road" Interface**: Displays real-time traffic information, helping users avoid entering dangerous or congested areas.
 
