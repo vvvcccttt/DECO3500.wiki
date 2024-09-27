@@ -215,9 +215,6 @@ Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisf
 
 **"Chat Manage" Interface**: Manages different conversations and groups in family chats, helping users view and manage communication information between family members.
 
-
-
-![pro2](https://github.com/user-attachments/assets/bd8e6fa2-61bf-44ab-89bd-b07c1c21eb6f)
 ### Medium-field prototype
 
 ### high-field prototype
