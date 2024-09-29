@@ -221,6 +221,22 @@ Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisf
 
 ## Functionalies break down
 
+## Ethics
+When designing a family self-driving tour application, the team incorporated the Ethics for Interaction Design framework (Loke & Matthews, 2020) and considered various ethical issues. This approach ensures that while the design meets user needs, it also respects user rights.
+
+**1.Data Security and Privacy**
+
+**Description:** The team's application collects various sensitive information from users. This includes location data, user preferences, and traffic information. Therefore, ensuring that data is not misused and protecting user privacy is crucial to the project.
+
+**Risk: **Data being shared without user consent could lead to privacy breaches and misuse of personal information.
+
+**Mitigation Measures:**
+
+Implement strict data encryption measures to ensure the security of data transmission and storage.
+Comply with relevant data protection regulations, such as the Privacy Act 1988.
+The sharing functionality cannot share user personal data without user operation.
+
+
 ## Reference List
 
 ## Appendix A
