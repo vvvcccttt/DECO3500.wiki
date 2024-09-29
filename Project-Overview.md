@@ -228,7 +228,7 @@ When designing a family self-driving tour application, the team incorporated the
 
 **Description:** The team's application collects various sensitive information from users. This includes location data, user preferences, and traffic information. Therefore, ensuring that data is not misused and protecting user privacy is crucial to the project.
 
-**Risk:**Data being shared without user consent could lead to privacy breaches and misuse of personal information.
+**Risk:** Data being shared without user consent could lead to privacy breaches and misuse of personal information.
 
 **Mitigation Measures:**
 
