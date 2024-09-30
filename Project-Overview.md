@@ -221,7 +221,7 @@ Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisf
 
 ## Functionalies break down
 
-###User Test
+### User Test
 
 Here is a summary of the feedback we received from our user tests, which we have incorporated into our high-fidelity prototype:
 
