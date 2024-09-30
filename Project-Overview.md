@@ -221,7 +221,8 @@ Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisf
 
 ## Functionalies break down
 
-##User Test
+###User Test
+
 Here is a summary of the feedback we received from our user tests, which we have incorporated into our high-fidelity prototype:
 
 1. **Confusion on Destination-Based Plans**: Many users were unclear whether the travel plan was specific to a particular destination. To resolve this, we will now prompt users to select a destination at the beginning of the travel plan creation process. The itinerary will then be structured around the chosen destination.
