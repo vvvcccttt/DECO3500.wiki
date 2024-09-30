@@ -155,7 +155,7 @@ Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisf
 ### Solutions
 
 ## Potential Solutions
-
+## Functionalies break down
 ## Prototypes
 ### Low-field prototype version 1
 ![74460c68c87c1129e712432c3c4fad0](https://github.com/user-attachments/assets/64402a90-0945-41fe-90f5-57241eeb6693)
@@ -220,9 +220,6 @@ Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisf
 ### high-field prototype
 https://www.figma.com/design/IjBCTOEL9jCAlUhvkN8dWb/3500?node-id=1-4&node-type=frame&t=Ra6aOw0YNFcHsprJ-0
 
-
-
-## Functionalies break down
 
 ### User Test
 
