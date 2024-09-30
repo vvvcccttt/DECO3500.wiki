@@ -221,6 +221,21 @@ Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisf
 
 ## Functionalies break down
 
+##User Test
+Here is a summary of the feedback we received from our user tests, which we have incorporated into our high-fidelity prototype:
+
+1. **Confusion on Destination-Based Plans**: Many users were unclear whether the travel plan was specific to a particular destination. To resolve this, we will now prompt users to select a destination at the beginning of the travel plan creation process. The itinerary will then be structured around the chosen destination.
+
+2. **Input Preferences Uncertainty**: Users were unsure whether they needed to input preferences by typing or selecting options. To provide clearer guidance, we decided to offer selectable options rather than text inputs. This will reduce the likelihood of errors and ensure more accurate travel plan generation.
+
+3. **Prioritization Confusion**: Users struggled with the prioritization feature, not knowing how to rank their preferences. To address this, we will introduce a more intuitive priority-ranking system that is easier to understand and use.
+
+4. **Misinterpretation of the Recommended Attractions Page**: Some users thought the recommended attractions page was a navigation page. To clarify its purpose, we plan to add more distinct visual elements, such as different icons in the navigation bar, and provide clearer explanations of why specific recommendations are made.
+
+5. **Unclear Text Boxes on Main Page**: Users did not understand the purpose of the two text boxes under "Create Your Family Trip Plan" on the main page. We will ensure that these text boxes display meaningful content rather than unnecessary additions.
+
+6. **Family Chat Feature and Voting Function**: Many users questioned the necessity of the family chat feature and the voting function. They were unsure how these impacted trip planning. We are reconsidering whether to keep the family chat feature, and if it is retained, we will ensure it has a meaningful impact on the trip planning process, especially with the voting feature.
+
 ## Ethics
 When designing a family self-driving tour application, the team incorporated the Ethics for Interaction Design framework (Loke & Matthews, 2020) and considered various ethical issues. This approach ensures that while the design meets user needs, it also respects user rights.
 
