@@ -245,7 +245,7 @@ When designing a family self-driving tour application, the team incorporated the
 **Mitigation Measures:**
 
 Implement strict data encryption measures to ensure the security of data transmission and storage.
-Comply with relevant data protection regulations, such as the Privacy Act 1988.
+Comply with relevant data protection regulations, such as the Privacy Act 1988 and the General Data Protection Regulation (GDPR).
 The sharing functionality cannot share user personal data without user operation.
 
 **2. Transparency and Informed Consent**
