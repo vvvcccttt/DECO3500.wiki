@@ -248,6 +248,38 @@ Implement strict data encryption measures to ensure the security of data transmi
 Comply with relevant data protection regulations, such as the Privacy Act 1988.
 The sharing functionality cannot share user personal data without user operation.
 
+**2. Transparency and Informed Consent**
+
+**Description:** Users of the application can understand how their data is being used. For example, data may be used to generate travel plans or recommend destinations based on preferences.
+
+**Ethical Risk:** If the application does not clearly display how data is used, this could lead to user distrust or inadvertent misuse of personal data.
+
+**Mitigation Measures:** Provide clear terms of service and privacy policy explanations, as well as transparent information about the recommendation algorithms.
+
+**3. Bias in Recommendation Features:**
+
+**Description:** The application may involve recommending attractions, restaurants, or activities based on user preferences or ratings, thus it is necessary to ensure that recommendations do not exclude specific groups, such as those with accessibility needs.
+
+**Ethical Risk:** If the recommendation system contains algorithmic errors or biases, this could lead to some groups receiving an unfair experience, especially marginalized groups (such as the elderly or disabled).
+
+**Mitigation Measures:** Regularly review the recommendation system to ensure its inclusiveness and diversity, providing fairer and more appropriate suggestions for family road trips.
+
+**4. Impact on Decision-Making Autonomy:**
+
+**Description:** Although the application should simplify the user’s planning process, it should not deprive users of their decision-making autonomy. Users should be able to make final decisions based on their values and preferences, not just rely on the application’s suggestions.
+
+**Ethical Risk:** Over-reliance on automated systems can lead to a lack of critical thinking during operation and restrict users’ decision-making capabilities.
+
+**Mitigation Measures:** The design of the application should ensure that recommendations and options are provided, but the final decision-making power should remain entirely in the users' hands.
+
+**5. Impact on Social Relationships:**
+
+**Description:** The application may change the way families interact during trip planning; it is crucial that the team's project enhances communication and collaboration among family members, rather than replacing these interactions.
+
+**Ethical Risk:** A too-centralized decision-making mechanism may reduce discussion and interaction among family members, affecting family relationships.
+
+**Mitigation Measures:** The application should include features that encourage family members to participate in decision-making, such as voting or wishlist functions, allowing all family members to contribute opinions.
+
 
 ## Reference List
 
