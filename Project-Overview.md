@@ -71,8 +71,6 @@ Observation:
 10.The app should be able to prioritize certain family members' special needs and provide a voting feature to help family resolve differences in opinions and make collective decisions.
 11. Integrated navigation functions and safety reminders, such as real-time weather forecasts and road condition updates, are crucial for ensuring smooth and safe travel. The app should also recommend rest stops and gas stations for long trips.
 
-Evaluations
-Evaluations
 ### Probes
 This overlaps to some extent with the conclusions we derived from the interviews, but still provides some useful insights.
 
