@@ -231,7 +231,7 @@ Here is a summary of the feedback we received from our user tests, which we have
 
 6. **Family Chat Feature and Voting Function**: Many users questioned the necessity of the family chat feature and the voting function. They were unsure how these impacted trip planning. We are reconsidering whether to keep the family chat feature, and if it is retained, we will ensure it has a meaningful impact on the trip planning process, especially with the voting feature.
 
-### high-field prototype
+### High Fidelity Prototype 
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture1.png)
 
 **1."Login(Welcome)" interface**:
