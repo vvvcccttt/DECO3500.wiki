@@ -23,6 +23,11 @@ After further refinement and iteration of the low-fidelity prototype, the team d
 Compared to the first set, the second set of prototypes introduced additional content. This included the "Road" interface, "Location" interface (1), and "Location" interface (2). These new interfaces provided features for displaying real-time traffic information, allowing family members to view the distance between shared attractions and their location, as well as displaying more detailed distance information.
 
 中保真原型图
+**Version 1**
+![74460c68c87c1129e712432c3c4fad0](https://github.com/user-attachments/assets/64402a90-0945-41fe-90f5-57241eeb6693)
+
+**Version 2**
+![pro2](https://github.com/user-attachments/assets/bd8e6fa2-61bf-44ab-89bd-b07c1c21eb6f)
 
 Subsequently, the team invited three members from different families to participate in evaluating the prototypes. Based on the feedback from the evaluation, the team made adjustments and developed a high-fidelity prototype. For the high-fidelity prototype, several key modifications were made:
 
@@ -33,6 +38,9 @@ Visual Design Adjustments: Various visual design elements were optimized for cla
 Additionally, the team reconsidered whether the family chat and voting features were necessary to retain, based on the feedback received during the evaluation.
 
 高保真原型图
+![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture1.png)
+High Fidelity Prototype 
+
 The new high-fidelity prototype is divided into four parts:
 
 Part A consists of the "Login (Welcome)" interface, "Login" interface, "Join" interface, "Sign up" interface, and "Slogan" interface. This section primarily focuses on login methods, registration information, or joining an existing travel plan.
