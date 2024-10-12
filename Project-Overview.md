@@ -14,6 +14,54 @@ Mike is a student in his twenties from Australia, and his family goes on road tr
 
 David plans a family vacation every year with his wife, two children, and elderly parents. Before each trip, they spend amount of time coordinating everyone's needs, including choosing suitable destinations, finding activities and accommodations that cater to all age groups, and ensuring that everyone’s interests are met.  David used to spend several days ensuring every detail was perfect, but the tedious preparations often left him feeling exhausted. The most frustrating part was that despite his extensive planning, unexpected issues could still arise, such as selecting a hotel that wasn't suitable for his elderly parents or finding activities that weren’t child-friendly.
 However, everything changed when he discovered our family vacation planning app. This app can generate a comprehensive travel plan for the whole family. It not only recommends the best destinations and activities based on their needs but also checks accommodations suitable for all age groups and provides real-time traffic and weather updates. Even better, the app includes genuine reviews from other users, allowing David to make informed decisions and ensure that every family member enjoys a pleasant travel experience.
+
+## Ethics
+When designing a family self-driving tour application, the team incorporated the Ethics for Interaction Design framework (Loke & Matthews, 2020) and considered various ethical issues. This approach ensures that while the design meets user needs, it also respects user rights.
+
+**1.Data Security and Privacy**
+
+**Description:** The team's application collects various sensitive information from users. This includes location data, user preferences, and traffic information. Therefore, ensuring that data is not misused and protecting user privacy is crucial to the project.
+
+**Risk:** Data being shared without user consent could lead to privacy breaches and misuse of personal information.
+
+**Mitigation Measures:**
+
+Implement strict data encryption measures to ensure the security of data transmission and storage.
+Comply with relevant data protection regulations, such as the Privacy Act 1988 and the General Data Protection Regulation (GDPR).
+The sharing functionality cannot share user personal data without user operation.
+
+**2. Transparency and Informed Consent**
+
+**Description:** Users of the application can understand how their data is being used. For example, data may be used to generate travel plans or recommend destinations based on preferences.
+
+**Risk:** If the application does not clearly display how data is used, this could lead to user distrust or inadvertent misuse of personal data.
+
+**Mitigation Measures:** Provide clear terms of service and privacy policy explanations, as well as transparent information about the recommendation algorithms.
+
+**3. Bias in Recommendation Features:**
+
+**Description:** The application may involve recommending attractions, restaurants, or activities based on user preferences or ratings, thus it is necessary to ensure that recommendations do not exclude specific groups, such as those with accessibility needs.
+
+**Risk:** If the recommendation system contains algorithmic errors or biases, this could lead to some groups receiving an unfair experience, especially marginalized groups (such as the elderly or disabled).
+
+**Mitigation Measures:** Regularly review the recommendation system to ensure its inclusiveness and diversity, providing fairer and more appropriate suggestions for family road trips.
+
+**4. Impact on Decision-Making Autonomy:**
+
+**Description:** Although the application should simplify the user’s planning process, it should not deprive users of their decision-making autonomy. Users should be able to make final decisions based on their values and preferences, not just rely on the application’s suggestions.
+
+**Risk:** Over-reliance on automated systems can lead to a lack of critical thinking during operation and restrict users’ decision-making capabilities.
+
+**Mitigation Measures:** The design of the application should ensure that recommendations and options are provided, but the final decision-making power should remain entirely in the users' hands.
+
+**5. Impact on Social Relationships:**
+
+**Description:** The application may change the way families interact during trip planning; it is crucial that the team's project enhances communication and collaboration among family members, rather than replacing these interactions.
+
+**Risk:** A too-centralized decision-making mechanism may reduce discussion and interaction among family members, affecting family relationships.
+
+**Mitigation Measures:** The application should include features that encourage family members to participate in decision-making, such as voting or wishlist functions, allowing all family members to contribute opinions.
+
 ## Research Methods
 
 ### Interviews
@@ -348,52 +396,24 @@ This interface displays the vote count for different attractions.
 This interface shows the distance between the user and family members, making it easier for the user to keep track of their family’s locations and reunite or offer help when necessary.
 
 
-## Ethics
-When designing a family self-driving tour application, the team incorporated the Ethics for Interaction Design framework (Loke & Matthews, 2020) and considered various ethical issues. This approach ensures that while the design meets user needs, it also respects user rights.
 
-**1.Data Security and Privacy**
 
-**Description:** The team's application collects various sensitive information from users. This includes location data, user preferences, and traffic information. Therefore, ensuring that data is not misused and protecting user privacy is crucial to the project.
+### Stand Up 1
 
-**Risk:** Data being shared without user consent could lead to privacy breaches and misuse of personal information.
+In Stand Up 1, our content mainly focused on interviews, observations, culture probes, and the implementation of mid-fidelity prototypes.
 
-**Mitigation Measures:**
+Through the interviews, we found that users care about many aspects of travel planning applications. These include whether the app supports personalized route planning, whether it can provide content related to budget management and control, and whether it can adjust flexibly based on real-time traffic conditions. Additionally, the app needs to have good visual support and a simple, easy-to-use interface. It should also be child-friendly and offer comprehensive recommendations for attractions and dining. Ideally, the app would have built-in navigation and safety alerts. Furthermore, it should enable prioritization among family members and offer a voting function for route changes during the trip. The culture probe involved inviting three families to mark the places they visited during their travels. By analyzing their journeys, we further validated some of the conclusions from the interviews (such as the need for flexible route planning, personalized recommendations, and meeting users' diverse needs).
 
-Implement strict data encryption measures to ensure the security of data transmission and storage.
-Comply with relevant data protection regulations, such as the Privacy Act 1988 and the General Data Protection Regulation (GDPR).
-The sharing functionality cannot share user personal data without user operation.
+In terms of prototype design, the group presented two sets of mid-fidelity prototypes. The group hopes that through these prototypes, users can understand how to plan a family trip.
 
-**2. Transparency and Informed Consent**
+The content of the first prototype includes: "Sign in" interface, "Homepage" interface, "Input" interface, "Voting" interface, "Outline" interface, "Recommend" interface (1), "Recommend" interface (2), "Search" interface, "Personal" interface, "Family Chat" interface, and "Planning" interface. By clicking through these interfaces, users can complete registration or login, create plans, share information with family members, vote on attractions (the voting or group chat function promotes collaboration among family members, relating to the concepts of Collaboration and Conversation in social computing), view the overall trip itinerary broken down by day, receive recommendations for attractions and restaurants (this involves knowledge from mobile computing, such as Location-aware technology), search and filter information, view personal information and history, communicate with different family members, and list activities scheduled for specific times each day.
 
-**Description:** Users of the application can understand how their data is being used. For example, data may be used to generate travel plans or recommend destinations based on preferences.
+The second set of prototypes added some features compared to the first. These include the "Road" interface, "Position" interface (1), and "Position" interface (2). These new interfaces allow for the display of real-time traffic information, enabling family members to see the distance between shared attractions and their location, as well as providing more detailed distance information.
 
-**Risk:** If the application does not clearly display how data is used, this could lead to user distrust or inadvertent misuse of personal data.
+Regarding user experience requirements: The group hopes that users can smoothly switch between different functions, not feel confused when facing different interactive interfaces, and quickly complete the process of planning a family trip.
 
-**Mitigation Measures:** Provide clear terms of service and privacy policy explanations, as well as transparent information about the recommendation algorithms.
+Interview: Link or provide images. Probe: Link or provide images. Prototype: Link or provide images.
 
-**3. Bias in Recommendation Features:**
-
-**Description:** The application may involve recommending attractions, restaurants, or activities based on user preferences or ratings, thus it is necessary to ensure that recommendations do not exclude specific groups, such as those with accessibility needs.
-
-**Risk:** If the recommendation system contains algorithmic errors or biases, this could lead to some groups receiving an unfair experience, especially marginalized groups (such as the elderly or disabled).
-
-**Mitigation Measures:** Regularly review the recommendation system to ensure its inclusiveness and diversity, providing fairer and more appropriate suggestions for family road trips.
-
-**4. Impact on Decision-Making Autonomy:**
-
-**Description:** Although the application should simplify the user’s planning process, it should not deprive users of their decision-making autonomy. Users should be able to make final decisions based on their values and preferences, not just rely on the application’s suggestions.
-
-**Risk:** Over-reliance on automated systems can lead to a lack of critical thinking during operation and restrict users’ decision-making capabilities.
-
-**Mitigation Measures:** The design of the application should ensure that recommendations and options are provided, but the final decision-making power should remain entirely in the users' hands.
-
-**5. Impact on Social Relationships:**
-
-**Description:** The application may change the way families interact during trip planning; it is crucial that the team's project enhances communication and collaboration among family members, rather than replacing these interactions.
-
-**Risk:** A too-centralized decision-making mechanism may reduce discussion and interaction among family members, affecting family relationships.
-
-**Mitigation Measures:** The application should include features that encourage family members to participate in decision-making, such as voting or wishlist functions, allowing all family members to contribute opinions.
 
 
 ## Reference List
