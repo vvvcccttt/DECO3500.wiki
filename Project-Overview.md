@@ -204,7 +204,7 @@ Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisf
 ## Potential Solutions
 ## Functionalies break down
 ## Prototypes
-### Low Fidelity Prototype
+### Low-Fidelity Prototype
 
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Low_1.png)
 
