@@ -238,8 +238,72 @@ Sign up 2: Newly registered users need to enter information about countries they
 This promotional page appears after login or registration. A slogan, "Create your family trip plan!" is displayed at the top of the screen, and at the bottom, there is a sliding "Go" button. Sliding the button leads the user to the app's main interface.
 
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture2.png)
+
+1."Input1" Interface:
+Users need to input the countries and cities they want to visit in different fields. This helps the app provide personalized recommendations for routes or activities. By clicking the "+" button next to the fields, users can add multiple countries and cities.
+
+2."Input2" Interface: 
+In this interface, users can set their travel preferences. 
+At the top of the interface, users can input travel dates and the number of people. Additionally, users can input or select the travel budget, accommodation preferences, family members' dietary types, and travel destinations in the corresponding rectangles below. 
+Clicking the "?" button in the "Price" field will navigate to the "Tips" interface. 
+Selecting the "Room" field will help you navigate to the input room interface. 
+Selecting the "Food" field will help you navigate to the input food interface. 
+Selecting the "Place" field will navigate to the input place interface. Clicking the "Next" button at the bottom of the interface will help you navigate to the input example interface.
+
+3."Tips" Interface: This interface will recommend prices to the user. (Showing the region where the selected destination belongs and the average daily costs in that region.)
+
+4."Input Room/Food/Place" Interface:
+Room: Users can choose the type of accommodation (such as RV Camping or Hotel) and the location of the accommodation (e.g., City Center or close to Nature).
+Food: Users can choose the type of restaurant (e.g., Fast food) and dietary preferences (e.g., gluten-free) on this page.
+Place: Users can select their preferred types of attractions, activities, and preferred regions in this interface.
+
+5."Input Example" Interface: 
+Users can input numbers in the number fields on the right side of the interface to rank the priorities of different members. At the bottom of the page, the "Kid" and "Old" buttons represent automated rankings for child-friendly and senior-friendly options, respectively. Users can choose to rank by a single category or activate both buttons to consider both children and seniors. Once the ranking is complete, users can click the "Create" button to save their choices and navigate to the "Outline" interface. If users do not wish to rank, they can skip this step by clicking the "Skip" button at the bottom of the interface.
+
+6."Outline" Interface: 
+This interface provides an overview of the trip plan, displaying the daily activities and attractions in the form of cards. By clicking on different "Day" options on the left side of the interface, users can view the activities and attractions for each day. Clicking on a card will take the user to the "Plan Home" interface.
+
+7."Plan Home" Interface: 
+This interface shows detailed schedule information, including specific time arrangements for visiting different attractions each day and the distances between them. By clicking the "<>" buttons, users can view the detailed schedule for different days. There is a navigation bar at the bottom of the interface, with buttons for accessing different pages. The first "clock button" represents the current interface, the second "map button" represents the "Road" interface, and the third "chat bubble button" represents the "Chat Manage" interface. Clicking the "Preview" button at the bottom right corner will return the user to the "Outline" interface.
+
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture3.png)
+
+1."Road" Interface:
+This interface displays the map's navigation function. At the top of the interface, there is a search bar where users can enter the name of an attraction to navigate to. The system will provide the most suitable route for the user. Below the search bar, there are two buttons: clicking the left "Food" button will navigate to the "Recommend" interface, and clicking the right "Scenery" button will navigate to the "Place Recommend" interface.
+
+2." Recommend" Interface:
+This interface mainly recommends restaurants near the travel destination, showing the distance between the restaurant and the user's current location, as well as the average price range. The number in the upper left corner of the interface represents the restaurant's current overall rating. At the bottom of the interface, different users' reviews of the restaurant are displayed. Users can click the "heart button" at the bottom right to save their favorite restaurants. Below the "heart button" is a "comment button," which users can click to write their own reviews of the restaurant.
+
+3."Place Recommend" Interface: 
+This interface displays nearby recommended attractions as a supplement to the family travel plan. After visiting some planned attractions, if time permits, users can explore nearby sights. In this interface, users can click the "heart button" to save their favorite attractions. The lower half of the interface provides information about nearby attractions, with a "navigation button" on the right side of each description for easy navigation.
+
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture4.png)
+
+1."Chat Manage" Interface: 
+This interface manages different conversations and groups within the family chat, helping users view and manage communication between family members. Clicking on a conversation will take the user to the "Family Chat" interface.
+
+2." Family Chat 1" Interface: 
+At the bottom of this interface, users can type and send messages in the chat box.
+
+3."Family Chat 2" Interface: 
+Clicking the "+" button will display the options for a "Vote" button, a "Position" button, and a "Call" button. Clicking the "Vote" button will navigate to the "Vote" interface.
+
+4."Vote" Interface: 
+Users can input details about the plan in the rectangles provided. Clicking the "+" button allows users to add more attractions and voting options. After clicking the "Create Vote" button, the voting information will be shared in the family group chat.
+
+5."Family Chat 3" Interface:
+This interface displays the voting content that users have shared.
+
+6."Family Chat 4" Interface:
+This interface shows the final results after the voting has been completed. The "Decision" box displays the final vote result, marked with a checkmark, indicating the family's decision on the attraction to visit the next day.
+
+7."Family Chat 5" Interface:
+This interface displays the vote count for different attractions.
+
+8."Position" Interface:
+This interface shows the distance between the user and family members, making it easier for the user to keep track of their family’s locations and reunite or offer help when necessary.
+
+
 
 ### User Test
 
