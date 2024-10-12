@@ -15,14 +15,14 @@ Inspired by the paper "Fusing Traffic Sensor Data for Real-time Road Conditions"
 Additionally, inspired by "Research on Satisfaction of Rural Homestay Tourism in Enshi Autonomous Prefecture of Hubei Province based on IPA Analysis Model," which indicates that users often want to see reviews and perceive good value, the app can develop a review feature. Through an analysis of service quality, this feature would help users find better attractions and dining options, enhancing the overall satisfaction of the trip.
 
 
- Low-Fidelity Prototype
+ **Low-Fidelity Prototype**
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Low_1.png)
 
 After further refinement and iteration of the low-fidelity prototype, the team developed two versions of a mid-fidelity prototype. The first set of prototypes included the following interfaces: "Login," "Home," "Input," "Voting," "Overview," "Recommendation" (1), "Recommendation" (2), "Search," "Profile," "Family Chat," and "Plan." By interacting with these interfaces, users could complete registration or login, create a plan, share information with family members, vote on attractions (fostering collaboration between family members via voting or group chat, incorporating concepts of Collaboration and Conversation from social computing), view the overall trip schedule broken down by day, access recommendations for attractions and restaurants (utilizing location-aware knowledge from mobile computing), search and filter information, view personal details and history, communicate with different family members, and list activities scheduled for specific times each day.
 
 Compared to the first set, the second set of prototypes introduced additional content. This included the "Road" interface, "Location" interface (1), and "Location" interface (2). These new interfaces provided features for displaying real-time traffic information, allowing family members to view the distance between shared attractions and their location, as well as displaying more detailed distance information.
 
-Mid-Fidelity Prototype 
+**Mid-Fidelity Prototype** 
 **Version 1**
 ![74460c68c87c1129e712432c3c4fad0](https://github.com/user-attachments/assets/64402a90-0945-41fe-90f5-57241eeb6693)
 
@@ -37,7 +37,7 @@ Priority Sorting System: A more intuitive priority ranking system was implemente
 Visual Design Adjustments: Various visual design elements were optimized for clarity and usability.
 Additionally, the team reconsidered whether the family chat and voting features were necessary to retain, based on the feedback received during the evaluation.
 
-High Fidelity Prototype 
+**High Fidelity Prototype** 
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture1.png)
 
 The new high-fidelity prototype is divided into four parts:
@@ -51,3 +51,20 @@ Part C contains the "Chat Manage" interface, "Family Chat 1" interface, "Family 
 Part D is made up of the "Road" interface, "Recommend" interface, and "Place Recommend" interface. This section allows users to navigate to attractions and get recommendations for nearby restaurants and attractions based on their location and navigation information. If time permits, users can visit additional attractions suggested by the system.
 
 The team placed the high-fidelity prototype in different family environments and conducted tests using the think-aloud method. Most users were able to smoothly switch between different functions, navigate the various interaction interfaces without confusion, and quickly complete family travel plans and make decisions about travel destinations.
+
+Reference List
+
+Bouillet, E., Chen, B., Cooper, C., Dahlem, D., & Verscheure, O. (2013). Fusing traffic sensor data for real-time road conditions. _Proceedings of First International Workshop on Sensing and Big Data Mining, 571,_ 1–6. https://doi.org/10.1145/2536714.2536722 
+
+
+
+Gollapudi, S., Kollias, K., & Panigrahi, D. (2022). The pit stop problem. Proceedings of the 30th International Conference on Advances in Geographic Information Systems, 150, 1–9. https://doi.org/10.1145/3557915.3560982 
+
+
+Mao, X., Zhuang, S., Koopman, B., & Zuccon, G. (2024). Dense retrieval with continuous explicit feedback for systematic review screening prioritisation. Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval, 2125, 2357–2362. https://doi.org/10.1145/3626772.3657921 
+
+
+
+Liang, S., & Hu, H. (2023). Research on satisfaction of rural homestay tourism in Enshi Autonomous Prefecture of Hubei Province based on IPA Analysis Model. Proceedings of the 2023 6th International Conference on E-Business, Information Management and Computer Science, 2022, 42–49. https://doi.org/10.1145/3644479.3644487 
+
+
