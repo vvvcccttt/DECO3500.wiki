@@ -398,7 +398,7 @@ This interface shows the distance between the user and family members, making it
 
 
 
-### Stand Up 1
+## Stand Up 1
 
 In Stand Up 1, our content mainly focused on interviews, observations, culture probes, and the implementation of mid-fidelity prototypes.
 
