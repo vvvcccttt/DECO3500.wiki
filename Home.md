@@ -23,3 +23,23 @@ Compared to the first set, the second set of prototypes introduced additional co
 
 中保真原型图
 
+Subsequently, the team invited three members from different families to participate in evaluating the prototypes. Based on the feedback from the evaluation, the team made adjustments and developed a high-fidelity prototype. For the high-fidelity prototype, several key modifications were made:
+
+Travel Plan Creation Process: The flow was improved by adding prompts to help users select destinations more easily.
+Preference Input Method: The text input was replaced with selectable options to make it more user-friendly and efficient.
+Priority Sorting System: A more intuitive priority ranking system was implemented to streamline the decision-making process.
+Visual Design Adjustments: Various visual design elements were optimized for clarity and usability.
+Additionally, the team reconsidered whether the family chat and voting features were necessary to retain, based on the feedback received during the evaluation.
+
+高保真原型图
+The new high-fidelity prototype is divided into four parts:
+
+Part A consists of the "Login (Welcome)" interface, "Login" interface, "Join" interface, "Sign up" interface, and "Slogan" interface. This section primarily focuses on login methods, registration information, or joining an existing travel plan.
+
+Part B includes the "Input1" interface, "Input2" interface, "Input Room/Food/Place" interface, "Input example" interface, "Outline" interface, and "Plan Home" interface. Part B mainly covers the itinerary setup process for users. Based on the inputted destination and travel preferences (such as budget and accommodation style), the system creates a personalized travel plan for the user.
+
+Part C contains the "Chat Manage" interface, "Family Chat 1" interface, "Family Chat 2" interface, "Vote" interface, "Family Chat 3" interface, "Family Chat 4" interface, and "Position" interface. Family members can collaborate on or adjust the travel plan through chatting, and voting, and can communicate or check each other's location at any time.
+
+Part D is made up of the "Road" interface, "Recommend" interface, and "Place Recommend" interface. This section allows users to navigate to attractions and get recommendations for nearby restaurants and attractions based on their location and navigation information. If time permits, users can visit additional attractions suggested by the system.
+
+The team placed the high-fidelity prototype in different family environments and conducted tests using the think-aloud method. Most users were able to smoothly switch between different functions, navigate the various interaction interfaces without confusion, and quickly complete family travel plans and make decisions about travel destinations.
