@@ -441,8 +441,11 @@ Part C mainly consists of the "Chat Manage" interface, "Family Chat 1" interface
 Part D mainly includes the "Road" interface, "Recommend" interface, and "Place Recommend" interface. Users can use the system to help navigate to attractions and can get recommendations for nearby restaurants and attractions based on location and navigation information (if users have extra time, they can visit additional attractions based on the system's recommendations).
 
 [Refer to Part A high-fidelity prototype](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture1.png)
+
 [Refer to Part B high-fidelity prototype](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture2.png)
+
 [Refer to Part C high-fidelity prototype](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture4.png)
+
 [Refer to Part D high-fidelity prototype](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture3.png)
 
 
