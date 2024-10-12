@@ -421,6 +421,30 @@ Regarding user experience requirements: The group hopes that users can smoothly 
 [Refer to Prototype 2](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#mid-fidelity-prototype-1)
 
 
+## Stand Up 2
+In Stand Up 2, the team mainly completed the evaluation of the mid-fidelity prototype and finalized the design of the high-fidelity functional prototype.
+
+The project used the think-aloud method to evaluate the mid-fidelity prototype. The team invited members from three different households to participate in the evaluation of the mid-fidelity prototype. During the process, they described what they were doing and shared their opinions on the prototype.
+
+Through user evaluations, the team found that users experienced confusion regarding features such as selecting travel destinations, inputting preferences, prioritizing order, the recommended attractions page, and the text box on the homepage. The team took these insights and incorporated them into the design of the high-fidelity prototype: the team modified the trip planning process (adding prompts for selecting a destination), optimized the preference input method (replacing text input with selectable options), used a more intuitive prioritization system, and adjusted visual design elements. Additionally, the team reconsidered whether the family chat and voting features were necessary to retain.
+
+[Refer to the user evaluation details](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#user-test)
+
+Regarding high-fidelity prototypes, the team presented four parts of the prototype. 
+
+Part A of the prototype consists of the "Login (Welcome)" interface, "Login" interface, "Join" interface, "Sign up" interface, and "Slogan" interface. Part A mainly focuses on functions such as login methods, registration information, or joining existing travel plans. 
+
+Part B of the prototype includes the "Input1" interface, "Input2" interface, "Input Room/Food/Place" interface, "Input example" interface, "Outline" interface, and "Plan Home". Part B is primarily about the user's itinerary setting interface. The system will create personalized travel plans for the user based on the destination and travel preferences entered (budget, accommodation style, etc.).
+
+Part C mainly consists of the "Chat Manage" interface, "Family Chat 1" interface, "Family Chat 2" interface, "Vote" interface, "Family Chat 3" interface, "Family Chat 4" interface, and "Position" interface. Family members can use chat, voting, and other functions to jointly develop or adjust travel plans, and can communicate and check locations at any time.
+
+Part D mainly includes the "Road" interface, "Recommend" interface, and "Place Recommend" interface. Users can use the system to help navigate to attractions and can get recommendations for nearby restaurants and attractions based on location and navigation information (if users have extra time, they can visit additional attractions based on the system's recommendations).
+
+[Refer to Part A high-fidelity prototype](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture1.png)
+[Refer to Part B high-fidelity prototype](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture2.png)
+[Refer to Part C high-fidelity prototype](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture4.png)
+[Refer to Part D high-fidelity prototype](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture3.png)
+
 
 
 
