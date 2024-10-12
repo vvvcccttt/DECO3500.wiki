@@ -16,7 +16,6 @@
 3. Design a draft wireframe for our project
 4. Have three more research papers and two more interviews
 ## Week8
-https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#interviews
 ## Week9
 ## Week10
 ## Week11
