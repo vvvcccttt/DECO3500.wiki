@@ -54,17 +54,24 @@ The team placed the high-fidelity prototype in different family environments and
 
 Reference List
 
-Bouillet, E., Chen, B., Cooper, C., Dahlem, D., & Verscheure, O. (2013). Fusing traffic sensor data for real-time road conditions. _Proceedings of First International Workshop on Sensing and Big Data Mining, 571,_ 1–6. https://doi.org/10.1145/2536714.2536722 
+Bouillet, E., Chen, B., Cooper, C., Dahlem, D., & Verscheure, O. (2013). Fusing traffic sensor data for real-time road conditions. _Proceedings of First International Workshop on Sensing and Big Data Mining, 571,_ 1–6. 
+
+https://doi.org/10.1145/2536714.2536722 
+
+
+Gollapudi, S., Kollias, K., & Panigrahi, D. (2022). The pit stop problem. _Proceedings of the 30th International Conference on Advances in Geographic Information Systems, 150, _1–9. 
+
+https://doi.org/10.1145/3557915.3560982 
+
+
+Mao, X., Zhuang, S., Koopman, B., & Zuccon, G. (2024). Dense retrieval with continuous explicit feedback for systematic review screening prioritisation. _Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval, 2125,_ 2357–2362. 
+
+https://doi.org/10.1145/3626772.3657921 
 
 
 
-Gollapudi, S., Kollias, K., & Panigrahi, D. (2022). The pit stop problem. Proceedings of the 30th International Conference on Advances in Geographic Information Systems, 150, 1–9. https://doi.org/10.1145/3557915.3560982 
+Liang, S., & Hu, H. (2023). Research on satisfaction of rural homestay tourism in Enshi Autonomous Prefecture of Hubei Province based on IPA Analysis Model. _Proceedings of the 2023 6th International Conference on E-Business, Information Management and Computer Science, 2022,_ 42–49.
 
-
-Mao, X., Zhuang, S., Koopman, B., & Zuccon, G. (2024). Dense retrieval with continuous explicit feedback for systematic review screening prioritisation. Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval, 2125, 2357–2362. https://doi.org/10.1145/3626772.3657921 
-
-
-
-Liang, S., & Hu, H. (2023). Research on satisfaction of rural homestay tourism in Enshi Autonomous Prefecture of Hubei Province based on IPA Analysis Model. Proceedings of the 2023 6th International Conference on E-Business, Information Management and Computer Science, 2022, 42–49. https://doi.org/10.1145/3644479.3644487 
+ https://doi.org/10.1145/3644479.3644487 
 
 
