@@ -237,6 +237,9 @@ Sign up 2: Newly registered users need to enter information about countries they
 5."Slogan" interface:
 This promotional page appears after login or registration. A slogan, "Create your family trip plan!" is displayed at the top of the screen, and at the bottom, there is a sliding "Go" button. Sliding the button leads the user to the app's main interface.
 
+![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture2.png)
+![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture3.png)
+![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture4.png)
 
 ### User Test
 
