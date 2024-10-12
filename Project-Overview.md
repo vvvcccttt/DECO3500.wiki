@@ -2,12 +2,15 @@ Welcome to the Team--2 plus 4 wiki!
 
 Team members: Jiawen Li(IT) ,Wei Liu(Com/IT),He Zong(IT),Weiduo Lin（IT）,Yao Xiao(ID),Yuqing Zhang(ID)
 
-# Project Outline
+## Project Outline
 Our project aims to address the following issue: the planning of family road trips differs significantly from that of both self-guided and group tours. This is due to the diverse range of individual preferences within a family, which makes it challenging to develop a concrete plan that accommodates the travel preferences of all family members
 
 
 ## Target audience
 Our target audience includes family groups of all ages, such as newlyweds, families with young children, multi-generational families, and those who love camping. The system is designed to ensure that every type of family can enjoy a tailored and satisfying road trip experience.
+
+## Persona
+![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/Persona/Persona_Mike.jpg)
 
 ### User Stories
 Mike is a student in his twenties from Australia, and his family goes on road trips every two months. They always spend a lot of time discussing and deciding on their travel destinations before each trip. While road trips can be relaxing and enjoyable, they also come with challenges. They might travel a long way to a restaurant only to find it disappointing, or face road congestion along the way. These issues have been a source of frustration for Mike. However, one day, he discovered this new app, and he was thrilled. The app solved many of the problems they faced during their road trips. They no longer needed to spend extensive time planning their trips; instead, they could rely on the app to generate detailed travel plans, check real-time traffic conditions, and read genuine reviews from other users about attractions. This made their travels much more enjoyable and hassle-free.
