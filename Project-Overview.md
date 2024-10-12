@@ -153,11 +153,11 @@ Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisf
 ## Potential Solutions
 ## Functionalies break down
 ## Prototypes
-### Low-field prototype 
+### Low Fidelity Prototype
 
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Low_1.png)
 
-### Mid-field prototype version 1
+### Medium Fidelity Prototype version 1
 ![74460c68c87c1129e712432c3c4fad0](https://github.com/user-attachments/assets/64402a90-0945-41fe-90f5-57241eeb6693)
 
 **"Sign in" interface**: The page provides "Sign in" and "Sign up" buttons, allowing people to perform registration or login actions.
@@ -182,7 +182,7 @@ Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisf
 
 **"Planning" interface**: Lists the schedule of activities for each specific time of day.
 
-### Mid-field prototype version 2
+### Medium Fidelity Prototype version 2
 ![pro2](https://github.com/user-attachments/assets/bd8e6fa2-61bf-44ab-89bd-b07c1c21eb6f)
 
 **"Road" Interface**: Displays real-time traffic information, helping users avoid entering dangerous or congested areas.
@@ -214,8 +214,6 @@ Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisf
 **"Personal" Interface**: Users can view personal information and settings, as well as history or saved preferences.
 
 **"Chat Manage" Interface**: Manages different conversations and groups in family chats, helping users view and manage communication information between family members.
-
-### Medium-field prototype
 
 ### User Test
 
