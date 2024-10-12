@@ -217,24 +217,29 @@ Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisf
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture1.png)
 
 **1."Login(Welcome)" interface**:
+
 Users can choose to click the "Login" or "Join" button, depending on whether they want to log in or join an existing plan.
 At the bottom, the "Let’s Sign up" is a prompt text, which, when clicked, guides users to the "Sign up" screen for registration.
 
 **2."Login" interface**:
+
 This is the login interface where users enter their email/phone number and password in the provided rectangles to log in.
 The "Enter" button is used to submit the login information.
 The "Other" button provides other login options, such as logging in via a Google account or other third-party platforms.
 
 **3."Join" interface**:
+
 This interface is for joining an existing travel plan. Users can input a specific link and safe password into the two rectangles to join an existing travel plan directed by the link.
 The "Join Now" button is used to submit and join the plan.
 
 **4."Sign up" interface**:
+
 Sign up 1: Users can enter their username, password, email, and phone number in different rectangles, then click the "Create Account" button to submit and create a new account.
 
 Sign up 2: Newly registered users need to enter information about countries they have visited, which helps the app recommend relevant travel destinations. The "Complete" button is used to submit and finish registration. If users prefer not to provide country information, they can click the "Skip" button to bypass this step and complete the registration.
 
 **5."Slogan" interface**:
+
 This promotional page appears after login or registration. A slogan, "Create your family trip plan!" is displayed at the top of the screen, and at the bottom, there is a sliding "Go" button. Sliding the button leads the user to the app's main interface.
 
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture2.png)
