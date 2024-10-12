@@ -15,14 +15,14 @@ Inspired by the paper "Fusing Traffic Sensor Data for Real-time Road Conditions"
 Additionally, inspired by "Research on Satisfaction of Rural Homestay Tourism in Enshi Autonomous Prefecture of Hubei Province based on IPA Analysis Model," which indicates that users often want to see reviews and perceive good value, the app can develop a review feature. Through an analysis of service quality, this feature would help users find better attractions and dining options, enhancing the overall satisfaction of the trip.
 
 
-低保真原型图
+ Low-Fidelity Prototype
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Low_1.png)
 
 After further refinement and iteration of the low-fidelity prototype, the team developed two versions of a mid-fidelity prototype. The first set of prototypes included the following interfaces: "Login," "Home," "Input," "Voting," "Overview," "Recommendation" (1), "Recommendation" (2), "Search," "Profile," "Family Chat," and "Plan." By interacting with these interfaces, users could complete registration or login, create a plan, share information with family members, vote on attractions (fostering collaboration between family members via voting or group chat, incorporating concepts of Collaboration and Conversation from social computing), view the overall trip schedule broken down by day, access recommendations for attractions and restaurants (utilizing location-aware knowledge from mobile computing), search and filter information, view personal details and history, communicate with different family members, and list activities scheduled for specific times each day.
 
 Compared to the first set, the second set of prototypes introduced additional content. This included the "Road" interface, "Location" interface (1), and "Location" interface (2). These new interfaces provided features for displaying real-time traffic information, allowing family members to view the distance between shared attractions and their location, as well as displaying more detailed distance information.
 
-中保真原型图
+Mid-Fidelity Prototype 
 **Version 1**
 ![74460c68c87c1129e712432c3c4fad0](https://github.com/user-attachments/assets/64402a90-0945-41fe-90f5-57241eeb6693)
 
@@ -37,9 +37,8 @@ Priority Sorting System: A more intuitive priority ranking system was implemente
 Visual Design Adjustments: Various visual design elements were optimized for clarity and usability.
 Additionally, the team reconsidered whether the family chat and voting features were necessary to retain, based on the feedback received during the evaluation.
 
-高保真原型图
-![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture1.png)
 High Fidelity Prototype 
+![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture1.png)
 
 The new high-fidelity prototype is divided into four parts:
 
