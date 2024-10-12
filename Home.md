@@ -52,7 +52,7 @@ Part D is made up of the "Road" interface, "Recommend" interface, and "Place Rec
 
 The team placed the high-fidelity prototype in different family environments and conducted tests using the think-aloud method. Most users were able to smoothly switch between different functions, navigate the various interaction interfaces without confusion, and quickly complete family travel plans and make decisions about travel destinations.
 
-Reference List
+                                                                Reference List
 
 Bouillet, E., Chen, B., Cooper, C., Dahlem, D., & Verscheure, O. (2013). Fusing traffic sensor data for real-time road conditions. _Proceedings of First International Workshop on Sensing and Big Data Mining, 571,_ 1–6. 
 
