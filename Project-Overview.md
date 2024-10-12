@@ -412,10 +412,13 @@ The second set of prototypes added some features compared to the first. These in
 
 Regarding user experience requirements: The group hopes that users can smoothly switch between different functions, not feel confused when facing different interactive interfaces, and quickly complete the process of planning a family trip.
 
- [Interview](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#interviews)
- [Probes](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#probes)
-[Prototype 1]( https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#mid-fidelity-prototype)
-[Prototype 2](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#mid-fidelity-prototype-1)
+ [Refer to Interview](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#interviews)
+
+ [Refer to Probes](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#probes)
+
+[Refer to Prototype 1]( https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#mid-fidelity-prototype)
+
+[Refer to Prototype 2](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#mid-fidelity-prototype-1)
 
 
 
