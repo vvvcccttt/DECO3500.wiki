@@ -71,53 +71,6 @@ Inaccurate or inconsistent inputs can lead to suboptimal decisions and dissatisf
 ## Potential Solutions
 ## Functionalies break down
 
-## Ethics
-When designing a family self-driving tour application, the team incorporated the Ethics for Interaction Design framework (Loke & Matthews, 2020) and considered various ethical issues. This approach ensures that while the design meets user needs, it also respects user rights.
-
-**1.Data Security and Privacy**
-
-**Description:** The team's application collects various sensitive information from users. This includes location data, user preferences, and traffic information. Therefore, ensuring that data is not misused and protecting user privacy is crucial to the project.
-
-**Risk:** Data being shared without user consent could lead to privacy breaches and misuse of personal information.
-
-**Mitigation Measures:**
-
-Implement strict data encryption measures to ensure the security of data transmission and storage.
-Comply with relevant data protection regulations, such as the Privacy Act 1988 and the General Data Protection Regulation (GDPR).
-The sharing functionality cannot share user personal data without user operation.
-
-**2. Transparency and Informed Consent**
-
-**Description:** Users of the application can understand how their data is being used. For example, data may be used to generate travel plans or recommend destinations based on preferences.
-
-**Risk:** If the application does not clearly display how data is used, this could lead to user distrust or inadvertent misuse of personal data.
-
-**Mitigation Measures:** Provide clear terms of service and privacy policy explanations, as well as transparent information about the recommendation algorithms.
-
-**3. Bias in Recommendation Features:**
-
-**Description:** The application may involve recommending attractions, restaurants, or activities based on user preferences or ratings, thus it is necessary to ensure that recommendations do not exclude specific groups, such as those with accessibility needs.
-
-**Risk:** If the recommendation system contains algorithmic errors or biases, this could lead to some groups receiving an unfair experience, especially marginalized groups (such as the elderly or disabled).
-
-**Mitigation Measures:** Regularly review the recommendation system to ensure its inclusiveness and diversity, providing fairer and more appropriate suggestions for family road trips.
-
-**4. Impact on Decision-Making Autonomy:**
-
-**Description:** Although the application should simplify the user’s planning process, it should not deprive users of their decision-making autonomy. Users should be able to make final decisions based on their values and preferences, not just rely on the application’s suggestions.
-
-**Risk:** Over-reliance on automated systems can lead to a lack of critical thinking during operation and restrict users’ decision-making capabilities.
-
-**Mitigation Measures:** The design of the application should ensure that recommendations and options are provided, but the final decision-making power should remain entirely in the users' hands.
-
-**5. Impact on Social Relationships:**
-
-**Description:** The application may change the way families interact during trip planning; it is crucial that the team's project enhances communication and collaboration among family members, rather than replacing these interactions.
-
-**Risk:** A too-centralized decision-making mechanism may reduce discussion and interaction among family members, affecting family relationships.
-
-**Mitigation Measures:** The application should include features that encourage family members to participate in decision-making, such as voting or wishlist functions, allowing all family members to contribute opinions.
-
 ## Research Methods
 
 ### Interviews
@@ -203,6 +156,54 @@ Design insights: In future iterations of the prototype, attention could be given
 The third recorded family shows a strong interest in nature reserves and wildlife attractions, such as Billabong Zoo, Solitary Islands Marine Park, Koala Hospital Track, and Worimi Conservation Lands. Their travel destinations also focus on several beaches and resorts, indicating their emphasis on seaside relaxation and a preference for a blend of comfort and nature.
 
 Design insights: The family has marked locations ranging from cities to nature reserves and resorts, which suggests diverse travel needs. Therefore, the functionality of our project should include flexible customizable route options to accommodate their varied interests, from urban areas to natural reserves.
+
+## Ethics
+When designing a family self-driving tour application, the team incorporated the Ethics for Interaction Design framework (Loke & Matthews, 2020) and considered various ethical issues. This approach ensures that while the design meets user needs, it also respects user rights.
+
+**1.Data Security and Privacy**
+
+**Description:** The team's application collects various sensitive information from users. This includes location data, user preferences, and traffic information. Therefore, ensuring that data is not misused and protecting user privacy is crucial to the project.
+
+**Risk:** Data being shared without user consent could lead to privacy breaches and misuse of personal information.
+
+**Mitigation Measures:**
+
+Implement strict data encryption measures to ensure the security of data transmission and storage.
+Comply with relevant data protection regulations, such as the Privacy Act 1988 and the General Data Protection Regulation (GDPR).
+The sharing functionality cannot share user personal data without user operation.
+
+**2. Transparency and Informed Consent**
+
+**Description:** Users of the application can understand how their data is being used. For example, data may be used to generate travel plans or recommend destinations based on preferences.
+
+**Risk:** If the application does not clearly display how data is used, this could lead to user distrust or inadvertent misuse of personal data.
+
+**Mitigation Measures:** Provide clear terms of service and privacy policy explanations, as well as transparent information about the recommendation algorithms.
+
+**3. Bias in Recommendation Features:**
+
+**Description:** The application may involve recommending attractions, restaurants, or activities based on user preferences or ratings, thus it is necessary to ensure that recommendations do not exclude specific groups, such as those with accessibility needs.
+
+**Risk:** If the recommendation system contains algorithmic errors or biases, this could lead to some groups receiving an unfair experience, especially marginalized groups (such as the elderly or disabled).
+
+**Mitigation Measures:** Regularly review the recommendation system to ensure its inclusiveness and diversity, providing fairer and more appropriate suggestions for family road trips.
+
+**4. Impact on Decision-Making Autonomy:**
+
+**Description:** Although the application should simplify the user’s planning process, it should not deprive users of their decision-making autonomy. Users should be able to make final decisions based on their values and preferences, not just rely on the application’s suggestions.
+
+**Risk:** Over-reliance on automated systems can lead to a lack of critical thinking during operation and restrict users’ decision-making capabilities.
+
+**Mitigation Measures:** The design of the application should ensure that recommendations and options are provided, but the final decision-making power should remain entirely in the users' hands.
+
+**5. Impact on Social Relationships:**
+
+**Description:** The application may change the way families interact during trip planning; it is crucial that the team's project enhances communication and collaboration among family members, rather than replacing these interactions.
+
+**Risk:** A too-centralized decision-making mechanism may reduce discussion and interaction among family members, affecting family relationships.
+
+**Mitigation Measures:** The application should include features that encourage family members to participate in decision-making, such as voting or wishlist functions, allowing all family members to contribute opinions.
+
 
 
 ## Prototypes
