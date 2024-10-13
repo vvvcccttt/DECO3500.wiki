@@ -85,18 +85,18 @@ The app needs to include child-friendly recommendations and content, such as att
 
 
 ### Observations
-Observation Key findings (See Appendix B):
-1.Families have diverse needs and preferences, and it is crucial for the app to consolidate these into a single, cohesive plan. This requires a balance between individual family member preferences and collective needs.
-2.Users prefer personalized recommendations tailored to their specific needs rather than generic, popular attractions. The app should prioritize user-specific preferences over popularity.
-3.Families value budget-friendly options and want the app to help them manage expenses by recommending suitable accommodations, dining, and activities within their set budget.
-4. Real-time updates on road conditions, traffic, and weather are essential for users to make informed decisions and adjust their itineraries as needed. The app should provide this information and allow for flexible itinerary changes.
-5. The app should offer multi-language support to ensure all family members can use it easily.
-6.Many family tourist prefer to make decisions based on images and videos. The app should provide rich visual content to facilitate quick and informed decision-making.
-7.For families with children, the app should offer child-friendly recommendations and content to engage  them during the decision-making process.
-8.Emphasize the importance of a simple and easy-to-use interface. The app should avoid complexity and provide only essential options to improve the user experience.
-9.The app should combine recommendations for attractions, dining, and scenic views, ensuring affordability and family-friendliness.
-10.The app should be able to prioritize certain family members' special needs and provide a voting feature to help family resolve differences in opinions and make collective decisions.
-11. Integrated navigation functions and safety reminders, such as real-time weather forecasts and road condition updates, are crucial for ensuring smooth and safe travel. The app should also recommend rest stops and gas stations for long trips.
+Observation Key findings (See Appendix B):<br/>
+1.Families have diverse needs and preferences, and it is crucial for the app to consolidate these into a single, cohesive plan. This requires a balance between individual family member preferences and collective needs.<br/>
+2.Users prefer personalized recommendations tailored to their specific needs rather than generic, popular attractions. The app should prioritize user-specific preferences over popularity.<br/>
+3.Families value budget-friendly options and want the app to help them manage expenses by recommending suitable accommodations, dining, and activities within their set budget.<br/>
+4. Real-time updates on road conditions, traffic, and weather are essential for users to make informed decisions and adjust their itineraries as needed. The app should provide this information and allow for flexible itinerary changes.<br/>
+5. The app should offer multi-language support to ensure all family members can use it easily.<br/>
+6.Many family tourist prefer to make decisions based on images and videos. The app should provide rich visual content to facilitate quick and informed decision-making.<br/>
+7.For families with children, the app should offer child-friendly recommendations and content to engage  them during the decision-making process.<br/>
+8.Emphasize the importance of a simple and easy-to-use interface. The app should avoid complexity and provide only essential options to improve the user experience.<br/>
+9.The app should combine recommendations for attractions, dining, and scenic views, ensuring affordability and family-friendliness.<br/>
+10.The app should be able to prioritize certain family members' special needs and provide a voting feature to help family resolve differences in opinions and make collective decisions.<br/>
+11. Integrated navigation functions and safety reminders, such as real-time weather forecasts and road condition updates, are crucial for ensuring smooth and safe travel. The app should also recommend rest stops and gas stations for long trips.<br/>
 
 ### Probes
 This overlaps to some extent with the conclusions we derived from the interviews, but still provides some useful insights.
@@ -139,50 +139,7 @@ When designing a family self-driving tour application, the team incorporated the
 |Impact on Decision-Making Autonomy|The app may limit users' critical thinking and autonomy by overly relying on automated suggestions.|Medium|Medium|Users may lose autonomy in trip planning, leading to reduced decision-making capability and satisfaction with the trip.|- Ensure users have the final decision-making power.<br/>- Provide options alongside recommendations for personalized planning.|No|
 |Impact on Social Relationships|The app might centralize decisions and reduce family communication during trip planning.|Low|Medium|Family members may interact less, leading to reduced collaboration and engagement, affecting social dynamics during the planning process.|- Include features like voting or wishlists to promote family collaboration.<br/>- Encourage shared decision-making and communication in the planning process.| No|
 
-**1.Data Security and Privacy**
-
-**Description:** The team's application collects various sensitive information from users. This includes location data, user preferences, and traffic information. Therefore, ensuring that data is not misused and protecting user privacy is crucial to the project.
-
-**Risk:** Data being shared without user consent could lead to privacy breaches and misuse of personal information.
-
-**Mitigation Measures:**
-
-Implement strict data encryption measures to ensure the security of data transmission and storage.
-Comply with relevant data protection regulations, such as the Privacy Act 1988 and the General Data Protection Regulation (GDPR).
-The sharing functionality cannot share user personal data without user operation.
-
-**2. Transparency and Informed Consent**
-
-**Description:** Users of the application can understand how their data is being used. For example, data may be used to generate travel plans or recommend destinations based on preferences.
-
-**Risk:** If the application does not clearly display how data is used, this could lead to user distrust or inadvertent misuse of personal data.
-
-**Mitigation Measures:** Provide clear terms of service and privacy policy explanations, as well as transparent information about the recommendation algorithms.
-
-**3. Bias in Recommendation Features:**
-
-**Description:** The application may involve recommending attractions, restaurants, or activities based on user preferences or ratings, thus it is necessary to ensure that recommendations do not exclude specific groups, such as those with accessibility needs.
-
-**Risk:** If the recommendation system contains algorithmic errors or biases, this could lead to some groups receiving an unfair experience, especially marginalized groups (such as the elderly or disabled).
-
-**Mitigation Measures:** Regularly review the recommendation system to ensure its inclusiveness and diversity, providing fairer and more appropriate suggestions for family road trips.
-
-**4. Impact on Decision-Making Autonomy:**
-
-**Description:** Although the application should simplify the user’s planning process, it should not deprive users of their decision-making autonomy. Users should be able to make final decisions based on their values and preferences, not just rely on the application’s suggestions.
-
-**Risk:** Over-reliance on automated systems can lead to a lack of critical thinking during operation and restrict users’ decision-making capabilities.
-
-**Mitigation Measures:** The design of the application should ensure that recommendations and options are provided, but the final decision-making power should remain entirely in the users' hands.
-
-**5. Impact on Social Relationships:**
-
-**Description:** The application may change the way families interact during trip planning; it is crucial that the team's project enhances communication and collaboration among family members, rather than replacing these interactions.
-
-**Risk:** A too-centralized decision-making mechanism may reduce discussion and interaction among family members, affecting family relationships.
-
-**Mitigation Measures:** The application should include features that encourage family members to participate in decision-making, such as voting or wishlist functions, allowing all family members to contribute opinions.
-
+In conclusion, while the design process has effectively addressed current ethical challenges, the dynamic nature of technology and its usage in family-oriented applications calls for continuous risk monitoring and improvement. Ensuring user privacy, promoting autonomy, combating bias, and fostering social connection are not one-time goals but ongoing commitments. By integrating flexible, adaptive solutions and staying proactive about risks, FamTrip can remain a trusted and ethical tool for family road trips into the future.
 
 
 ## Prototypes
