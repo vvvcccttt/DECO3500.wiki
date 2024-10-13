@@ -184,8 +184,8 @@ In conclusion, while the design process has effectively addressed current ethica
 
 Here is a summary of the feedback we received from our user tests, which we have incorporated into our Mid-fidelity prototype:
 
-### Stand-up one
-In Stand Up 1, our content mainly focused on interviews, observations, culture probes, and the implementation of mid-fidelity prototypes.
+## Stand Up one
+In Stand Up one, our content mainly focused on interviews, observations, culture probes, and the implementation of mid-fidelity prototypes.
 
 Through the interviews, we found that users care about many aspects of travel planning applications. These include whether the app supports personalized route planning, whether it can provide content related to budget management and control, and whether it can adjust flexibly based on real-time traffic conditions. Additionally, the app needs to have good visual support and a simple, easy-to-use interface. It should also be child-friendly and offer comprehensive recommendations for attractions and dining. Ideally, the app would have built-in navigation and safety alerts. Furthermore, it should enable prioritization among family members and offer a voting function for route changes during the trip. The culture probe involved inviting three families to mark the places they visited during their travels. By analyzing their journeys, we further validated some of the conclusions from the interviews (such as the need for flexible route planning, personalized recommendations, and meeting users' diverse needs).
 
@@ -353,16 +353,7 @@ This interface displays the vote count for different attractions.
 
 This interface shows the distance between the user and family members, making it easier for the user to keep track of their family’s locations and reunite or offer help when necessary.
 
-### Stand-up two
-### User Test: High-Fidelity Prototypes
-
-
-## Stand Up 1
-
-
-
-
-## Stand Up 2
+## Stand-up two
 In Stand Up 2, the team mainly completed the evaluation of the mid-fidelity prototype and finalized the design of the high-fidelity functional prototype.
 
 The project used the think-aloud method to evaluate the mid-fidelity prototype. The team invited members from three different households to participate in the evaluation of the mid-fidelity prototype. During the process, they described what they were doing and shared their opinions on the prototype.
@@ -388,8 +379,7 @@ Part D mainly includes the "Road" interface, "Recommend" interface, and "Place R
 [Refer to Part C high-fidelity prototype](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture4.png)
 
 [Refer to Part D high-fidelity prototype](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture3.png)
-
-
+### User Test: High-Fidelity Prototypes
 
 
 ## Reference List
