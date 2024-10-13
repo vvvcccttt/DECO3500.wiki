@@ -61,52 +61,31 @@ Implication:
 |[Don't just fly](https://dontjustfly.com/plan-family-road-trip/)|1."Don't Just Fly" offers a holistic approach to trip planning by integrating flights, accommodations, and activities into one platform. This can simplify the planning process for families by providing all necessary elements in one place.<br/>2.The platform boasts an intuitive design that makes it easy for users to navigate, select options, and customize their itineraries. This enhances user experience, especially for families who may have varying levels of tech-savviness.<br/>3.It provides personalized recommendations based on user preferences, which can help families discover suitable attractions, restaurants, and activities tailored to their interests.<br/>4.The site encourages family collaboration in the planning process, allowing multiple family members to contribute their preferences and ideas, which can lead to a more inclusive experience.<br/>5.The platform allows users to adjust their plans easily, accommodating changing preferences or unexpected circumstances, which is valuable for family trips.|1.While it offers personalized recommendations, there may be limitations in how extensively users can customize their itineraries beyond the suggestions provided by the platform.<br/>2.Over-reliance on the application could diminish the spontaneity and adventure that often accompany family road trips, as families might feel compelled to stick closely to the recommended itinerary.<br/>3.Collecting sensitive information to provide personalized recommendations may raise privacy concerns among users, especially families who prioritize data security.<br/>4.The algorithmic recommendations could unintentionally favor certain attractions or experiences, potentially leading to an exclusion of diverse options that cater to all family members’ needs.|1.Ensure "FamTrip" offers robust customization options, allowing users to create detailed itineraries tailored to their specific preferences, including the ability to add, remove, or modify activities freely.<br/>2. Design the application to encourage flexibility and spontaneity, perhaps by integrating features that allow for real-time adjustments or suggesting unplanned stops based on user interests.<br/>3.Prioritize user data privacy by implementing transparent data collection practices and giving users control over what information is shared and for what purpose.<br/>4.Incorporate diverse datasets to train recommendation algorithms, and regularly review them to minimize bias. Allow users to indicate specific needs or preferences, such as accessibility options, to tailor recommendations.<br/>5.Enhance collaboration features by introducing interactive tools like shared planning sessions, voting on activities, or commenting on suggestions to foster deeper family involvement and discussion.|1.Take inspiration from the comprehensiveness of "Don't Just Fly" but ensure "FamTrip" offers deeper customization features. Allow users to build itineraries from scratch or significantly adjust recommended plans to suit individual family needs.<br/>2.Focus on empowering users to retain decision-making autonomy. While recommendations are helpful, emphasize that the final choices should rest with the users. Incorporating features that allow users to easily accept, reject, or modify suggestions could enhance this autonomy.<br/>3.Incorporate robust collaboration tools that facilitate real-time discussion and input from all family members. Features like shared wish lists, voting systems, and discussion forums could further enhance family engagement and decision-making.<br/>4.Prioritize transparency in how user data is used, ensuring families understand what information is collected and how it is employed. This could build trust and address privacy concerns effectively.<br/>5.Implement continuous review processes for recommendation algorithms to address potential biases. Use diverse data sources to ensure that all family members, including marginalized groups, have access to suitable suggestions.<br/>6.While planning is important, consider integrating elements that encourage spontaneity, such as last-minute suggestions or nearby attractions that families can explore on a whim.<br/>|
 |[ytravel](https://www.ytravelblog.com/how-to-plan-road-trip-with-kids/)|1.YTravel offers actionable advice specifically designed for families traveling with children. This includes guidance on packing efficiently, managing travel schedules, and keeping kids entertained during long journeys. Such practical tips are invaluable for parents, addressing common challenges they face and ensuring a smoother travel experience.<br/>2.The site provides detailed information about family-friendly destinations, highlighting attractions, accommodations, and activities that are suitable for kids. This insight helps families make informed decisions about where to go and what to see, catering to their specific interests and needs.<br/>3.YTravel fosters a sense of community by encouraging readers to share their own travel experiences and tips in the comments section. This interaction helps families feel connected and supported, as they gain real-world insights and suggestions from other travelers who have similar experiences.<br/>4.The platform includes a diverse range of content types, such as articles, checklists, and downloadable resources. This variety caters to different learning styles and preferences, making the trip planning process more engaging and accessible for families.<br/>|1.YTravel primarily features static content, which may lack dynamic, personalized suggestions for users. This limitation could hinder families seeking a more customized planning experience.<br/>2.The engagement on YTravel is mainly through comments, which may not facilitate active collaboration among family members during the planning process.<br/>3.YTravel does not leverage technology to streamline the planning process, potentially making it cumbersome for families to gather all necessary information and create a cohesive itinerary.<br/>4.With a wide array of tips and suggestions, users may feel overwhelmed by the information available, making it challenging to prioritize what is most relevant for their trip.<br/>5.YTravel emphasizes content, which may lead to a lack of focus on experiential aspects of travel, such as family bonding and shared experiences.|1.Implement personalized recommendations that adapt based on user preferences, trip details, and real-time data to enhance the planning experience.<br/>2.Incorporate interactive features such as collaborative itineraries, voting mechanisms, and group discussions, enabling real-time planning and decision-making among family members.<br/>3.Utilize technology to create a seamless trip planning experience, integrating tools for route optimization, real-time traffic updates, and dynamic activity suggestions based on user preferences.<br/>4.Use user-friendly interfaces and intelligent filtering options to present the most relevant information based on user profiles, ensuring families can easily find and focus on what matters most.<br/>5.Design the application to prioritize experiential elements, encouraging families to create meaningful memories together through integrated activities and collaborative planning features.|1.Ensure that recommendations evolve based on user interactions, preferences, and trip parameters.<br/>2.Develop features that encourage active participation among family members during the planning process, fostering teamwork and shared decision-making.<br/>3.Streamline the planning process through real-time updates, smart itineraries, and tech-driven recommendations.<br/>4.Provide intelligent filtering systems to help families prioritize information and avoid feeling overwhelmed.<br/>5.Focus not just on planning logistics but also on enriching family interactions and experiences during the trip.|
 |[My NRMA](https://www.mynrma.com.au/travel/trip-planner)|1.My NRMA provides a comprehensive trip planning tool that integrates various travel elements, including route mapping, accommodation booking, and activity suggestions. This all-in-one functionality simplifies the planning process, making it convenient for families to organize their trips in one place.<br/>2.The platform offers real-time updates on traffic conditions, road closures, and other relevant travel information. This feature allows families to adjust their plans dynamically, ensuring a smoother travel experience and minimizing potential disruptions during their trip.<br/>3.My NRMA has a well-designed, user-friendly interface that makes it easy for families to navigate through different planning options. This accessibility is crucial for users of all ages, ensuring that everyone in the family can contribute to the planning process without difficulty.<br/>4.The platform emphasizes safety by providing information about road conditions, safety tips, and vehicle checks. This focus on safety is particularly important for families, as it helps them prepare adequately for their journey and avoid potential hazards.<br/>5.My NRMA features local insights and tips from the NRMA community, helping families discover lesser-known attractions and activities. This local knowledge can enhance the travel experience by guiding families to unique and enjoyable destinations.|1.While My NRMA offers robust planning features, it may lack the level of personalization that families seek in a trip planning tool. Users might find the recommendations too generic and not tailored to their specific preferences or needs.<br/>2.The platform's reliance on real-time data means that users need consistent internet access to fully utilize its features. This can be a limitation for families traveling in remote areas with poor connectivity.<br/>3.With the extensive information available on My NRMA, users may experience information overload, making it challenging to sift through details to find what is most relevant for their trip.<br/>4.The platform lacks features that actively engage family members in the planning process. This might lead to reduced collaboration and decision-making among family members.<br/>5.While My NRMA emphasizes practical aspects of trip planning, it may not sufficiently prioritize the experiential side of travel, such as family bonding and shared activities.|1.Implement a highly personalized recommendation system that adapts to individual family members’ preferences, interests, and past travel experiences, ensuring more relevant suggestions.<br/>2.Consider offline functionalities that allow users to download essential information and itineraries in advance, enabling families to access their plans without needing continuous internet access.<br/>3.Incorporate intelligent filtering options and user-friendly interfaces to help families focus on the most pertinent information, enhancing their overall planning experience.<br/>4.Introduce interactive planning tools that facilitate discussions and voting on itinerary choices, enabling all family members to contribute their preferences and ideas collaboratively.<br/>5.Design the application to highlight experiential features, such as shared activities and fun suggestions, which can foster family bonding and create memorable experiences during the trip.|1.Implement a sophisticated personalization system that tailors recommendations to individual family members' preferences, interests, and past travel experiences. This will ensure that suggestions are relevant and appealing to everyone in the family.<br/>2.Develop features that allow users to download itineraries, maps, and essential information for offline access. This will cater to families traveling in remote areas with limited internet connectivity, ensuring they can access their plans anytime.<br/>3.Incorporate intelligent filtering tools that help users easily navigate the wealth of information available. By allowing families to prioritize and highlight what is most relevant for their trip, the planning process can become more streamlined and less overwhelming.<br/>4.Introduce interactive features that encourage family members to engage actively in the planning process. Tools such as shared itineraries, voting mechanisms for activities, and comment sections for discussing options will promote collaboration and inclusivity.<br/>5.Design the application to emphasize the experiential aspects of travel, such as family bonding and shared adventures. Include features that suggest activities that foster interaction and connection among family members, ensuring a memorable travel experience.<br/>6.Consider incorporating community-driven features that offer local insights and tips from other users or families. This will help families discover unique attractions and hidden gems, enriching their travel experience and making it more enjoyable.<br/>7.Include tools that provide families with important safety information, such as road conditions, emergency contacts, and vehicle maintenance tips. This emphasis on safety will help families feel more secure and prepared for their travels.|
-## Potential Solutions
-## Functionalies break down
 
+## Research Methods
 ### Interviews
-Interview funding:(1) When we first designed the software, we wanted to use AI calculations to rank multiple user needs in order of priority, but through interviews, we realized that in a family, users may prefer that everyone's ideas be taken into account, and that our design should not be about determining which need is more important, but about how to make a plan that can consolidate multiple, different needs in a single plan.
-(2)Most of the existing software on the market in recommending attractions will give priority to recommending popular attractions, we want to design a more personalized recommendation according to the user's needs to recommend rather than blindly recommend, for example, some families want their trip more casual and relaxed, some families want to go to the cost-effective some of the attractions of the tour.
+Here’s the detailed design insights for FamTrip
+Based on Tommy’s interview (See Appendix A), "If the app can put all this in one plan, that would be good. Because then we all get something, and maybe my parents won’t only do city things."
+The app needs to provide personalized route planning based on the different needs of family members. For example, parents may prefer natural landscapes and affordable dining, while children might be more interested in entertainment venues like amusement parks or zoos. The app could automatically generate a balanced itinerary that meets the preferences of all family members.
 
-Based on Tommy’s interview, "If the app can put all this in one plan, that would be good. Because then we all get something, and maybe my parents won’t only do city things." The app needs to provide personalized route planning based on the different needs of family members. For example, parents may prefer natural landscapes and affordable dining and accommodations, while children may be more interested in entertainment facilities like amusement parks or zoos. The app could automatically generate a balanced itinerary that meets the needs of all family members based on these preferences.
+From Danny’s interview (See Appendix A), "If we could set a total budget, then the app could recommend accommodation and activities that fit within those limits while still making sure everyone’s needs are met."
+The app should include a budget control feature, where users can set a total budget for the trip. It will then recommend suitable accommodations, dining options, and activities that fit within this budget while ensuring that all family members' preferences are taken into account. This will allow families to plan without the worry of overspending.
 
-From Danny’s interview, "…If we could set a total budget, then the app could recommend accommodation and activities that fit within those limits while still making sure everyone’s needs are met. …" The app should offer budget control features, allowing users to set a total budget and recommend suitable accommodations, dining, and activities within the budget, ensuring needs are met without overspending.
+From Yun Zhou’s interview (See Appendix A), "…real-time updated road condition information is also important, as we often need to adjust the route en route."
+The app should provide real-time traffic updates and route adjustment options based on current road conditions. This feature would help users avoid traffic jams or roadblocks and offer alternative routes or allow for flexible changes in the itinerary based on live data. This ensures smoother travel and avoids unnecessary delays.
 
-From Yun Zhou’s interview, "…real-time updated road condition information is also important, as we often need to adjust the route en route.…" In a road trip, users may encounter traffic jams or other unforeseen events. The app needs to provide real-time road condition updates to help users avoid congested or dangerous areas. Additionally, the app should allow flexible itinerary adjustments so users can modify routes or reschedule activities based on real-time conditions.
+Based on Tommy’s interview (See Appendix A), "My parents… they don’t understand English well, so if there is something that helps, uh, translate, it is good. Or if I can write in Chinese, and the app understands?"
+The app must offer multi-language support, especially for languages like Chinese, so that all family members can use it easily. The interface should allow users to interact in their preferred language or translate content into other languages, ensuring inclusivity for family members with different language proficiencies.
 
-From Tommy’s interview, "…My parents… they don’t understand English well, so if there is something that helps, uh, translate, it is good. Or if I can write in Chinese, and the app understands?…" Since some family members may have different levels of language proficiency, the app needs to offer multi-language support, especially with a Chinese interface or automatic translation, so that all family members can use it easily.
+From Tommy’s interview(See Appendix A) , "…for decisions, maybe it can help us choose by showing pictures. My mum likes to see pictures more than read, so if the app can show places with good photos, it will help her to decide easier." and Isabelle’s interview, "If the app can show video for kids, I think she will choose faster."
+The app should focus on visual decision-making by providing rich images and short videos for attractions, accommodations, and activities. This helps users, especially those who prefer visuals over reading, to make decisions more easily. Family members like children or elders can participate in the decision process using visual content instead of text.
 
-From Tommy’s interview, "…for decisions, maybe it can help us choose by showing pictures. My mum likes to see pictures more than read, so if the app can show places with good photos, it will help her to decide easier." and Isabelle’s interview, "…If the app can show video for kids, I think she will choose faster.…" Many family members prefer to make decisions through images or videos, especially in cases where there is a language barrier or a large amount of information. The app should provide rich images and concise text descriptions to help users make decisions quickly.
-
-From Isabelle’s interview, "…My sister, she watches videos on YouTube to see where she wants to go.…" For families with children, the app should offer child-friendly recommendations, such as fun attractions and activities. Additionally, the app should provide child-friendly images or videos to help children participate in the decision-making process.
-
-From Isabelle’s interview, "…the hardest part is, uh, keeping it simple. My family doesn’t like too many options. We want it easy to use, like just show what we need and nothing extra.…" The interviewee emphasized the importance of simplicity. The app’s interface should be simple and clear, avoiding too many options and complex operations to improve user experience and make it easy for family members of all ages to use.
-
-From Na Ma’s interview, "…The most valued factors in our family are the scenery and dining options along the way. My father pays special attention to food, he likes to try the local special food,…" and Hui Liao’s interview, "…We usually consider traffic conditions, travel time, and the attractions along the way.…" The app should combine recommendations for attractions and dining, especially those that offer scenic views, affordability, and family-friendly options. By integrating various needs, the app can provide an all-in-one travel solution for family members.
-
-From Danny’s interview, "…Maybe even throw in some flexibility — you know, like, suggest some backup plans in case the weather turns bad or something." and Zheyu Wu’s interview, "…The weather, whether the destination has parking, and if it’s a long trip, I make sure to have extra fuel.…" The app needs to integrate navigation functions and provide safety reminders during the road trip, such as real-time weather forecasts and road condition updates, to ensure smooth travel. For long trips, the app should also recommend rest stops or gas stations.
-
-From Tommy’s interview, "…Also, to balance everyone’s ideas is difficult. … The app needs to find a way that, um, helps us all, but not make anyone feel, uh, unhappy or left out." and Isabelle’s interview, "…It’s difficult because we need to make her enjoy first, then think about us." The app may need to prioritize satisfying certain members’ needs when offering plans, distinguishing the priority of different demands to meet the needs of all members as much as possible.
-
-From Isabelle’s interview, "…If we vote, uh, we don’t need to talk so much. Like, we can just choose and see the result. If everyone sees that most people like one thing, then… it’s decided." The app may need to provide a voting feature to help family members make decisions through voting when there are different opinions.
-
-Based on the collected information, we have identified 11 different features:
-- Personalized route planning
-- Budget management and control
-- Real-time road conditions and flexible adjustments
-- Multi-language support and communication tools
-- Visual decision support
-- Child-friendly features
-- Simple and easy-to-use interface
-- Comprehensive attractions and dining recommendations
-- Built-in navigation and safety reminders
-- Priority sorting among family members
-- Voting feature for route changes during the trip
-
+From Isabelle’s interview (See Appendix A), "…My sister, she watches videos on YouTube to see where she wants to go."
+The app needs to include child-friendly recommendations and content, such as attractions that are enjoyable for children, like zoos or amusement parks. Additionally, the app should provide engaging images and videos targeted toward children, making it easier for them to actively participate in planning the trip.
 
 
 ### Observations
-Observation:
+Observation Key findings (See Appendix B):
 1.Families have diverse needs and preferences, and it is crucial for the app to consolidate these into a single, cohesive plan. This requires a balance between individual family member preferences and collective needs.
 2.Users prefer personalized recommendations tailored to their specific needs rather than generic, popular attractions. The app should prioritize user-specific preferences over popularity.
 3.Families value budget-friendly options and want the app to help them manage expenses by recommending suitable accommodations, dining, and activities within their set budget.
@@ -148,8 +127,7 @@ The third recorded family shows a strong interest in nature reserves and wildlif
 
 Design insights: The family has marked locations ranging from cities to nature reserves and resorts, which suggests diverse travel needs. Therefore, the functionality of our project should include flexible customizable route options to accommodate their varied interests, from urban areas to natural reserves.
 
-
-## Research Methods
+## Functionalies break down
 
 ## Ethics
 When designing a family self-driving tour application, the team incorporated the Ethics for Interaction Design framework (Loke & Matthews, 2020) and considered various ethical issues. This approach ensures that while the design meets user needs, it also respects user rights.
@@ -759,4 +737,67 @@ Discuss where is better, compromise choice
 
 When there are some problems that cannot be solved at hand at the moment, do you want to have an integrated software that can edit the importance by yourself and provide suggestions to help
 
+## Appendix B:
+
+**Observation Plan for FamTrip Design**<br/>
+This plan outlines the methods used to gather the insights that informed the summarized observations.
+
+**Objective:**<br/>
+To observe and identify the needs, preferences, and pain points of families during road trip planning, and how these can be addressed through the design of the FamTrip app.<br/>
+
+**Step 1: User Interviews**<br/>
+Participants: Families of varying sizes and compositions (e.g., families with young children, multigenerational families).<br/>
+Method: Conduct one-on-one interviews with family members to understand their needs, preferences, and challenges when planning road trips.<br/>
+**Key Questions:**<br/>
+How do you typically plan a family trip?<br/>
+What are the main preferences and interests of each family member?<br/>
+What challenges do you face in consolidating everyone’s needs into one plan?<br/>
+How important are budget considerations in planning your trip?<br/>
+Do you use any apps to help with road trip planning? What do you like/dislike about them?<br/>
+How do you prefer to receive recommendations (e.g., images, videos, text)?<br/>
+How do you handle language barriers in your family?<br/>
+What are your expectations for real-time updates like traffic or weather conditions?<br/>
+**Step 2: Competitor Analysis**<br/>
+Purpose: Analyze popular road trip planning apps (e.g., My NRMA, yTravel, Don’t Just Fly) to understand their strengths and weaknesses.<br/>
+**Focus Areas:**<br/>
+Features that help consolidate family preferences<br/>
+Personalization of recommendations vs. generic suggestions<br/>
+Budget control features and affordability of recommended options<br/>
+Real-time updates (traffic, weather)<br/>
+User interface simplicity and ease of use<br/>
+Visual content for decision-making (images, videos)<br/>
+Multi-language support<br/>
+Child-friendly features<br/>
+**Step 3: Contextual Inquiry**<br/>
+Participants: Observe families as they actively plan a road trip using existing planning tools or apps.<br/>
+Objective: Understand how families interact with apps, manage competing needs, and prioritize features during the planning process.<br/>
+**Activities:**<br/>
+Document the flow of family discussions around preferences and needs.<br/>
+Observe decision-making behavior based on images, videos, or text.<br/>
+Identify moments where families encounter challenges (e.g., budget management, real-time updates, language barriers).<br/>
+Gather feedback on what would improve the planning experience.<br/>
+**Step 4: Survey on Family Preferences**<br/>
+Participants: Broader group of families to validate findings from interviews and observations.<br/>
+**Survey Topics:**<br/>
+Preferred travel destinations (natural landscapes, city tours, amusement parks, etc.)<br/>
+Importance of budget control and preferred spending limits<br/>
+Level of importance for real-time updates (traffic, weather)<br/>
+Preferred decision-making tools (visual content, voting, etc.)<br/>
+Multi-language support needs<br/>
+Interest in child-friendly content<br/>
+Outcome: Quantitative data to back up qualitative interview and observation findings.<br/>
+**Step 5: Data Analysis**<br/>
+**Objective:** Analyze the data from interviews, competitor analysis, contextual inquiries, and surveys.<br/>
+**Process:**<br/>
+Identify common themes, patterns, and pain points in family trip planning.<br/>
+Prioritize features based on family feedback, such as the importance of real-time updates, budget controls, and multi-language support.<br/>
+Validate whether existing market apps address these needs effectively.<br/>
+**Step 6: Synthesis of Findings**<br/>
+Output:Create the final observation report, summarizing key insights:<br/>
+Diverse needs of family members require a cohesive plan.<br/>
+Personalization of recommendations is preferred over generic popular attractions.<br/>
+Budget control is a crucial aspect of family travel planning.<br/>
+Real-time updates and flexible itinerary changes are highly valued.<br/>
+Multi-language support and visual-based decision tools are essential to ease use.<br/>
+Child-friendly content is necessary for families with children.<br/>
 
