@@ -180,11 +180,18 @@ In conclusion, while the design process has effectively addressed current ethica
 **"Family Chat" interface**: Users can communicate with different family members and see the specific voting status of each member on this page.
 
 **"Planning" interface**: Lists the schedule of activities for each specific time of day.
-### User Test: Paper Testing for Low-Fidelity Prototypes
+### User Test: Paper Testing for Low-Fidelity Prototypes (See Apendix C)
 
-Here is a summary of the feedback we received from our user tests, which we have incorporated into our Mid-fidelity prototype:
-Key findings & changes:<br/>
-
+Here is a summary of the feedback we received from our user tests, which we have incorporated into our Mid-fidelity prototype:<br/>
+Here's a table that outlines the key findings from the user tests of the low-fidelity prototype and the corresponding key changes made for the transition to the mid-fidelity prototype:<br/>
+| Key Findings from User Tests | Key Changes for Mid-Fidelity Prototype |
+|:---------|------------------|
+|1. Confusion on destination-based plans|Introduced a clear prompt to select a destination at the start of the planning process.|
+|2. Uncertainty on how to input preferences|Replaced text input fields with selectable options to simplify preference input and reduce errors.|
+|3. Difficulty with the prioritization of preferences|Implemented an intuitive priority-ranking system that is easier to use and understand.|
+|4. Misinterpretation of the recommended attractions page|Added distinct visual elements and clearer explanations to differentiate it from navigation pages.|
+|5. Unclear purpose of text boxes on the main page|Redesigned text boxes to display relevant content clearly linked to trip planning features.|
+|6. Questions about the necessity of family chat and voting functions|Revised the family chat feature to highlight its role in collaborative planning and ensured the voting function has a clear impact on decision-making processes.|
 ## Stand Up one
 In Stand Up one, our content mainly focused on interviews, observations, culture probes, and the implementation of mid-fidelity prototypes.
 
