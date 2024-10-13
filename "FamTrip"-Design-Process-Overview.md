@@ -128,7 +128,15 @@ The third recorded family shows a strong interest in nature reserves and wildlif
 Design insights: The family has marked locations ranging from cities to nature reserves and resorts, which suggests diverse travel needs. Therefore, the functionality of our project should include flexible customizable route options to accommodate their varied interests, from urban areas to natural reserves.
 
 ## Functionalies break down
-
+| Functionality | Description |
+|:---------|------------------|
+|Multi-person Travel Plan with Preference Ranking|Users can create a travel plan for multiple family members, ranking preferences to display daily itineraries and routes based on the prioritized needs of all participants.|
+|Manual Preference Sorting and Input|Users have the option to manually sort preferences and input all travel preferences, allowing for greater control over the itinerary's customization.|
+|Consideration for Elders and Children|The system adapts plans to accommodate family members with special needs, such as elderly or children, modifying activities and accommodations to suit their requirements.|
+|Recommended Locations and Nearby Spots Display|The app provides recommendations for attractions, and users can view nearby restaurants and other points of interest around the recommended spots.|
+|Family Chat with Code-based Invitations|Users can initiate a family chat within the app and invite other family members by sharing a generated code, allowing them to join the conversation without registration.|
+|Location Sharing in Family Chat|In the family chat feature, users can share their real-time locations, enabling members to track each other when they are separated during the trip.|
+|Voting and Polling for Disputes|When disagreements arise over itinerary routes or scheduling, family members can vote on preferred options, with the app tallying the results to help make a collective decision.|
 ## Ethics
 When designing a family self-driving tour application, the team incorporated the Ethics for Interaction Design framework (Loke & Matthews, 2020) and considered various ethical issues. This approach ensures that while the design meets user needs, it also respects user rights.
 | Category | Risk Description | Likelihood | Severity | Impacts | Mitigation | Eventuated |
