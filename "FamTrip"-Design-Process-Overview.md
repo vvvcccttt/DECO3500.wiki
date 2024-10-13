@@ -183,6 +183,7 @@ In conclusion, while the design process has effectively addressed current ethica
 ### User Test: Paper Testing for Low-Fidelity Prototypes
 
 Here is a summary of the feedback we received from our user tests, which we have incorporated into our Mid-fidelity prototype:
+Key findings & changes:<br/>
 
 ## Stand Up one
 In Stand Up one, our content mainly focused on interviews, observations, culture probes, and the implementation of mid-fidelity prototypes.
