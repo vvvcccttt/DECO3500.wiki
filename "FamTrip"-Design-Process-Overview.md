@@ -159,6 +159,13 @@ Design insights: The family has marked locations ranging from cities to nature r
 
 ## Ethics
 When designing a family self-driving tour application, the team incorporated the Ethics for Interaction Design framework (Loke & Matthews, 2020) and considered various ethical issues. This approach ensures that while the design meets user needs, it also respects user rights.
+| Category | Risk Description | Likelihood | Severity | Impacts | Mitigation | Eventuated |
+|---------:|------------------|------------|----------|---------|------------|------------|
+| Data Security and Privacy |Sensitive information (location, user preferences, traffic info) could be shared without user consent.|Low|High|Privacy breaches, misuse of personal information.|- Implement strict data encryption for transmission and storage.<br/>- Comply with Privacy Act 1988 and GDPR.<br/>- Restrict sharing of personal data.|No|
+| Transparency and Informed Consent |Users may not understand how their data is being used, leading to distrust or misuse.|Medium|Medium|User distrust, inadvertent data misuse, potential violation of privacy regulations.|- Provide clear terms of service and privacy policies.<br/>- Ensure transparency about data usage and recommendation algorithms.|No|
+| Bias in Recommendation Features | The recommendation system may exclude certain groups, like those with accessibility needs.|Medium|High|Marginalized groups may receive unfair recommendations, leading to exclusion (e.g., the elderly or disabled).|- Regularly review the recommendation system for inclusiveness.<br/>- Ensure diverse and accessible options for all users.|No|
+|Impact on Decision-Making Autonomy|The app may limit users' critical thinking and autonomy by overly relying on automated suggestions.|Medium|Medium|Users may lose autonomy in trip planning, leading to reduced decision-making capability and satisfaction with the trip.|- Ensure users have the final decision-making power.<br/>- Provide options alongside recommendations for personalized planning.|No|
+|Impact on Social Relationships|The app might centralize decisions and reduce family communication during trip planning.|Low|Medium|Family members may interact less, leading to reduced collaboration and engagement, affecting social dynamics during the planning process.|- Include features like voting or wishlists to promote family collaboration.<br/>- Encourage shared decision-making and communication in the planning process.| No|
 
 **1.Data Security and Privacy**
 
