@@ -192,26 +192,7 @@ Here's a table that outlines the key findings from the user tests of the low-fid
 |4. Misinterpretation of the recommended attractions page|Added distinct visual elements and clearer explanations to differentiate it from navigation pages.|
 |5. Unclear purpose of text boxes on the main page|Redesigned text boxes to display relevant content clearly linked to trip planning features.|
 |6. Questions about the necessity of family chat and voting functions|Revised the family chat feature to highlight its role in collaborative planning and ensured the voting function has a clear impact on decision-making processes.|
-## Stand Up one
-In Stand Up one, our content mainly focused on interviews, observations, culture probes, and the implementation of mid-fidelity prototypes.
 
-Through the interviews, we found that users care about many aspects of travel planning applications. These include whether the app supports personalized route planning, whether it can provide content related to budget management and control, and whether it can adjust flexibly based on real-time traffic conditions. Additionally, the app needs to have good visual support and a simple, easy-to-use interface. It should also be child-friendly and offer comprehensive recommendations for attractions and dining. Ideally, the app would have built-in navigation and safety alerts. Furthermore, it should enable prioritization among family members and offer a voting function for route changes during the trip. The culture probe involved inviting three families to mark the places they visited during their travels. By analyzing their journeys, we further validated some of the conclusions from the interviews (such as the need for flexible route planning, personalized recommendations, and meeting users' diverse needs).
-
-In terms of prototype design, the group presented two sets of mid-fidelity prototypes. The group hopes that through these prototypes, users can understand how to plan a family trip.
-
-The content of the first prototype includes: "Sign in" interface, "Homepage" interface, "Input" interface, "Voting" interface, "Outline" interface, "Recommend" interface (1), "Recommend" interface (2), "Search" interface, "Personal" interface, "Family Chat" interface, and "Planning" interface. By clicking through these interfaces, users can complete registration or login, create plans, share information with family members, vote on attractions (the voting or group chat function promotes collaboration among family members, relating to the concepts of Collaboration and Conversation in social computing), view the overall trip itinerary broken down by day, receive recommendations for attractions and restaurants (this involves knowledge from mobile computing, such as Location-aware technology), search and filter information, view personal information and history, communicate with different family members, and list activities scheduled for specific times each day.
-
-The second set of prototypes added some features compared to the first. These include the "Road" interface, "Position" interface (1), and "Position" interface (2). These new interfaces allow for the display of real-time traffic information, enabling family members to see the distance between shared attractions and their location, as well as providing more detailed distance information.
-
-Regarding user experience requirements: The group hopes that users can smoothly switch between different functions, not feel confused when facing different interactive interfaces, and quickly complete the process of planning a family trip.
-
- [Refer to Interview](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#interviews)
-
- [Refer to Probes](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#probes)
-
-[Refer to Prototype 1]( https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#mid-fidelity-prototype)
-
-[Refer to Prototype 2](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#mid-fidelity-prototype-1)
 ### Mid-Fidelity Prototype 
 
 ![pro2](https://github.com/user-attachments/assets/bd8e6fa2-61bf-44ab-89bd-b07c1c21eb6f)
@@ -245,7 +226,34 @@ Regarding user experience requirements: The group hopes that users can smoothly 
 **"Personal" Interface**: Users can view personal information and settings, as well as history or saved preferences.
 
 **"Chat Manage" Interface**: Manages different conversations and groups in family chats, helping users view and manage communication information between family members.
+## Stand-up one
+**Project Progress:**
 
+* We provided updates on our individual contributions and collectively reviewed the current progress.
+* We have successfully completed the mid-fidelity prototype and shared results from our user testing.
+* Summarized findings from various research methods (interviews, probes, observation) were discussed, illustrating how these contribute to our insights and design decisions.
+
+**Feedback from Tutor:**
+
+* **Family Chat Feature:** The tutor questioned the necessity of the family chat feature, noting that face-to-face communication is typically sufficient for families traveling together. The suggestion was to reconsider the utility of this feature if all interactions are happening in person.
+* **Creating Family Road Plans:** It was pointed out that typically, one person gathers opinions and then discusses them to reach a consensus, making it unnecessary for each family member to input preferences individually. This could lead to redundant account creation.
+* **Voting Function:** The existing voting function was deemed unnecessary as family members can discuss and modify plans directly when together, without the need for formal voting mechanisms.
+* **Consistency in Prototype Descriptions:** There was inconsistency in how team members described the prototypes, indicating a varying understanding of the project’s functionalities. This needs to be unified to ensure all team members have the same understanding.
+
+**Action Items for Moving Forward:**
+1. **Revise the Family Road Plan Creation:**
+* Simplify the process so only one user needs to operate the feature, collecting and entering preferences on behalf of other family members. This change will prevent the need for multiple accounts per family.
+2. **Redefine the Purpose of Family Chat and Voting Features:**
+* Make these features more practical and directly relevant to the users’ needs rather than including them just for the sake of having additional functionalities.
+3. **Enhance Team Collaboration on Prototypes:**
+* Ensure that all team members are involved in the creation and understanding of prototypes. Detailed discussions and reviews should be conducted post-completion to confirm everyone can articulate the functionalities represented in each part of the prototype accurately.
+4. **Redevelop User Stories:**
+* Create a persona based on real-life data rather than fictional characters to improve the relevance and authenticity of our user scenarios. This involves collecting real user information to refine the user background and needs.
+
+**Next Steps:**
+* Implement the changes discussed during the meeting and prepare for a follow-up session to review the adjustments to the family road plan and communication features.
+* Schedule another round of user testing with the revised prototype to validate changes and ensure usability improvements are effective.
+By addressing these action items, we aim to refine our project approach and develop a more user-centric application that aligns closely with the actual needs and behaviors of family groups during travel planning.
 ### User Test: Paper Testing for Mid-Fidelity Prototypes
 ### High Fidelity Prototype 
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture1.png)
