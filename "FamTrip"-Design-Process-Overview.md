@@ -55,7 +55,7 @@ Implication:
 
 
 ## Existing Solutions
-The Walking Mermaid
+[The Walking Mermaid](https://thewalkingmermaid.com/)
 ### Advantages
 1. Structured Decision-Making
 This structured approach ensures that all relevant factors are considered and helps in balancing diverse preferences within the family.
