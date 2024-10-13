@@ -151,11 +151,11 @@ In conclusion, while the design process has effectively addressed current ethica
 
 
 ## Prototypes
-### Sketch
+### Sketches
 
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Low_1.png)
 
-### Low-Fidelity Prototype 
+### Low-Fidelity Prototypes
 
 ![74460c68c87c1129e712432c3c4fad0](https://github.com/user-attachments/assets/64402a90-0945-41fe-90f5-57241eeb6693)
 
@@ -180,7 +180,30 @@ In conclusion, while the design process has effectively addressed current ethica
 **"Family Chat" interface**: Users can communicate with different family members and see the specific voting status of each member on this page.
 
 **"Planning" interface**: Lists the schedule of activities for each specific time of day.
+### User Test: Paper Testing for Low-Fidelity Prototypes
 
+Here is a summary of the feedback we received from our user tests, which we have incorporated into our Mid-fidelity prototype:
+
+### Stand-up one
+In Stand Up 1, our content mainly focused on interviews, observations, culture probes, and the implementation of mid-fidelity prototypes.
+
+Through the interviews, we found that users care about many aspects of travel planning applications. These include whether the app supports personalized route planning, whether it can provide content related to budget management and control, and whether it can adjust flexibly based on real-time traffic conditions. Additionally, the app needs to have good visual support and a simple, easy-to-use interface. It should also be child-friendly and offer comprehensive recommendations for attractions and dining. Ideally, the app would have built-in navigation and safety alerts. Furthermore, it should enable prioritization among family members and offer a voting function for route changes during the trip. The culture probe involved inviting three families to mark the places they visited during their travels. By analyzing their journeys, we further validated some of the conclusions from the interviews (such as the need for flexible route planning, personalized recommendations, and meeting users' diverse needs).
+
+In terms of prototype design, the group presented two sets of mid-fidelity prototypes. The group hopes that through these prototypes, users can understand how to plan a family trip.
+
+The content of the first prototype includes: "Sign in" interface, "Homepage" interface, "Input" interface, "Voting" interface, "Outline" interface, "Recommend" interface (1), "Recommend" interface (2), "Search" interface, "Personal" interface, "Family Chat" interface, and "Planning" interface. By clicking through these interfaces, users can complete registration or login, create plans, share information with family members, vote on attractions (the voting or group chat function promotes collaboration among family members, relating to the concepts of Collaboration and Conversation in social computing), view the overall trip itinerary broken down by day, receive recommendations for attractions and restaurants (this involves knowledge from mobile computing, such as Location-aware technology), search and filter information, view personal information and history, communicate with different family members, and list activities scheduled for specific times each day.
+
+The second set of prototypes added some features compared to the first. These include the "Road" interface, "Position" interface (1), and "Position" interface (2). These new interfaces allow for the display of real-time traffic information, enabling family members to see the distance between shared attractions and their location, as well as providing more detailed distance information.
+
+Regarding user experience requirements: The group hopes that users can smoothly switch between different functions, not feel confused when facing different interactive interfaces, and quickly complete the process of planning a family trip.
+
+ [Refer to Interview](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#interviews)
+
+ [Refer to Probes](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#probes)
+
+[Refer to Prototype 1]( https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#mid-fidelity-prototype)
+
+[Refer to Prototype 2](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#mid-fidelity-prototype-1)
 ### Mid-Fidelity Prototype 
 
 ![pro2](https://github.com/user-attachments/assets/bd8e6fa2-61bf-44ab-89bd-b07c1c21eb6f)
@@ -215,22 +238,7 @@ In conclusion, while the design process has effectively addressed current ethica
 
 **"Chat Manage" Interface**: Manages different conversations and groups in family chats, helping users view and manage communication information between family members.
 
-### User Test
-
-Here is a summary of the feedback we received from our user tests, which we have incorporated into our high-fidelity prototype:
-
-1. **Confusion on Destination-Based Plans**: Many users were unclear whether the travel plan was specific to a particular destination. To resolve this, we will now prompt users to select a destination at the beginning of the travel plan creation process. The itinerary will then be structured around the chosen destination.
-
-2. **Input Preferences Uncertainty**: Users were unsure whether they needed to input preferences by typing or selecting options. To provide clearer guidance, we decided to offer selectable options rather than text inputs. This will reduce the likelihood of errors and ensure more accurate travel plan generation.
-
-3. **Prioritization Confusion**: Users struggled with the prioritization feature, not knowing how to rank their preferences. To address this, we will introduce a more intuitive priority-ranking system that is easier to understand and use.
-
-4. **Misinterpretation of the Recommended Attractions Page**: Some users thought the recommended attractions page was a navigation page. To clarify its purpose, we plan to add more distinct visual elements, such as different icons in the navigation bar, and provide clearer explanations of why specific recommendations are made.
-
-5. **Unclear Text Boxes on Main Page**: Users did not understand the purpose of the two text boxes under "Create Your Family Trip Plan" on the main page. We will ensure that these text boxes display meaningful content rather than unnecessary additions.
-
-6. **Family Chat Feature and Voting Function**: Many users questioned the necessity of the family chat feature and the voting function. They were unsure how these impacted trip planning. We are reconsidering whether to keep the family chat feature, and if it is retained, we will ensure it has a meaningful impact on the trip planning process, especially with the voting feature.
-
+### User Test: Paper Testing for Mid-Fidelity Prototypes
 ### High Fidelity Prototype 
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture1.png)
 
@@ -345,30 +353,13 @@ This interface displays the vote count for different attractions.
 
 This interface shows the distance between the user and family members, making it easier for the user to keep track of their family’s locations and reunite or offer help when necessary.
 
-
+### Stand-up two
+### User Test: High-Fidelity Prototypes
 
 
 ## Stand Up 1
 
-In Stand Up 1, our content mainly focused on interviews, observations, culture probes, and the implementation of mid-fidelity prototypes.
 
-Through the interviews, we found that users care about many aspects of travel planning applications. These include whether the app supports personalized route planning, whether it can provide content related to budget management and control, and whether it can adjust flexibly based on real-time traffic conditions. Additionally, the app needs to have good visual support and a simple, easy-to-use interface. It should also be child-friendly and offer comprehensive recommendations for attractions and dining. Ideally, the app would have built-in navigation and safety alerts. Furthermore, it should enable prioritization among family members and offer a voting function for route changes during the trip. The culture probe involved inviting three families to mark the places they visited during their travels. By analyzing their journeys, we further validated some of the conclusions from the interviews (such as the need for flexible route planning, personalized recommendations, and meeting users' diverse needs).
-
-In terms of prototype design, the group presented two sets of mid-fidelity prototypes. The group hopes that through these prototypes, users can understand how to plan a family trip.
-
-The content of the first prototype includes: "Sign in" interface, "Homepage" interface, "Input" interface, "Voting" interface, "Outline" interface, "Recommend" interface (1), "Recommend" interface (2), "Search" interface, "Personal" interface, "Family Chat" interface, and "Planning" interface. By clicking through these interfaces, users can complete registration or login, create plans, share information with family members, vote on attractions (the voting or group chat function promotes collaboration among family members, relating to the concepts of Collaboration and Conversation in social computing), view the overall trip itinerary broken down by day, receive recommendations for attractions and restaurants (this involves knowledge from mobile computing, such as Location-aware technology), search and filter information, view personal information and history, communicate with different family members, and list activities scheduled for specific times each day.
-
-The second set of prototypes added some features compared to the first. These include the "Road" interface, "Position" interface (1), and "Position" interface (2). These new interfaces allow for the display of real-time traffic information, enabling family members to see the distance between shared attractions and their location, as well as providing more detailed distance information.
-
-Regarding user experience requirements: The group hopes that users can smoothly switch between different functions, not feel confused when facing different interactive interfaces, and quickly complete the process of planning a family trip.
-
- [Refer to Interview](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#interviews)
-
- [Refer to Probes](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#probes)
-
-[Refer to Prototype 1]( https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#mid-fidelity-prototype)
-
-[Refer to Prototype 2](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#mid-fidelity-prototype-1)
 
 
 ## Stand Up 2
