@@ -704,6 +704,7 @@ Do you use any apps to help with road trip planning? What do you like/dislike ab
 How do you prefer to receive recommendations (e.g., images, videos, text)?<br/>
 How do you handle language barriers in your family?<br/>
 What are your expectations for real-time updates like traffic or weather conditions?<br/>
+
 **Step 2: Competitor Analysis**<br/>
 Purpose: Analyze popular road trip planning apps (e.g., My NRMA, yTravel, Don’t Just Fly) to understand their strengths and weaknesses.<br/>
 **Focus Areas:**<br/>
@@ -715,6 +716,7 @@ User interface simplicity and ease of use<br/>
 Visual content for decision-making (images, videos)<br/>
 Multi-language support<br/>
 Child-friendly features<br/>
+
 **Step 3: Contextual Inquiry**<br/>
 Participants: Observe families as they actively plan a road trip using existing planning tools or apps.<br/>
 Objective: Understand how families interact with apps, manage competing needs, and prioritize features during the planning process.<br/>
@@ -723,6 +725,7 @@ Document the flow of family discussions around preferences and needs.<br/>
 Observe decision-making behavior based on images, videos, or text.<br/>
 Identify moments where families encounter challenges (e.g., budget management, real-time updates, language barriers).<br/>
 Gather feedback on what would improve the planning experience.<br/>
+
 **Step 4: Survey on Family Preferences**<br/>
 Participants: Broader group of families to validate findings from interviews and observations.<br/>
 **Survey Topics:**<br/>
@@ -733,12 +736,14 @@ Preferred decision-making tools (visual content, voting, etc.)<br/>
 Multi-language support needs<br/>
 Interest in child-friendly content<br/>
 Outcome: Quantitative data to back up qualitative interview and observation findings.<br/>
+
 **Step 5: Data Analysis**<br/>
 **Objective:** Analyze the data from interviews, competitor analysis, contextual inquiries, and surveys.<br/>
 **Process:**<br/>
 Identify common themes, patterns, and pain points in family trip planning.<br/>
 Prioritize features based on family feedback, such as the importance of real-time updates, budget controls, and multi-language support.<br/>
 Validate whether existing market apps address these needs effectively.<br/>
+
 **Step 6: Synthesis of Findings**<br/>
 Output:Create the final observation report, summarizing key insights:<br/>
 Diverse needs of family members require a cohesive plan.<br/>
@@ -748,3 +753,56 @@ Real-time updates and flexible itinerary changes are highly valued.<br/>
 Multi-language support and visual-based decision tools are essential to ease use.<br/>
 Child-friendly content is necessary for families with children.<br/>
 
+## Appendix C
+**Objective:**
+To validate and refine the updated designs of the low-fidelity prototype, ensuring that the user interface and features are intuitive and user-friendly, addressing the previously identified issues.
+
+**Materials Needed:**
+* Current low-fidelity prototype prints (as described in the results)
+* Proposed changes for mid-fidelity prototypes (as visualized in the new designs)
+* Feedback forms tailored to address specific issues identified
+* Pens for annotations
+* Recording tools for capturing verbal feedback
+**Participant Criteria:**
+Users who represent the app’s target demographic, including families with varying needs and preferences
+Ideally, participants from the initial round of testing for continuity
+**Testing Sessions:**
+**Step 1: Introduction and Setup**
+
+Brief participants about the purpose of the session, focusing on reviewing specific features and their usability.
+Explain the changes proposed in response to feedback from the initial tests.
+**Step 2: Walkthrough and Scenario Execution**
+
+1. Walk participants through the modified sections of the prototype:
+2. Destination Selection: Introduce the new prompt for destination selection at the beginning of the planning process.
+3. Input Preferences: Show the selectable options for preferences instead of text input fields.
+4. Prioritization of Preferences: Demonstrate the new, more intuitive priority-ranking system.
+5. Recommended Attractions Page: Highlight the changes made to clearly differentiate it from a navigation tool.
+6. Main Page Text Boxes: Clarify the purpose of text boxes and display meaningful content.
+7. Family Chat and Voting Features: Explain the refined functionalities and their relevance to trip planning.
+8. Ask participants to perform tasks based on typical use scenarios to assess the effectiveness of the changes.
+
+**Step 3: Specific Feedback Collection**
+
+* Focus on areas revised after the low-fidelity testing:
+> * Are the instructions and purposes of the features clear?
+> * Can participants easily navigate and understand the prioritization tools?
+> * Do the visual elements in the recommendations page effectively guide the user?
+> * Is the significance of the family chat and voting clearly communicated and understood?
+* Use feedback forms designed to capture both quantitative (e.g., usability ratings) and qualitative (open-ended responses) feedback.
+** Step 4: Open Discussion and Debrief**
+
+* Engage with participants in a discussion to gather more in-depth insights on their experience.
+* Encourage participants to suggest further improvements or features they believe might enhance usability.
+
+**Step 5: Analysis and Synthesis**
+
+* Compile and analyze the feedback to identify patterns and common issues.
+* Prioritize the feedback to focus on high-impact areas for the transition to mid-fidelity prototypes.
+**Outcome:**
+The outcome of this testing plan will be a detailed report summarizing user feedback on the proposed changes, highlighting areas that were successfully improved and identifying any new issues. This report will guide the final adjustments before developing the mid-fidelity prototype, ensuring the design is aligned with user needs and expectations.
+
+**Timeline:**
+* Preparation Phase: 1 week for organizing materials and scheduling participants
+* Testing Phase: 2-3 days for conducting all sessions
+* Analysis Phase: 1 week for data analysis and report preparation
