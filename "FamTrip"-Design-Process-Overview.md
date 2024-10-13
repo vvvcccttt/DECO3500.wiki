@@ -55,7 +55,7 @@ Implication:
 
 
 ## Existing Solutions
-Analytic hierarchy process
+The Walking Mermaid
 ### Advantages
 1. Structured Decision-Making
 This structured approach ensures that all relevant factors are considered and helps in balancing diverse preferences within the family.
