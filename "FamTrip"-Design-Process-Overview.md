@@ -825,7 +825,7 @@ The outcome of this testing plan will be a detailed report summarizing user feed
 ## Appendix D
 Initial Design Implications & Opportunities
 
-**（1）Reference**: Jianhao Zhang, Daniel J. Mills, and Hui-Wen Huang. 2024. Enhancing Travel Planning
+**(1)Reference**: Jianhao Zhang, Daniel J. Mills, and Hui-Wen Huang. 2024. Enhancing Travel Planning
 and Experiences with Multimodal ChatGPT 4.0. In Proceedings of the 2024 International Conference on Innovation in Artificial Intelligence (ICIAI '24). Association for Computing Machinery, New York, NY, USA, 12–19. https://doi.org/10.1145/3655497.3655529
 
 **Abstract**: “This article examines the role of multimodal AI, specifically ChatGPT 4.0, in enhancing
@@ -846,7 +846,7 @@ while accommodating the diverse needs of family trips.
 
 
 
-**（2）Reference**: Du Jiaoman, Li Lei, and Li Xiang. 2018. Travel planning problem considering site
+**(2)Reference**: Du Jiaoman, Li Lei, and Li Xiang. 2018. Travel planning problem considering site
 selection and itinerary making. In Proceedings of the 2018 Conference on Research in Adaptive and Convergent Systems (RACS '18). Association for Computing Machinery, New York, NY, USA, 29–36. https://doi.org/10.1145/3264746.3264781
 
 
@@ -865,7 +865,7 @@ Designing a travel planning system that incorporates these advanced methods shou
 However, there are still huge challenges in terms of ensuring data privacy and managing user input that need to be addressed. At the same time, the system must be designed to mitigate bias in recommendations and securely handle sensitive data to build user trust. Real-time data updates also need to be guaranteed to ensure the stability of the network when too large a number of users are operating simultaneously.
 
 
-**（3）Reference**: Haiyan Lv, Zhiqiang Li, Baoqiang Wen, and Chauan Wan. 2021. A Big Data Platform
+**(3)Reference**: Haiyan Lv, Zhiqiang Li, Baoqiang Wen, and Chauan Wan. 2021. A Big Data Platform
 Tourism Price Strategy Method with Map/Reduce. In Proceedings of the 2021 International
 Conference on Bioinformatics and Intelligent Computing (BIC '21). Association for Computing
 Machinery, New York, NY, USA, 159–167. https://doi.org/10.1145/3448748.3448989
@@ -890,7 +890,7 @@ concerns involves not only technical solutions but also ensuring that the system
 adaptable to changing conditions in the travel industry.
 
 
-**（4）Reference**: Mingyue Zhang and Shuxian Li. 2021. Study on the tourism behavior preference of Full Nest I families: Demand for Online Booking Platform. In Proceedings of the 2020 2nd International Conference on Big Data and Artificial Intelligence (ISBDAI '20). Association for Computing Machinery, New York, NY, USA, 191–197. https://doi.org/10.1145/3436286.3436322
+**(4)Reference**: Mingyue Zhang and Shuxian Li. 2021. Study on the tourism behavior preference of Full Nest I families: Demand for Online Booking Platform. In Proceedings of the 2020 2nd International Conference on Big Data and Artificial Intelligence (ISBDAI '20). Association for Computing Machinery, New York, NY, USA, 191–197. https://doi.org/10.1145/3436286.3436322
 
 **Abstract**: "This research focuses on the urban full nest I family tourism behavior preference. These group are the most potential market for family tourism, but they are rarely paid attention to now. This group is good at booking travel online, almost all of them arrange free travel by themselves, and have higher requirements for hotels. They have high requirements for the completeness and authenticity of online information. They pay attention to bad reviews and pursue a journey that is comfortable for children, so they have higher requirements on online booking systems. This article studies on urban full nest I family tourism behavior to find whether the existing online booking platform can meet the travel needs of preschool families. The study found that the full nest I family tourism is significantly affected by whether their children can adapt to the hotel environment and rest well. Therefore, what affects families online booking satisfaction is the lack of detailed information, and what affects their actual travel experience is the distortion of online information and the lack of detailed services."
 
@@ -913,7 +913,7 @@ In addition, integrating social technologies that allow for community-driven rec
 
 
 
-**（5）Reference**: Dongning Rao and Zijing Yang. 2023. Family Financial Planning based on Probabilistic
+**(5)Reference**: Dongning Rao and Zijing Yang. 2023. Family Financial Planning based on Probabilistic
 Planners. In Proceedings of the 2022 6th International Conference on Computer Science and Artificial Intelligence (CSAI '22). Association for Computing Machinery, New York, NY, USA, 265–271. https://doi.org/10.1145/3577530.3577572
 
 
@@ -934,7 +934,7 @@ planning, but also enhance the relationship experience between family members, t
 
 
 
-**（6）Reference**: Bohao Li. 2024. EverywhereGPT: An AI Travel Planning Assistant Based on ChatGPT. In Proceedings of the 4th International Conference on Artificial Intelligence and Computer
+**(6)Reference**: Bohao Li. 2024. EverywhereGPT: An AI Travel Planning Assistant Based on ChatGPT. In Proceedings of the 4th International Conference on Artificial Intelligence and Computer
 Engineering (ICAICE '23). Association for Computing Machinery, New York, NY, USA, 995–1003. https://doi.org/10.1145/3652628.3652793
 
 **Abstract**: Natural language processing models powered by the use of AI technology have now
@@ -959,7 +959,7 @@ requirement to meet the functions of multi-input modules. How to ensure that the
 consistently produce high-quality, relevant travel advice will be worth addressing.
 
 
-**（7）Reference**: Rushishwar Reddy Manthena, Sahithi Krishna Pavuluri, and Suresh Annamalai. 2024. Unified Voyage: Enhancing collaborative group travel planning and coordination. In Proceedings of the 5th International Conference on Information Management &amp; Machine Intelligence (ICIMMI'23). Association for Computing Machinery, New York, NY, USA, Article 46, 1–8. https://doi.org/10.1145/3647444.3647872
+**(7)Reference**: Rushishwar Reddy Manthena, Sahithi Krishna Pavuluri, and Suresh Annamalai. 2024. Unified Voyage: Enhancing collaborative group travel planning and coordination. In Proceedings of the 5th International Conference on Information Management &amp; Machine Intelligence (ICIMMI'23). Association for Computing Machinery, New York, NY, USA, Article 46, 1–8. https://doi.org/10.1145/3647444.3647872
 
 **Abstract**: This work is centred around addressing the difficulties encountered by individuals who
 engage in collaborative travel planning while ultimately embarking on separate journeys. Common difficulties include missed turns, navigational confusion arising from the guide's directions to the driver, signal disruptions, and communication impediments. In response to these challenges, this work present a novel application designed to streamline the travel experience and enhance coordination among group members. This navigates to an innovative application designed to enhance group travel experiences. This application offers individual authentication and connectivity through unique access codes, ensuring personalised interactions while maintaining privacy. A key feature is the comprehensive visualisation of the designated route, providing identical navigation information to all travellers. Real-time alternative route suggestions are available in case of wrong turns, ensuring a seamless journey. Travellers can collaboratively plan stops, promoting synchronised breaks and activities. Live location tracking displays real-time vehicle positions, facilitating coordination and confirming adherence to the planned route. This application offers improved navigation, coordination, and convenience, enhancing group journeys to be more efficient, enjoyable, and memorable.
@@ -982,7 +982,7 @@ This overall gives key insights on how technology will enhance the planning and 
 
 
 
-**（8）Reference**: Hanzhe Li, Jingjing Gu, Xinjiang Lu, Dazhong Shen, Yuting Liu, YaNan Deng, Guoliang
+**(8)Reference**: Hanzhe Li, Jingjing Gu, Xinjiang Lu, Dazhong Shen, Yuting Liu, YaNan Deng, Guoliang
 Shi, and Hui Xiong. 2024. Beyond Relevance: Factor-level Causal Explanation for User Travel
 Decisions with Counterfactual Data Augmentation. ACM Trans. Inf. Syst. 42, 5, Article 128
 (September 2024), 31 pages. https://doi.org/10.1145/3653673
@@ -1010,7 +1010,7 @@ In the case of family travel, the preferences may not be as well documented for 
 scenarios, thereby making it difficult to ensure that enough and relevant data is made available to the system so as to create meaningful causal explanations. In other words, as far as it focuses on the real drivers of travel decisions and uses advanced techniques like counterfactual data augmentation, the framework should really promise a very exciting way to craft more personalized and effective travel plans. The way to fully realize these potential paradigms in a family road trip environment lies in solving the challenge of data availability and preference modeling.
 
 
-**（9）Reference**: C. Y. Hsieh, P. B. Chen, J. J. Zeng, C. K. Chang, R. P. Wang, J. G. Huang, P. S. Yang, and Y. C. Chen. 2017. Quick travel planning and travel book editing system. In Proceedings of the 4th
+**(9)Reference**: C. Y. Hsieh, P. B. Chen, J. J. Zeng, C. K. Chang, R. P. Wang, J. G. Huang, P. S. Yang, and Y. C. Chen. 2017. Quick travel planning and travel book editing system. In Proceedings of the 4th
 Multidisciplinary International Social Networks Conference (MISNC '17). Association for Computing Machinery, New York, NY, USA, Article 31, 1–4. https://doi.org/10.1145/3092090.3092112
 
 **Abstract**: Travel planning systems are among the most popular recommendation systems, due to the assistance they provide in planning trips of interest to users, particularly in locations with which users are unfamiliar. A comprehensive view of existing travel planning systems has revealed that most relevant studies on this topic have focused on the development of internal recommendation algorithms, rather than on the design of the system. As a result, many travel planning systems are ill-suited to the specific needs of individual users. In this study, we developed a travel planning system that includes systems for the recommendation of attractions, the browsing of candidate itineraries, and the automated editing of the resulting guide book. This system greatly enhances the usefulness of travel planning systems and increases the likelihood that such systems will eventually be commercialised.
@@ -1028,7 +1028,7 @@ The system needs to consider many factors at the same time: the recommended loca
 But the system may have some potential limitations, such as real-time. The system must constantly ensure the accuracy of information and system recommendations. Because attractions can change information very quickly. For example, the opening hours of attractions may change, or some services may not be available; The system must explain these changes in a timely manner to ensure correct travel advice. Another issue to consider is the complexity of balancing multiple user preferences in real time. Because family relationships can be very complex and priorities can change during travel, it would be beneficial if the system could adjust in real time to changing preferences or unforeseen circumstances, such as changing weather or traffic delays. In summary, this article enhances the ability of families to plan trips to meet the diverse needs of all multiple members by providing a system that enables personalized recommendations, optimizes travel itineraries, and allows the creation of customizable guides.
 
 
-**（10）Reference**: Naoya Okada, Naoto Nakazato, Toshiki Takeuchi, Takuji Narumi, Tomohiro Tanikawa, and Michitaka Hirose. 2015. Interactive interface for expressway travel planning with traffic
+**(10)Reference**: Naoya Okada, Naoto Nakazato, Toshiki Takeuchi, Takuji Narumi, Tomohiro Tanikawa, and Michitaka Hirose. 2015. Interactive interface for expressway travel planning with traffic
 predictions. In Adjunct Proceedings of the 2015 ACM International Joint Conference on Pervasive
 and Ubiquitous Computing and Proceedings of the 2015 ACM International Symposium on Wearable Computers (UbiComp/ISWC'15 Adjunct). Association for Computing Machinery, New York, NY, USA, 13–16. https://doi.org/10.1145/2800835.2800842
 
