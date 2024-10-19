@@ -9,6 +9,24 @@ Our project aims to address the following issue: the planning of family road tri
 ## Target audience
 Our target audience includes family groups of all ages, such as newlyweds, families with young children, multi-generational families, and those who love camping. The system is designed to ensure that every type of family can enjoy a tailored and satisfying road trip experience.
 
+## Paper research
+
+In the family travel planning, because the preferences of multiple users should be taken into account to comprehensively consider the travel plan, how to provide users with accurate and suitable travel plans has become the biggest challenge.
+
+First of all, according to the previous paper analysis, we have identified various needs of family travel planning. Existing travel planning apps tend to favour solo travel, with some focusing on attractions and landmarks while others focus on accommodation and food. Family members or groups travelling have diverse needs for accommodation. To solve this problem, we propose an application that can customise travel plans for family trips based on the dietary and accommodation preferences of each travel member. This application can be integrated into everyone's preferences, and according to the importance can also include nearby tourist attractions to meet the needs of the whole family.
+
+We can use technology to help us solve problems. Multiple papers mentioned in the document show how different technologies can address specific challenges of family travel planning. For example, Zhang et al(Enhancing Travel Planning and Experiences with Multimodal ChatGPT 4.0.). The study uses ChatGPT 4.0 to analyse family preferences and provide personalised recommendations by integrating multimodal AI technology, not only enhancing the planning process, but also enhancing the personalization and accuracy of the experience. In addition, the study of Du et al(Travel planning problem considering site selection and itinerary making.). uses fuzzy analytic hierarchy Process (FAHP) and dynamic programming to solve the problem of destination selection and itinerary scheduling, which allows the system to comprehensively consider the priority of various travel destination schemes, so as to optimise the travel planning of the whole family.
+
+In addition, the cost of travel is an important factor that should be taken into account when travelling. For example, the study by Lv et al(A Big Data Platform Tourism Price Strategy Method with Map/Reduce.). in this article uses Hadoop and Quartz technologies to process and analyse large amounts of data to develop a complex price comparison system that can dynamically adjust
+recommendations and optimise travel budgets based on user input. Therefore, when designing the system, we can consider optimising travel costs and routes through cloud computing and big data technology.
+
+Through research and analysis of the above papers, we noticed that user privacy is also a very
+important part. When designing a travel planning system for the home user, it is important to consider not only the precision and real-time routing enabled by technology, but also how user data is handled to ensure privacy and security, and how to enhance the overall user experience through a user-friendly interface.
+
+In summary, in travel planning systems, multimodal AI technology can bring transformative
+improvements to family travel, and we can apply such technological innovations in subsequent system designs. In addition, in order to improve the efficiency and personalised level of family travel planning, we need to always follow the user-centred design principles in user privacy protection and interface design.
+
+
 ## Persona
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/Persona/Persona_Mike.jpg)
 
