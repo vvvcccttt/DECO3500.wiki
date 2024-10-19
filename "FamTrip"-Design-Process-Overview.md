@@ -842,7 +842,7 @@ The outcome of this testing plan will be a detailed report summarizing user feed
 * Testing Phase: 2-3 days for conducting all sessions
 * Analysis Phase: 1 week for data analysis and report preparation
 
-## Appendix D
+
 ## <a id="appendix-D"></a>Appendix D
 
 Initial Design Implications & Opportunities
