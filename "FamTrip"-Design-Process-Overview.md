@@ -26,6 +26,8 @@ important part. When designing a travel planning system for the home user, it is
 In summary, in travel planning systems, multimodal AI technology can bring transformative
 improvements to family travel, and we can apply such technological innovations in subsequent system designs. In addition, in order to improve the efficiency and personalised level of family travel planning, we need to always follow the user-centred design principles in user privacy protection and interface design.
 
+[查看附录 D](#appendix-D)
+
 
 ## Persona
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/Persona/Persona_Mike.jpg)
@@ -841,6 +843,8 @@ The outcome of this testing plan will be a detailed report summarizing user feed
 * Analysis Phase: 1 week for data analysis and report preparation
 
 ## Appendix D
+### <a id="appendix-D"></a>附录 D
+
 Initial Design Implications & Opportunities
 
 **(1)Reference**: Jianhao Zhang, Daniel J. Mills, and Hui-Wen Huang. 2024. Enhancing Travel Planning
