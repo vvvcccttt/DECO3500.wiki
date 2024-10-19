@@ -821,3 +821,231 @@ The outcome of this testing plan will be a detailed report summarizing user feed
 * Preparation Phase: 1 week for organizing materials and scheduling participants
 * Testing Phase: 2-3 days for conducting all sessions
 * Analysis Phase: 1 week for data analysis and report preparation
+
+## Appendix D
+最初的Design Implications & Opportunities
+
+
+**Reference**: Jianhao Zhang, Daniel J. Mills, and Hui-Wen Huang. 2024. Enhancing Travel Planning
+and Experiences with Multimodal ChatGPT 4.0. In Proceedings of the 2024 International Conference on Innovation in Artificial Intelligence (ICIAI '24). Association for Computing Machinery, New York, NY, USA, 12–19. https://doi.org/10.1145/3655497.3655529
+
+**Abstract**: “This article examines the role of multimodal AI, specifically ChatGPT 4.0, in enhancing
+the travel experiences. It delves into multimodal interactions for more effective travel planning, offering personalized and comprehensive recommendations. A travel example is presented, showcasing ChatGPT's application throughout various travel stages. In the pre-travel phase, ChatGPT assists users in comparing destinations, planning activities, and even selecting transportation such as flights. Additionally, users can take advantage of its image recognition capabilities to provide additional information regarding objects encountered during travel, such as food, flora, and animals. Finally, in the post-travel phase, users can leverage ChatGPT's multimodal capabilities to create social media posts, location reviews, and other communication related to the travel experiences. While ChatGPT provides users with a transformative technology to enhance the travel experiences, issues such as bias mitigation and data privacy must be acknowledged and addressed in future research. However, incorporating multimodal AI, such as ChatGPT, shows the potential to revolutionize the tourism sector, providing personalized experiences and reshaping how travelers plan and conduct their
+journeys for enjoyable memories.”
+
+**Implication**: The integration of AI technology like ChatGPT 4.0 into family road trip planning offers substantial advantages, yet it also introduces specific design challenges. A key objective of utilizing AI technologies such as ChatGPT 4.0 is to employ its data analysis strengths to craft a travel plan that optimally satisfies and balances the varied preferences of all family members. Alternatively, the AI can focus on particular requirements, such as catering exclusively to the needs of specific family members whose happiness is the primary goal of the trip. By analyzing conditions comprehensively, AI can deliver accurate, highly collaborative, and personalized recommendations tailored to these distinct preferences
+
+ChatGPT 4.0 offers a range of functionalities, including text and image recognition and the ability to analyze recent and current data. With these features, AI can efficiently customize travel plans by processing and recording data based on different travel preferences. Even if the destinations and attractions differ, AI can use previous travel data to inform the new itinerary. By using natural
+language processing, AI can evaluate family preferences, recent data, and ad hoc requests, ensuring that the travel plan meets the family’s current needs. Additionally, the system's image recognition can help users identify local dining and accommodations through picture analysis, making the selection process more intuitive and streamlining the planning process. 
+
+Designing AI for family road trips requires integrating features that satisfy diverse family needs.
+ The system must offer flexible budget options, allowing users to select spending preferences. It should also provide comprehensive information about local dining and lodging, including user reviews, ratings, and costs, helping families make informed decisions. The interface should be intuitive and easy for all family members, including elderly or disabled users. In terms of data analysis, AI should be comprehensive but responsive to specific needs, ensuring a smooth user experience. 
+
+The design of such systems must address data privacy and bias reduction. ChatGPT 4.0 must securely manage personal data, protecting location information and safeguarding user accounts and passwords. Currently, ChatGPT 4.0 cannot permanently store travel plans, so users must use cloud storage to save them. Additionally, the AI can only analyze up to three files at once; exceeding this limit may reduce its effectiveness. If files are overloaded with data, it may struggle to perform accurate analysis. Future improvements should enhance user trust and satisfaction, allowing AI to streamline travel planning
+while accommodating the diverse needs of family trips.
+
+
+
+
+**Reference**: Du Jiaoman, Li Lei, and Li Xiang. 2018. Travel planning problem considering site
+selection and itinerary making. In Proceedings of the 2018 Conference on Research in Adaptive and Convergent Systems (RACS '18). Association for Computing Machinery, New York, NY, USA, 29–36. https://doi.org/10.1145/3264746.3264781
+
+
+**Abstract**: “Tourism development has become indispensable activity for people's daily life, especially self-driving travel. We study destination choice and itinerary problem for self-driving travel planning. A fuzzy analytic hierarchy process (FAHP) is utilized to solve the destination choice problem. Then, according to the priority of travel destination schemes, we formulate the model of self-driving itinerary arrangement problem to determine the itinerary by quantitative criteria. This proposed problem can not only determine travel destination scheme, hotel choice, tour and resting break time, but also discuss the effect of differ resting break time on cost and time. Then, tourists can choose the travel planning according to their taste. A dynamic programming integrated with an efficient constraint inspection procedure is presented. To illustrate the practicability and validity through the use of our methodology, we present results from numerical experiments based on networks of the sites of Japan. The results show that the design of travel planning is applicable and effective.”
+
+
+**Implication**: There are some important design implications in the planning of family road trip, especially when using advanced methods such as fuzzy Analytic Hierarchy Process (FAHP) and dynamic programming. The problems facing family road trips include how to meet the multiple needs and preferences of different family members, such as different dietary tastes, accommodation comfort requirements and budget constraints. Traditional ways of planning travel struggle to cope with this complexity, especially when there are many family members, and it is nearly impossible to meet everyone's needs and preferences at the same time, so smarter approaches are needed to address this problem.
+
+For applications in determining destination choices, FAHP allows subjective preferences and
+priorities to be incorporated into the decision-making process. This approach can be based on a
+variety of priorities and preferences, such as attractions, dining options, quality of accommodation, route planning, effectively prioritizing preferences. Combining this with a dynamic planning approach for itinerary optimization can help address the complexities involved in planning routes, hotel stays, and rest times. This is especially beneficial for family road trips, as balancing the preferences of different family members is crucial.
+
+Designing a travel planning system that incorporates these advanced methods should focus on several principles. First of all, the system should provide priority sequencing, the system can be based on the priority needs of family members to meet the content as the main need to achieve planning goals. Second, it should provide a user-friendly interface that makes it easy to enter and adjust preferences and priorities, as well as facilitate subsequent sequence adjustments, reflecting the flexibility required for family travel planning. Third, the system must have a powerful algorithm that can efficiently evaluate multiple criteria and generate optimized itineraries based on preference ordering. Fourth, the user experience can be enhanced through real-time updates and sharing. For example, users can benefit from real-time information on local dining options or accommodation availability, and can share their experiences and itinerary updates with other family members or social media platforms.
+
+
+However, there are still huge challenges in terms of ensuring data privacy and managing user input that need to be addressed. At the same time, the system must be designed to mitigate bias in recommendations and securely handle sensitive data to build user trust. Real-time data updates also need to be guaranteed to ensure the stability of the network when too large a number of users are operating simultaneously.
+
+
+**Reference**: Haiyan Lv, Zhiqiang Li, Baoqiang Wen, and Chauan Wan. 2021. A Big Data Platform
+Tourism Price Strategy Method with Map/Reduce. In Proceedings of the 2021 International
+Conference on Bioinformatics and Intelligent Computing (BIC '21). Association for Computing
+Machinery, New York, NY, USA, 159–167. https://doi.org/10.1145/3448748.3448989
+
+**Abstract**: “The Google Hadoop platform Map/Reduce task scheduling and distribution mechanism of the Hadoop distributed computing framework applied to cloud computing and big data. The Quartz open source job scheduler regularly crawls into the websites of different tourist attractions, and stores the tourist attractions prices calculated by the price comparison algorithm to the Database HBase distribution Computing System. When the user enters the planned departure place, departure date, tourist attractions and other specific conditions, the cloud platform price comparison strategy system will display tourist routes according to certain logic, and generate price comparison data for tourist attractions, from the travel start point to the travel destination. The price comparison strategy of clothing, food, housing, transportation and consumption generates cost prices, recommends the best travel planning plan for customers, helps users choose the most economical tourist attractions and tourist routes to make quick choices, and obtain satisfactory returns for short vacations or holidays to avoid delay in decision-making time.”
+
+
+**Implication**: In the domain of travel planning for family road trips, the integration of cloud
+computing and distributed systems such as Hadoop and Quartz can significantly impact how users make travel decisions. The problem space for this domain involves the challenge of managing diverse preferences within family groups while optimizing costs and travel routes. By leveraging technologies like Hadoop for data processing and Quartz for job scheduling, travel planning systems can enhance their efficiency in handling and analyzing large volumes of data, such as tourist attraction prices and travel routes.
+
+
+The application of these technologies enables the development of sophisticated price comparison systems that can provide real-time and detailed cost analyses for various travel components, including transportation, accommodation, and dining. For family road trips, where preferences can vary widely—from budget constraints of older family members to the desire for luxurious experiences by younger travelers—such a system allows for tailored recommendations based on individual and collective preferences. The system can dynamically adjust recommendations according to user inputs such as departure locations, dates, and attraction choices, ensuring that the travel itinerary is optimized for both cost and satisfaction.
+
+Designing for this domain requires several considerations. Firstly, the system should be capable of
+integrating and processing data from diverse sources to offer accurate and up-to-date information on travel costs. This includes ensuring that the pricing algorithms are robust and can handle fluctuations in rates. Secondly, the interface should be user-friendly, allowing users to easily input their preferences and view customized travel plans. It should also facilitate quick decision-making by presenting clear and actionable recommendations.
+
+However, there are inherent risks and challenges associated with this approach. Beyond information security concerns, there are risks related to the accuracy and timeliness of the data being processed. For instance, inaccuracies in the price comparison data could lead to misleading recommendations, affecting user satisfaction and potentially resulting in unexpected costs. Additionally, the complexity of managing and integrating data from multiple sources requires rigorous validation procedures to ensure reliability.
+
+Moreover, the system must handle the high computational load efficiently to avoid delays in
+providing recommendations, especially during peak travel planning periods. Addressing these
+concerns involves not only technical solutions but also ensuring that the system is resilient and
+adaptable to changing conditions in the travel industry.
+
+
+**Reference**: Mingyue Zhang and Shuxian Li. 2021. Study on the tourism behavior preference of Full Nest I families: Demand for Online Booking Platform. In Proceedings of the 2020 2nd International Conference on Big Data and Artificial Intelligence (ISBDAI '20). Association for Computing Machinery, New York, NY, USA, 191–197. https://doi.org/10.1145/3436286.3436322
+
+**Abstract**: "This research focuses on the urban full nest I family tourism behavior preference. These group are the most potential market for family tourism, but they are rarely paid attention to now. This group is good at booking travel online, almost all of them arrange free travel by themselves, and have higher requirements for hotels. They have high requirements for the completeness and authenticity of online information. They pay attention to bad reviews and pursue a journey that is comfortable for children, so they have higher requirements on online booking systems. This article studies on urban full nest I family tourism behavior to find whether the existing online booking platform can meet the travel needs of preschool families. The study found that the full nest I family tourism is significantly affected by whether their children can adapt to the hotel environment and rest well. Therefore, what affects families online booking satisfaction is the lack of detailed information, and what affects their actual travel experience is the distortion of online information and the lack of detailed services."
+
+**Implication**: When planning a family road trip, meeting the various needs and preferences of
+different family members can be quite a challenge. This problem is particularly pronounced with
+urban families, who are used to booking travel online and have high requirements for hotel
+accommodations and authenticity of online information. The challenge is not only to provide a
+detailed and accurate platform, but also to ensure that the system can adapt to the dynamics of the needs of the family, especially in terms of the comfort of children and the adaptability of the hotel environment.
+
+
+To address these issues, travel planning applications must integrate a multifaceted approach that
+prioritizes user-friendly design and real-time data accuracy. This includes developing algorithms that can dynamically adjust itineraries based on real-time feedback and change preferences as they travel. In addition, it is vital to ensure that hotel and dining information is comprehensive. This includes not only listing amenities and menu options, but also providing insights into how child-friendly those options are, perhaps through a rating system designed specifically for families with young children.
+
+In addition to data privacy, the system must also consider the risks associated with inaccurate or
+outdated information that could significantly impact the travel experience. Therefore, the application should include mechanisms to verify the accuracy of the information provided and to update the information in real time as changes occur. Implementing features that allow users to report errors and provide feedback directly through the app can improve the reliability of content and increase user trust.
+
+In addition, integrating social technologies that allow for community-driven recommendations and reviews can help families make informed decisions based on experiences similar to those of travelers. This commonality can also extend to sharing trips and experiences on social media, enriching the travel planning process through a broader exchange of ideas and personal stories.
+
+
+
+
+
+**Reference**: Dongning Rao and Zijing Yang. 2023. Family Financial Planning based on Probabilistic
+Planners. In Proceedings of the 2022 6th International Conference on Computer Science and Artificial Intelligence (CSAI '22). Association for Computing Machinery, New York, NY, USA, 265–271. https://doi.org/10.1145/3577530.3577572
+
+
+**Abstract**: “Financial planning is a step-by-step guiding approach to meet financial goals in life, such as controlling income, expenses, and investments to manage money and estate, which is beneficial for both organizations and families. The functionality of family financial planning is reflected in its charges, which motivated automated family financial planning both from scholars and finance practitioners. However, previous papers and tools rely excessively on linear programming, are hard to explain and interpret, and are incompatible with probabilistic and paralleled natures of financial actions. In the meantime, a recently developed subarea of planning based on the Relational Dynamic Influence Diagram Language (RDDL) happened to model probabilistic and paralleled natures of actions. I.e., probabilistic planning, whose models are explainable and transparent but with few applications. Therefore, this paper proposed a simulation-based approach called the F2P3 (Family Financial Planning based on Probabilistic Planner), whose first action is collecting family information through interactions. Then, the F2P3 models the family financial planning as a probabilistic planning problem and translates it into an RDDL file. At last, it runs probabilistic planners with the RDDL file as a new paradigm of the planning application. Experiments showed that the F2P3 could model the probabilistic and paralleled natures of financial actions and be more comprehensive than existing academic methods and cost-effective than business approaches.”
+
+
+**Implication**: In travel planning, dynamic planning is like a methodical approach that systematically analyzes every possible event and decision, and then optimizes the route based on criteria such as cost, time, and personal preferences. This method is especially suitable for family road trips because it handles the uncertainties of the trip well, such as changes in the weather or the availability of accommodation and attractions. Similarly, RDDL can come in handy to simulate a family road trip where different family members are doing different things at the same time, but within the same travel framework.
+
+Beyond the technical applications, however, the social and emotional dimensions of family travel
+planning present unique challenges not often seen in financial planning. The need to balance different preferences, from meals and accommodations to activities and rest times, requires design that not only deals with logistical optimization, but also prioritizes human values such as inclusivity, satisfaction, and emotional well-being. This includes designing interfaces and interactions that encourage collaboration and compromise among family members, possibly through features that allow for easy modification and reevaluation of planned trips based on real-time feedback and changing preferences.
+
+In addition, risk management in travel planning involves not only data privacy but also areas such as security and health, which is particularly important in family Settings where children and the elderly may have special needs. An effective travel planning tool must include a risk assessment function that takes these aspects into account, providing warnings or alternatives when planning involves high-risk activities or destinations.
+
+In summary, in family road trip planning, the integration of advanced planning methods such as
+dynamic planning and RDDL must be sensitively adapted to address the emotional and social
+dynamics of family interactions. Design should not only facilitate logistical optimization of travel
+planning, but also enhance the relationship experience between family members, thereby enriching the overall travel experience and ensuring that the planning process itself is a cooperative and enjoyable part of the trip.
+
+
+
+**Reference**: Bohao Li. 2024. EverywhereGPT: An AI Travel Planning Assistant Based on ChatGPT. In Proceedings of the 4th International Conference on Artificial Intelligence and Computer
+Engineering (ICAICE '23). Association for Computing Machinery, New York, NY, USA, 995–1003. https://doi.org/10.1145/3652628.3652793
+
+**Abstract**: Natural language processing models powered by the use of AI technology have now
+entered the lives of most people and continue to improve the efficiency of people's work and life. With the support of large data samples, this new technology is able to accomplish some otherwise tedious tasks more efficiently. Driven by ChatGPT, through a few easy-to-understand pages and a complete human-computer interaction process, allowing users to enter the name of the destination city as well as some keywords to quickly get a travel plan based on the timeline given, and to be able to provide as much travel advice and help as possible, so that the user, i.e., the traveller, can understand more about the trip, making the whole plan a more practical reference value, which is what EverywhereGPT has done.
+
+**Implication**: This paper describes how artificial intelligence (ChatGPT) can be used to simplify and
+enhance the travel planning process. When the use case is a family road trip, the travel plan becomes variable and complex. The need to balance different preferences and needs among family members makes travel planning a challenging task.
+
+
+To address this travel conundrum, the report highlights the use of ChatGPT, which allows users to
+enter key information such as destinations, dates, budgets, and personal preferences, and then create a detailed itinerary tailored to their needs. One of the main challenges was to create a customized travel plan to accommodate the different preferences of all family members. For example, some family members may prioritize accommodations, and a good night's sleep can provide a better experience while traveling. Other family members may prefer to focus on food and feel that the point of traveling is to experience the cuisines of different places. How ChatGPT balances the choices of each family member and generates personalized recommendations based on user preferences is a big challenge.
+
+Personalized travel plans are great for family road trips. In situations where family members have
+different interests and budget constraints, the ability to generate a customized itinerary that balances these factors is essential. EverywhereGPT uses keywords and personalized descriptions to refine travel planning, ensuring that the final itinerary meets the unique needs of each family member. One of the strengths of its design lies in natural language processing. One of EverywhereGPT's core strengths is its ability to understand and respond to natural language input. This feature is useful for family road trip planning because the needs and preferences of multiple individuals must be taken into account. By allowing users to describe their preferences in their own words, the system can generate more personalized and relevant itineraries. This approach also reduces the cognitive load on users because they don't need to navigate complex interfaces or input formats.
+
+
+In conclusion, everywhere gpt can be a great help in the travel planning of family outings. But the
+authors also end by highlighting some technical challenges, such as processing and responding to
+natural language queries from users, and integrating and leveraging real-time data from different
+sources. It contains multiple user requirements, how to accurately identify the priority of each
+requirement to meet the functions of multi-input modules. How to ensure that the system can
+consistently produce high-quality, relevant travel advice will be worth addressing.
+
+
+**Reference**: Rushishwar Reddy Manthena, Sahithi Krishna Pavuluri, and Suresh Annamalai. 2024. Unified Voyage: Enhancing collaborative group travel planning and coordination. In Proceedings of the 5th International Conference on Information Management &amp; Machine Intelligence (ICIMMI'23). Association for Computing Machinery, New York, NY, USA, Article 46, 1–8. https://doi.org/10.1145/3647444.3647872
+
+**Abstract**: This work is centred around addressing the difficulties encountered by individuals who
+engage in collaborative travel planning while ultimately embarking on separate journeys. Common difficulties include missed turns, navigational confusion arising from the guide's directions to the driver, signal disruptions, and communication impediments. In response to these challenges, this work present a novel application designed to streamline the travel experience and enhance coordination among group members. This navigates to an innovative application designed to enhance group travel experiences. This application offers individual authentication and connectivity through unique access codes, ensuring personalised interactions while maintaining privacy. A key feature is the comprehensive visualisation of the designated route, providing identical navigation information to all travellers. Real-time alternative route suggestions are available in case of wrong turns, ensuring a seamless journey. Travellers can collaboratively plan stops, promoting synchronised breaks and activities. Live location tracking displays real-time vehicle positions, facilitating coordination and confirming adherence to the planned route. This application offers improved navigation, coordination, and convenience, enhancing group journeys to be more efficient, enjoyable, and memorable.
+
+
+**Implication**: This paper describes the problems of traveling in a coordinated group (having many
+travelers). In this article, its author comes up with the concept of "unified travel" and gives some
+solutions to meet the need for all the tour group members to be able to keep in good contact. The issue elaborated in the article is very much close to the issue of family road trips.
+
+This article gives several solutions. The first is real-time position tracking and coordination: one of
+the significant features of the Unified Navigation system is that it tracks real-time positioning of all team members and provides the real-time synchronous navigation information. This function will be most important for a family road trip, where family members will split up halfway or want to see different attractions during the journey.The ability to look at each other's locations and progress helps to make collective decisions, such as where to stop for dinner or which route to take, ensuring that all members travel in harmony and joyfully.
+
+The second is route planning that can be customized. It underlines alternative routes in case there are missed turns or navigational errors that a much-needed flexible family would do on a road trip. Every member could make plans and effect real-time changes even during the trip. In the case of family road trips, there are different needs and preferences for all participants. When preferences are input and changes are made collectively, not one family member can say they have been left out or dissatisfied with the road trip. While the unified voyage system thus presents a broad approach that may attempt to eliminate the difficulties experienced by group travel, its implementation poses potential challenges.
+
+One particular issue is the reliance on a constant connection to the Internet for real-time tracking and coordination. Say, for example, a family road trip that passes through an area with limited or no internet service; such dependency creates limitations. How do I ensure that my system performs well in low-connectivity environments, or when there is no network access at all? This is very much something to consider.
+
+This overall gives key insights on how technology will enhance the planning and execution of group trips, especially in the context of family road trips. The system would have components such as realtime location tracking, customizable route planning, and even collaborative decision-making to directly help families cope with the complexity of balancing different preferences and needs. All in all, this paper lays down a promising foundation for further development of advanced travel-planning tools in the accomplishment of the unique needs of family road trips, which would ultimately enhance the overall experience during travel.
+
+
+
+
+
+**Reference**: Hanzhe Li, Jingjing Gu, Xinjiang Lu, Dazhong Shen, Yuting Liu, YaNan Deng, Guoliang
+Shi, and Hui Xiong. 2024. Beyond Relevance: Factor-level Causal Explanation for User Travel
+Decisions with Counterfactual Data Augmentation. ACM Trans. Inf. Syst. 42, 5, Article 128
+(September 2024), 31 pages. https://doi.org/10.1145/3653673
+
+**Abstract**: Point-of-Interest (POI) recommendation, an important research hotspot in the field of urban computing, plays a crucial role in urban construction. While understanding the process of users’ travel decisions and exploring the causality of POI choosing is not easy due to the complex and diverse influencing factors in urban travel scenarios. Moreover, the spurious explanations caused by severe data sparsity, i.e., misrepresenting universal relevance as causality, may also hinder us from understanding users’ travel decisions. To this end, in this article, we propose a factor-level causal explanation generation framework based on counterfactual data augmentation for user travel decisions, named Factor-level Causal Explanation for User Travel Decisions (FCE-UTD), which can distinguish between true and false causal factors and generate true causal explanations. Specifically, we first assume that a user decision is composed of a set of several different factors. Then, by preserving the user decision structure with a joint counterfactual contrastive learning paradigm, we learn the representation of factors and detect the relevant factors. Next, we further identify true causal factors by constructing counterfactual decisions with a counterfactual representation generator, in particular, it can not only augment the dataset and mitigate the sparsity but also contribute to clarifying the causal factors from other false causal factors that may cause spurious explanations. Besides, a causal
+dependency learner is proposed to identify causal factors for each decision by learning causal
+dependency scores. Extensive experiments conducted on three real-world datasets demonstrate the superiority of our approach in terms of check-in rate, fidelity, and downstream tasks under different behaviour scenarios. The extra case studies also demonstrate the ability of FCE-UTD to generate causal explanations in POI choosing.
+
+
+**Implication**: This paper presents an approach to understanding and predicting a user's travel decisions by focusing on causation rather than just correlation. This is particularly applicable to family road trip planning, where different preferences and complex decision-making may complicate the effort to develop satisfactory travel plans for all family members.
+
+
+In this paper, we present an FCE-UTD framework to distinguish real causal factors driving travel
+decisions from those that are only of spurious correlation. Determining the most responsible factors driving family travel choice may lead to more successful and individual-based applications of travel planning that will consider the needs of each traveling family member.
+
+
+Another concept mentioned in this article; Counterfactual data Enhancement: The use of
+counterfactual data in enhancing the process of decision-making is another novel aspect of the FCE- UTD framework. Applied to the planning of a family road trip, this can be used to ask questions related to 'what-if,' which allow planners to change plans dynamically based on hypothetical changes in preferences or circumstances. It can, for instance, detect that a particular meal preference can vary according to location or time of day; thus, it may change the itinerary accordingly to reflect this, hence deriving a final plan in tune with the ever-changing family preferences.
+
+
+But this also poses a possible problem: how to catch correctly and simulate different preferences of different family members? Sometimes the preferences of the family members go in two different directions, which might be quite complicated. The challenges must then lie in the design of a system that can balance these competing demands effectively enough that it can still produce an actionable and satisfying travel plan. Another consideration is the system's reliance on extensive and accurate data.
+
+
+In the case of family travel, the preferences may not be as well documented for the broad travel
+scenarios, thereby making it difficult to ensure that enough and relevant data is made available to the system so as to create meaningful causal explanations. In other words, as far as it focuses on the real drivers of travel decisions and uses advanced techniques like counterfactual data augmentation, the framework should really promise a very exciting way to craft more personalized and effective travel plans. The way to fully realize these potential paradigms in a family road trip environment lies in solving the challenge of data availability and preference modeling.
+
+
+**Reference**: C. Y. Hsieh, P. B. Chen, J. J. Zeng, C. K. Chang, R. P. Wang, J. G. Huang, P. S. Yang, and Y. C. Chen. 2017. Quick travel planning and travel book editing system. In Proceedings of the 4th
+Multidisciplinary International Social Networks Conference (MISNC '17). Association for Computing Machinery, New York, NY, USA, Article 31, 1–4. https://doi.org/10.1145/3092090.3092112
+
+**Abstract**: Travel planning systems are among the most popular recommendation systems, due to the assistance they provide in planning trips of interest to users, particularly in locations with which users are unfamiliar. A comprehensive view of existing travel planning systems has revealed that most relevant studies on this topic have focused on the development of internal recommendation algorithms, rather than on the design of the system. As a result, many travel planning systems are ill-suited to the specific needs of individual users. In this study, we developed a travel planning system that includes systems for the recommendation of attractions, the browsing of candidate itineraries, and the automated editing of the resulting guide book. This system greatly enhances the usefulness of travel planning systems and increases the likelihood that such systems will eventually be commercialised.
+
+**Implication**: The paper describes a convenient travel planning and personalized travel guide
+compilation system. There are some ideas and solutions that were discussed herein which have
+contributed greatly to the preparation of family road trips. It can be really difficult to try and cater to the different preferences of multiple family members on a road trip and still make the trip bearable, free-flowing, and stress-free. The paper takes on this issue by producing a very flexible tool for travel planning that allows the users to key in certain specified preferences, such as an interest in specified types of attractions—nature, shopping, or cultural attractions. This type of customization is very essential in crafting a travel plan that befits all the peculiar needs of each family member.
+
+
+First and foremost, the system is initially constructed with the aid of a simplified but highly effective questionnaire in which the user's preferences are solicited for the purpose of creating personalized attraction recommendations. Such a model should work well because many people have varying types of preferences in the context of family road trips. The system must tailor the recommendations based on the peculiar preferences of the individual members of the family to create a multifaceted, balanced itinerary that ensures a rewarding experience for all.
+
+
+The system needs to consider many factors at the same time: the recommended location is interesting for the user, the distance is convenient, and the rating is high. This optimization is very important in family travel, and the less time it takes to get from one attraction to another, the more satisfying the trip will be. One of the most powerful aspects of the system is that it can generate and edit customized travel guides. In the case of family travel, planning often requires more detailed use of actual information. In fact, having the ability to write customized travel guides that only contain attractions and details that are of interest to the family can go a long way to improving the ease and enjoyment of travel. In addition, you can download the electronic version or print it directly; This gives you the flexibility to use this information on the go.
+
+But the system may have some potential limitations, such as real-time. The system must constantly ensure the accuracy of information and system recommendations. Because attractions can change information very quickly. For example, the opening hours of attractions may change, or some services may not be available; The system must explain these changes in a timely manner to ensure correct travel advice. Another issue to consider is the complexity of balancing multiple user preferences in real time. Because family relationships can be very complex and priorities can change during travel, it would be beneficial if the system could adjust in real time to changing preferences or unforeseen circumstances, such as changing weather or traffic delays. In summary, this article enhances the ability of families to plan trips to meet the diverse needs of all multiple members by providing a system that enables personalized recommendations, optimizes travel itineraries, and allows the creation of customizable guides.
+
+
+**Reference**: Naoya Okada, Naoto Nakazato, Toshiki Takeuchi, Takuji Narumi, Tomohiro Tanikawa, and Michitaka Hirose. 2015. Interactive interface for expressway travel planning with traffic
+predictions. In Adjunct Proceedings of the 2015 ACM International Joint Conference on Pervasive
+and Ubiquitous Computing and Proceedings of the 2015 ACM International Symposium on Wearable Computers (UbiComp/ISWC'15 Adjunct). Association for Computing Machinery, New York, NY, USA, 13–16. https://doi.org/10.1145/2800835.2800842
+
+**Abstract**: Though expressway administrators present drivers with traffic congestion information, the drivers cannot obtain sufficient practical information to avoid traffic congestion, determine how much congestion they will encounter or know when they will arrive at their destination. Therefore, we propose an interactive interface allowing the drivers to make a driving plan on an expressway with traffic predictions, and thus change their driving behaviour. By visualising traffic predictions using a diagram with two time axes, drivers can look at multiple futures interactively. Thus, they can obtain enough information to avoid traffic congestion. We compared our interface with conventional traffic congestion presentations, and also investigated its feasibility in a real environment by distributing our interface as an Android application. Our results showed that drivers were able to make a driving plan more efficiently using our interface than with conventional methods, and then follow their planned route on an expressway in a real environment.
+
+**Implication**: This paper presents a tool designed to help drivers plan road trips by predicting traffic conditions and optimizing travel times. This tool is especially suitable for family road trip planning, because in the family road trip, it is inevitable to take a lot of road sections. Therefore, the ability to anticipate and avoid traffic congestion can greatly enhance the travel experience for the entire family.
+
+On a family road trip, it is necessary to ensure that everyone can travel smoothly, promptly and
+happily. Traffic congestion can lead to delays, frustration, and missed opportunities for scheduled
+travel projects. The authors address these issues by providing an interactive tool that helps users plan transportation routes during a trip. The introduction of dual time scale graphs (DTSD) for visualizing traffic forecasts is a major innovation. The feature allows users to identify potential traffic congestion along the planned route and adjust departure times and rest stops accordingly. For family road trips, this means planners can make informed decisions to minimize delays and ensure the trip runs smoothly, thus reducing the stress of long drives with family members.
+
+
+The system also provides an interactive interface. The system is designed to allow users to plan routes in advance, allowing drivers the freedom to adjust departure times, observe arrival times, and flexibly adjust their travel routes as needed. This flexibility is especially beneficial for family road trips, as unexpected changes or delays may require immediate adjustments to the itinerary. By providing realtime feedback on how different options affect travel times, the interface enables users to make decisions that best suit the needs of all family members. The simplicity of the interface ensures that even less tech-savvy users can effectively utilize the tool, making it available to a wide range of users in a home environment.
+
+
+
+
+
+But one disadvantage of the system is that it extremely relies on the accuracy and quality of the traffic data. When the traffic forecasts are not reliable, then the whole planning process is erroneous thus causing surprises in the form of disruptions and delays. Therefore, the data to be used in the forecast needs to be accurate and timely. Another point for concern is overloading with data. Although DTSD would attempt to be all comprehensive in showing the traffic conditions, the interface should be made user-friendly and not inundate the user with information. It is in balancing the level of detail required with simplicity that will make it work as intended with all the users, home purposes in particular, so the aim of stress-free and pleasurable travel can be achieved.
