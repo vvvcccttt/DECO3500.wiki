@@ -737,7 +737,6 @@ Identify moments where families encounter challenges (e.g., budget management, r
 Gather feedback on what would improve the planning experience.<br/>
 
 **Step 4: Survey on Family Preferences**<br/>
-** Step 4: Survey on Family Preferences**<br/>
 
 Participants: Broader group of families to validate findings from interviews and observations.<br/>
 
