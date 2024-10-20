@@ -736,8 +736,10 @@ Observe decision-making behavior based on images, videos, or text.<br/>
 Identify moments where families encounter challenges (e.g., budget management, real-time updates, language barriers).<br/>
 Gather feedback on what would improve the planning experience.<br/>
 
-**Step 4: Survey on Family Preferences**<br/>
+** Step 4: Survey on Family Preferences**<br/>
+
 Participants: Broader group of families to validate findings from interviews and observations.<br/>
+
 **Survey Topics:**<br/>
 Preferred travel destinations (natural landscapes, city tours, amusement parks, etc.)<br/>
 Importance of budget control and preferred spending limits<br/>
