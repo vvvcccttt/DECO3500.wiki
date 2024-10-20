@@ -148,7 +148,7 @@ via https://link.springer.com/chapter/10.1007/978-981-15-5780-4_8#citeas.
 ## Prototypes
 ### Sketches
 
-![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Low_1.png)
+![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/sketch.png)
 
 ### Low-Fidelity Prototypes
 
