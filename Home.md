@@ -4,7 +4,7 @@ Welcome to the DECO3500 wiki!
 ![Poster](https://github.com/vvvcccttt/DECO3500/blob/main/Exhibition%20Materials/Poster_1.png)
 
 
-Overview
+## Design Process Overview ## 
 
 Planning a family road trip is very different from self-guided tours and group tours. This is because individual preferences within a family can vary, making it challenging to create a specific plan that satisfies all family members' travel preferences. Our project aims to address this issue. Our target audience includes family groups of all ages, such as newlyweds, families with young children, multi-generational families, and camping enthusiasts. The team hopes to ensure that every type of family can enjoy a tailored and satisfying road trip experience by designing a family trip planning app.
 
