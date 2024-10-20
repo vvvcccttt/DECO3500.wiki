@@ -35,9 +35,9 @@ The 14 parts of the "FamTrip" Design Process Overview are:
     - User Test: High-Fidelity Prototypes  
 14. Appendix:
     - Appendix A  
- - Appendix B  
- - Appendix C  
- - Appendix D  
- - Appendix E  
+    - Appendix B  
+    - Appendix C  
+    - Appendix D  
+    - Appendix E  
 
 The "Milestones & Workflow" page primarily records the weekly progress of the project and tasks to be completed.
