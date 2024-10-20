@@ -250,7 +250,7 @@ Here's a table that outlines the key findings from the user tests of the low-fid
 * Schedule another round of user testing with the revised prototype to validate changes and ensure usability improvements are effective.
 By addressing these action items, we aim to refine our project approach and develop a more user-centric application that aligns closely with the actual needs and behaviors of family groups during travel planning.
 ### User Test: Paper Testing for Mid-Fidelity Prototypes
-### High Fidelity Prototype 
+### High Fidelity Prototypes 
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture1.png)
 
 **1."Login(Welcome)" interface**:
