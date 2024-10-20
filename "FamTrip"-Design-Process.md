@@ -371,7 +371,7 @@ The project used the think-aloud method to evaluate the mid-fidelity prototype. 
 
 Through user evaluations, the team found that users experienced confusion regarding features such as selecting travel destinations, inputting preferences, prioritizing order, the recommended attractions page, and the text box on the homepage. The team took these insights and incorporated them into the design of the high-fidelity prototype: the team modified the trip planning process (adding prompts for selecting a destination), optimized the preference input method (replacing text input with selectable options), used a more intuitive prioritization system, and adjusted visual design elements. Additionally, the team reconsidered whether the family chat and voting features were necessary to retain.
 
-[Refer to the user evaluation details](https://github.com/vvvcccttt/DECO3500/wiki/Project-Overview#user-test)
+[Refer to the user evaluation details](https://github.com/vvvcccttt/DECO3500/wiki/%22FamTrip%22-Design-Process#user-test-paper-testing-for-low-fidelity-prototypes-see-apendix-c)
 
 Regarding high-fidelity prototypes, the team presented four parts of the prototype. 
 
