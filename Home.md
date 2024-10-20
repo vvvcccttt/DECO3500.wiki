@@ -87,5 +87,5 @@ Liang, S., & Hu, H. (2023). Research on satisfaction of rural homestay tourism i
 | Weiduo Lin | Wenyu Wang was deeply involved in the creation and modification of the prototype and provided us with a detailed guidance outline. She also completed the drawing of some personas and participated in the poster's creation. She played a decisive guiding role in most of the work. |
 | He Zong | Yuqing Zhang offered the initial observations and some content summaries, formulated some testing plans, participated in collecting interview data. |
 | Jiawen Li | Anqi Zhang provided the initial version of the prototype and conducted user test and user evaltions. contributed a critical video script for the group and edit the video. Also participated in the poster's creation. |
-| Yuqing Zhang | Yuqing Zhang offered the initial observations and some content summaries, formulated some testing plans, participated in collecting interview data. |
+| Yuqing Zhang | Yuqing Zhang completed part of the interview tasks, the culture probes task, the operation introduction and instructions for the prototype, the initial draft of the design overview, the prototype Sketch, the creation of the project Persona, partial workflow documentation, the description of Ethics, and was responsible for managing the entire GitHub page. |
 
