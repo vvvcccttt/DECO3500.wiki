@@ -82,10 +82,10 @@ Liang, S., & Hu, H. (2023). Research on satisfaction of rural homestay tourism i
 
 | Name       | Responsibilities                                                                                                    |
 |------------|---------------------------------------------------------------------------------------------------------------------|
-| Wei Liu  |  Xinyu Qiu provided front-end code support for the prototype, deeply participated in the prototype's design, and collected a lot of interview data.                    |
-| Yao Xiao |  Kang Liang provided essential front-end code support for the prototype and produced the storyboard and some personas for the prototype. He also participated in the creation of the poster.                                 |
-| Weiduo Lin | Wenyu Wang was deeply involved in the creation and modification of the prototype and provided us with a detailed guidance outline. She also completed the drawing of some personas and participated in the poster's creation. She played a decisive guiding role in most of the work. |
-| He Zong | Yuqing Zhang offered the initial observations and some content summaries, formulated some testing plans, participated in collecting interview data. |
-| Jiawen Li | Anqi Zhang provided the initial version of the prototype and conducted user test and user evaltions. contributed a critical video script for the group and edit the video. Also participated in the poster's creation. |
+| Wei Liu  |    Wei Liu completed part of the interviews, contributed to the workflow documentation, conducted literature reviews, and handled user evaluation tasks. He also provided many creative ideas and revisions for the entire team and was the primary leader of the group.                 |
+| Yao Xiao |      Yao Xiao completed part of the interviews and handled the majority of the prototype design (she was the primary designer of the group). She also created posters and other promotional materials for the team.                            |
+| Weiduo Lin | Weiduo Lin completed part of the interviews and literature review and was responsible for the project’s interview summary. He was also the main technical lead for the "road" interactive interface. |
+| He Zong | He Zong completed part of the interviews and literature review and was the main technical lead for the interactive interface of Part C of the prototype (specifically the "Family Chat" and "Vote" functions). |
+| Jiawen Li | Jiawen Li completed part of the interviews and literature review, created the textual content for the interaction storyboards, and was the main web development lead for Part A and Part B of the prototype. |
 | Yuqing Zhang | Yuqing Zhang completed part of the interview tasks, the culture probes task, the operation introduction and instructions for the prototype, the initial draft of the design overview, the prototype Sketch, the creation of the project Persona, partial workflow documentation, the description of Ethics, and was responsible for managing the entire GitHub page. |
 
