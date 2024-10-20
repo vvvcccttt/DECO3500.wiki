@@ -365,7 +365,7 @@ This interface displays the vote count for different attractions.
 This interface shows the distance between the user and family members, making it easier for the user to keep track of their family’s locations and reunite or offer help when necessary.
 
 ## Stand-up two
-In Stand Up 2, the team mainly completed the evaluation of the Low-fidelity prototype and finalized the design of the high-fidelity functional prototype.
+In Stand Up 2, the team mainly completed the evaluation of the Low-fidelity prototype and finalized the design of the Mid-fidelity functional prototype.
 
 The project used the think-aloud method to evaluate the Low-fidelity prototype. The team invited members from three different households to participate in the evaluation of the Low-fidelity prototype. During the process, they described what they were doing and shared their opinions on the prototype.
 
