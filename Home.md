@@ -1,6 +1,6 @@
 Welcome to the DECO3500 wiki!
 
-Conference poster & Promotional Material:
+**Conference poster & Promotional Material:**
 ![Poster](https://github.com/vvvcccttt/DECO3500/blob/main/Exhibition%20Materials/Poster_1.png)
 
 
