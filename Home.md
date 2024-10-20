@@ -81,7 +81,9 @@ Liang, S., & Hu, H. (2023). Research on satisfaction of rural homestay tourism i
 
 
 Loke, L., & Matthews, B. (2020). Scaffolding of Interaction Design Education Towards Ethical Design Thinking. Available 
-via https://link.springer.com/chapter/10.1007/978-981-15-5780-4_8#citeas.
+via 
+
+https://link.springer.com/chapter/10.1007/978-981-15-5780-4_8#citeas.
 
 
 ## Responsibility ##
