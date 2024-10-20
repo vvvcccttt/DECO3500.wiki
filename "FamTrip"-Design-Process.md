@@ -804,7 +804,8 @@ Explain the changes proposed in response to feedback from the initial tests.
 > * Is the significance of the family chat and voting clearly communicated and understood?
 * Use feedback forms designed to capture both quantitative (e.g., usability ratings) and qualitative (open-ended responses) feedback.
 
-** Step 4: Open Discussion and Debrief**
+**Step 4: Open Discussion and Debrief**
+
 
 * Engage with participants in a discussion to gather more in-depth insights on their experience.
 * Encourage participants to suggest further improvements or features they believe might enhance usability.
