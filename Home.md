@@ -42,7 +42,17 @@ Visual Design Adjustments: Various visual design elements were optimized for cla
 Additionally, the team reconsidered whether the family chat and voting features were necessary to retain, based on the feedback received during the evaluation.
 
 **High Fidelity Prototype** 
-![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture1.png)
+**Part A:**
+![Part A](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture1.png)
+
+**Part B:**
+![Part B](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture2.png)
+
+**Part C:**
+![Part C](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture4.png)
+
+**Part D:**
+![Part D](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture3.png)
 
 The new high-fidelity prototype is divided into four parts:
 
