@@ -7,3 +7,37 @@ The **"'FamTrip' Design Process Overview" page** focuses on the design process a
 Among them, **"Research Methods"** is subdivided into Interviews, Observation, and Probes. **"Prototypes"** is further broken down into Sketches, Low-Fidelity Prototypes, User Test: Paper Testing for Low-Fidelity Prototypes (See Appendix C), and Mid-Fidelity Prototype. The **"Stand-up one"** presentation is subdivided into User Test: Paper Testing for Mid-Fidelity Prototypes and High-Fidelity Prototypes. The **"Stand-up two"** presentation is broken down into User Test: High-Fidelity Prototypes.
 
 The Appendix is divided into Appendix A, Appendix B, Appendix C, Appendix D, and Appendix E.
+
+The 14 parts of the "FamTrip" Design Process Overview are:
+
+1. Project Outline  
+2. Target Audience  
+3. Initial Paper Research  
+4. Persona  
+5. User Stories  
+6. Research Papers  
+7. Existing Solutions  
+8. Research Methods  
+   - Interviews  
+   - Observations  
+   - Probes  
+9. Functionalities Breakdown  
+10. Ethics  
+11. Prototypes  
+   - Sketches  
+   - Low-Fidelity Prototypes  
+   - User Test: Paper Testing for Low-Fidelity Prototypes (See Appendix C)  
+   - Mid-Fidelity Prototype  
+12. Stand-up One  
+   - User Test: Paper Testing for Mid-Fidelity Prototypes  
+   - High-Fidelity Prototype  
+13. Stand-up Two  
+   - User Test: High-Fidelity Prototypes  
+14. Appendix:
+- Appendix A  
+- Appendix B  
+- Appendix C  
+- Appendix D  
+- Appendix E  
+
+The "Milestones & Workflow" page primarily records the weekly progress of the project and tasks to be completed.
