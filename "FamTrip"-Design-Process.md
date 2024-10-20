@@ -737,8 +737,7 @@ Identify moments where families encounter challenges (e.g., budget management, r
 Gather feedback on what would improve the planning experience.<br/>
 
 
-**Step 4: Survey on Family Preferences **<br/>
-
+**Step 4: Survey on Family Preferences**<br/>
 
 Participants: Broader group of families to validate findings from interviews and observations.<br/>
 
@@ -804,6 +803,7 @@ Explain the changes proposed in response to feedback from the initial tests.
 > * Do the visual elements in the recommendations page effectively guide the user?
 > * Is the significance of the family chat and voting clearly communicated and understood?
 * Use feedback forms designed to capture both quantitative (e.g., usability ratings) and qualitative (open-ended responses) feedback.
+
 ** Step 4: Open Discussion and Debrief**
 
 * Engage with participants in a discussion to gather more in-depth insights on their experience.
