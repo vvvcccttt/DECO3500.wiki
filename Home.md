@@ -20,7 +20,7 @@ Additionally, inspired by "Research on Satisfaction of Rural Homestay Tourism in
 
 
  **Low-Fidelity Prototype**
-![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Low_1.png)
+![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/sketch.png)
 
 After further refinement and iteration of the low-fidelity prototype, the team developed two versions of a mid-fidelity prototype. The first set of prototypes included the following interfaces: "Login," "Home," "Input," "Voting," "Overview," "Recommendation" (1), "Recommendation" (2), "Search," "Profile," "Family Chat," and "Plan." By interacting with these interfaces, users could complete registration or login, create a plan, share information with family members, vote on attractions (fostering collaboration between family members via voting or group chat, incorporating concepts of Collaboration and Conversation from social computing), view the overall trip schedule broken down by day, access recommendations for attractions and restaurants (utilizing location-aware knowledge from mobile computing), search and filter information, view personal details and history, communicate with different family members, and list activities scheduled for specific times each day.
 
