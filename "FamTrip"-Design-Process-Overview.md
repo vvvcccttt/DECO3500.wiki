@@ -45,6 +45,8 @@ Inspired by the paper "Fusing Traffic Sensor Data for Real-time Road Conditions"
 Additionally, inspired by "Research on Satisfaction of Rural Homestay Tourism in Enshi Autonomous Prefecture of Hubei Province based on IPA Analysis Model," which indicates that users often want to see reviews and perceive good value, the app can develop a review feature. Through an analysis of service quality, this feature would help users find better attractions and dining options, enhancing the overall satisfaction of the trip.
 
 
+[Refer to Appendix E](#appendix-E)
+
 ## Existing Solutions
 | Existing Solutions | Strengths | Weaknesses | Improvement for FamTrip | Possible Inspiration |
 |---------:|------------------|------------|----------|---------|
@@ -1041,3 +1043,29 @@ The system also provides an interactive interface. The system is designed to all
 
 
 But one disadvantage of the system is that it extremely relies on the accuracy and quality of the traffic data. When the traffic forecasts are not reliable, then the whole planning process is erroneous thus causing surprises in the form of disruptions and delays. Therefore, the data to be used in the forecast needs to be accurate and timely. Another point for concern is overloading with data. Although DTSD would attempt to be all comprehensive in showing the traffic conditions, the interface should be made user-friendly and not inundate the user with information. It is in balancing the level of detail required with simplicity that will make it work as intended with all the users, home purposes in particular, so the aim of stress-free and pleasurable travel can be achieved.
+
+
+## <a id="appendix-E"></a>Appendix E
+
+                                                       Reference List
+
+Bouillet, E., Chen, B., Cooper, C., Dahlem, D., & Verscheure, O. (2013). Fusing traffic sensor data for real-time road conditions. _Proceedings of First International Workshop on Sensing and Big Data Mining, 571,_ 1–6. 
+
+https://doi.org/10.1145/2536714.2536722 
+
+
+Gollapudi, S., Kollias, K., & Panigrahi, D. (2022). The pit stop problem. _Proceedings of the 30th International Conference on Advances in Geographic Information Systems, 150, _1–9. 
+
+https://doi.org/10.1145/3557915.3560982 
+
+
+Mao, X., Zhuang, S., Koopman, B., & Zuccon, G. (2024). Dense retrieval with continuous explicit feedback for systematic review screening prioritisation. _Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval, 2125,_ 2357–2362. 
+
+https://doi.org/10.1145/3626772.3657921 
+
+
+
+Liang, S., & Hu, H. (2023). Research on satisfaction of rural homestay tourism in Enshi Autonomous Prefecture of Hubei Province based on IPA Analysis Model. _Proceedings of the 2023 6th International Conference on E-Business, Information Management and Computer Science, 2022,_ 42–49.
+
+ https://doi.org/10.1145/3644479.3644487 
+
