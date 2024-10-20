@@ -78,4 +78,14 @@ Liang, S., & Hu, H. (2023). Research on satisfaction of rural homestay tourism i
 
  https://doi.org/10.1145/3644479.3644487 
 
+## Responsibility ##
+
+| Name       | Responsibilities                                                                                                    |
+|------------|---------------------------------------------------------------------------------------------------------------------|
+| Wei Liu  |  Xinyu Qiu provided front-end code support for the prototype, deeply participated in the prototype's design, and collected a lot of interview data.                    |
+| Yao Xiao |  Kang Liang provided essential front-end code support for the prototype and produced the storyboard and some personas for the prototype. He also participated in the creation of the poster.                                 |
+| Weiduo Lin | Wenyu Wang was deeply involved in the creation and modification of the prototype and provided us with a detailed guidance outline. She also completed the drawing of some personas and participated in the poster's creation. She played a decisive guiding role in most of the work. |
+| He Zong | Yuqing Zhang offered the initial observations and some content summaries, formulated some testing plans, participated in collecting interview data. |
+| Jiawen Li | Anqi Zhang provided the initial version of the prototype and conducted user test and user evaltions. contributed a critical video script for the group and edit the video. Also participated in the poster's creation. |
+| Yuqing Zhang | Yuqing Zhang offered the initial observations and some content summaries, formulated some testing plans, participated in collecting interview data. |
 
