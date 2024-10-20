@@ -142,6 +142,8 @@ When designing a family self-driving tour application, the team incorporated the
 
 In conclusion, while the design process has effectively addressed current ethical challenges, the dynamic nature of technology and its usage in family-oriented applications calls for continuous risk monitoring and improvement. Ensuring user privacy, promoting autonomy, combating bias, and fostering social connection are not one-time goals but ongoing commitments. By integrating flexible, adaptive solutions and staying proactive about risks, FamTrip can remain a trusted and ethical tool for family road trips into the future.
 
+Loke, L., & Matthews, B. (2020). Scaffolding of Interaction Design Education Towards Ethical Design Thinking. Available 
+via https://link.springer.com/chapter/10.1007/978-981-15-5780-4_8#citeas.
 
 ## Prototypes
 ### Sketches
