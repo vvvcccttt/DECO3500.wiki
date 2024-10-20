@@ -1,6 +1,6 @@
 The document structure is mainly divided into three parts: the **"Home" page**, the **"'FamTrip' Design Process Overview" page**, and the **"Milestones & Workflow" page**. 
 
-The **"Home" page** primarily provides an overview of the project design. 
+The **"Home" page** mainly focuses on the Design Process Overview and Responsibilities.
 
 The **"'FamTrip' Design Process Overview" page** focuses on the design process and specific content for implementation, with each section corresponding to its representative content. The "FamTrip" Design Process Overview is divided into 14 parts.
 
