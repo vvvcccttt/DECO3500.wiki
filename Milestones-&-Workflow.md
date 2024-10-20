@@ -40,5 +40,15 @@ Completed the design of some website pages, such as the login interface.
 
 
 ## Week10
+
+Conducted the second stand-up presentation:
+Presented our mid-fidelity and high-fidelity prototypes along with the results of the user evaluations
+Showcased the main website features and design
+
 ## Week11
+Made adjustments to some design elements of the high-fidelity prototype
+Completed the poster design
+
 ## Week12
+Presented the poster and website interface features at the exhibition
+Based on tutor feedback, we unified the functional interface and replaced some simulated content with real features.
