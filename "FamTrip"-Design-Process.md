@@ -370,20 +370,20 @@ Relevant documentation on user tests was updated and recorded in the project's W
 
 **Price Preference Adjustment:**
 
-**Feedback:** The current system requires users to input their preferred spending amount for a family trip, which could be restrictive. Different cities and countries have varying cost levels, which might lead to unrealistic plans if users input low amounts for high-cost destinations.
-**Action:** Add an informational prompt that advises users on the average cost of living for their selected destination, guiding them to input a reasonable budget for the trip.
+* **Feedback:** The current system requires users to input their preferred spending amount for a family trip, which could be restrictive. Different cities and countries have varying cost levels, which might lead to unrealistic plans if users input low amounts for high-cost destinations.
+* **Action:** Add an informational prompt that advises users on the average cost of living for their selected destination, guiding them to input a reasonable budget for the trip.<br/>
 **Multi-Country and Multi-City Travel Option:**
 
-**Feedback:** The app should allow families to select multiple countries and cities for their trip, as some families might prefer to visit multiple destinations.
-**Action:** Modify the plan creation feature to accommodate trips that span multiple cities and countries, enabling greater flexibility in travel planning.
+* **Feedback:** The app should allow families to select multiple countries and cities for their trip, as some families might prefer to visit multiple destinations.
+* **Action:** Modify the plan creation feature to accommodate trips that span multiple cities and countries, enabling greater flexibility in travel planning.<br/>
 **Kid and Old Age Ranges:**
 
-**Feedback:** The current "Kid" and "Old" categories are too vague. There is no clear age boundary, leading to confusion about what age ranges constitute "kid" or "old."
-**Action:** Define and implement specific age ranges for the "Kid" and "Old" categories (e.g., 6-14 for "Kid" and 60+ for "Old"). This will provide clearer functionality and prevent misinterpretation by users.
+* **Feedback:** The current "Kid" and "Old" categories are too vague. There is no clear age boundary, leading to confusion about what age ranges constitute "kid" or "old."
+* **Action:** Define and implement specific age ranges for the "Kid" and "Old" categories (e.g., 6-14 for "Kid" and 60+ for "Old"). This will provide clearer functionality and prevent misinterpretation by users.<br/>
 **Time Management in Presentation:**
 
-**Feedback:** The team did not manage time effectively during the stand-up, failing to cover all the planned features (e.g., Family Chat, Voting, and Share Location).
-**Action:** For the next Tradeshow, the team must practice and refine their presentation timing to ensure all features are covered. Greater focus on time management and concise communication will be key to a successful presentation.
+* **Feedback:** The team did not manage time effectively during the stand-up, failing to cover all the planned features (e.g., Family Chat, Voting, and Share Location).
+* **Action:** For the next Tradeshow, the team must practice and refine their presentation timing to ensure all features are covered. Greater focus on time management and concise communication will be key to a successful presentation.<br/>
 ### **Next Steps:**
 
 **Implement Feedback:** Begin incorporating tutor feedback into the app's next development stage, particularly focusing on the adjustments to price preferences, multi-country/city planning, and clearly defining age ranges for users.
