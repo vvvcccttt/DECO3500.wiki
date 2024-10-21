@@ -1,6 +1,8 @@
 Welcome to the Team--2 plus 4 wiki!
 
-Team members: Jiawen Li(IT) ,Wei Liu(Com/IT),He Zong(IT),Weiduo Lin（IT）,Yao Xiao(ID),Yuqing Zhang(ID)
+Team members: Jiawen Li(IT) 45787825,Wei Liu(Com/IT) 44575883, He Zong(IT),Weiduo Lin（IT）,Yao Xiao(ID) 48214377,Yuqing Zhang(ID) 47519655
+
+GitHub repository link: https://github.com/vvvcccttt/DECO3500.git
 
 ## Project Outline
 Our project aims to address the following issue: the planning of family road trips differs significantly from that of both self-guided and group tours. This is due to the diverse range of individual preferences within a family, which makes it challenging to develop a concrete plan that accommodates the travel preferences of all family members
