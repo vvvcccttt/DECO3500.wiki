@@ -414,6 +414,22 @@ Part D mainly includes the "Road" interface, "Recommend" interface, and "Place R
 
 [Refer to Part D high-fidelity prototype](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture3.png)
 
+### User Test: User Testing for High-Fidelity Prototypes (See Appendix G)
+
+Here is a summary of the feedback we received from our high-fidelity prototypes user tests, which we will plan for our future project:<br/>
+Here's a table that outlines the key findings from the user tests of the high-fidelity prototypes and the key future changes may make for the transition to our future work:<br/>
+| Key Findings from User Tests | Key Future Changes for High-Fidelity Prototype |
+|:---------|------------------|
+|Sign-in page: Users did not understand the "Join" section, particularly how to generate the safe password and invitation link.|- **Explanation of Safe Password and Invitation Link:** Add a clear explanation for how the safe password and invitation link are generated.<br/>
+- **Generate Invitation Link and Safe Password in Family Chat:** Enable users to generate these within the family chat.|
+|Welcome page: Users did not understand the "+" icon below the text box, and felt it should be positioned differently.|- Move "+" Icon to Right Side or Inside Text Box: Adjust the placement of the "+" icon to either the right side of the text box or incorporate it directly within the input field.|
+|User priority sorting: Users didn’t understand the numeric input was for sorting priority and thought it was just an order number.|- **Label the Priority Field with "Tier":** Add a "tier" label to clarify that the numeric input adjusts the user’s priority.<br/>
+- **Simple Instruction for Priority Sorting:** Include a brief instruction explaining that adjusting the number changes the priority.|
+|Outline page: Users did not understand the large images and didn’t realize they represented the daily itinerary of places to visit/eat.|- **Add Time Stamps to Outline Page:** Insert time nodes to give context that this page represents the overall itinerary overview, showing the sequence of daily activities.|
+|Detailed plan: Users found the plan details too sparse and didn’t know what activities were planned for specific locations.|- **Add Activity Descriptions to Detailed Plan:** Include specific activities (e.g., shopping, dining, resting) for each location to give more clarity about the plan’s purpose at each stop.|
+|Recommendation page: Users were confused about how recommended attractions were chosen.|- **Add Title and Subtitle for Recommendations:** Include a heading like "Carefully Selected Recommendations for Your Next Trip" to clarify how the suggestions are generated and their purpose.|
+|Family chat voting: Users didn’t understand the impact of voting and questioned why one person couldn’t simply collect suggestions and modify the plan.|- **Limit Voting to Host or Plan Creator:** Adjust the voting system so that only the host or plan creator can initiate votes.<br/>
+- **Show Plan Preview After Voting:** After a vote, show a new plan preview, asking users to confirm the changes before generating the final plan.|
 
 ## Appendix 
 
