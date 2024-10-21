@@ -1120,7 +1120,7 @@ Interviewer: "Great, any suggestions on improving that part?"
 
 Jack: "Maybe after submitting the info, a preview or outline of the trip could pop up immediately, so I know what my plan looks like."
 
-User 2: Dr. Sarah, Married Professor in Engineering
+**User 2: Dr. Sarah, Married Professor in Engineering**
 Profile: 45-year-old engineering professor at UQ, often plans family vacations. Values practicality and efficiency.
 Conversation:
 Interviewer: "Could you show me how you'd use the voting feature in the app?"
@@ -1131,7 +1131,7 @@ Interviewer: "Anything we could do to make it clearer?"
 
 Dr. Sarah: "Yes, a brief description or tutorial within the chat might help explain how the voting works."
 
-User 3: Mei, International Business Master's Student
+**User 3: Mei, International Business Master's Student**
 Profile: 28-year-old from China, doing a Master's in Business. Frequently uses apps in both Chinese and English.
 Conversation:
 Interviewer: "Can you show me how you’d locate the family members' location-sharing page?"
