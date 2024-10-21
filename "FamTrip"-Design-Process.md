@@ -186,6 +186,34 @@ via https://link.springer.com/chapter/10.1007/978-981-15-5780-4_8#citeas.
 
 **"Chat Manage" Interface**: Manages different conversations and groups in family chats, helping users view and manage communication information between family members.
 
+## Stand-up one
+**Project Progress:**
+
+* We provided updates on our individual contributions and collectively reviewed the current progress.
+* Summarized findings from various research methods (interviews, probes, observation) were discussed, illustrating how these contribute to our insights and design decisions.
+
+**Feedback from Tutor:**
+
+* **Family Chat Feature:** The tutor questioned the necessity of the family chat feature, noting that face-to-face communication is typically sufficient for families traveling together. The suggestion was to reconsider the utility of this feature if all interactions are happening in person.
+* **Creating Family Road Plans:** It was pointed out that typically, one person gathers opinions and then discusses them to reach a consensus, making it unnecessary for each family member to input preferences individually. This could lead to redundant account creation.
+* **Voting Function:** The existing voting function was deemed unnecessary as family members can discuss and modify plans directly when together, without the need for formal voting mechanisms.
+* **Consistency in Prototype Descriptions:** There was inconsistency in how team members described the prototypes, indicating a varying understanding of the project’s functionalities. This needs to be unified to ensure all team members have the same understanding.
+
+**Action Items for Moving Forward:**
+1. **Revise the Family Road Plan Creation:**
+* Simplify the process so only one user needs to operate the feature, collecting and entering preferences on behalf of other family members. This change will prevent the need for multiple accounts per family.
+2. **Redefine the Purpose of Family Chat and Voting Features:**
+* Make these features more practical and directly relevant to the users’ needs rather than including them just for the sake of having additional functionalities.
+3. **Enhance Team Collaboration on Prototypes:**
+* Ensure that all team members are involved in the creation and understanding of prototypes. Detailed discussions and reviews should be conducted post-completion to confirm everyone can articulate the functionalities represented in each part of the prototype accurately.
+4. **Redevelop User Stories:**
+* Create a persona based on real-life data rather than fictional characters to improve the relevance and authenticity of our user scenarios. This involves collecting real user information to refine the user background and needs.
+
+**Next Steps:**
+* Implement the changes discussed during the meeting and prepare for a follow-up session to review the adjustments to the family road plan and communication features.
+* Schedule another round of user testing with the revised prototype to validate changes and ensure usability improvements are effective.
+By addressing these action items, we aim to refine our project approach and develop a more user-centric application that aligns closely with the actual needs and behaviors of family groups during travel planning.
+
 ### User Test: Paper Testing for Mid-Fidelity Prototypes (See Appendix C)
 
 Here is a summary of the feedback we received from our user tests, which we have incorporated into our high-fidelity prototype:<br/>
@@ -313,33 +341,6 @@ This interface displays the vote count for different attractions.
 
 This interface shows the distance between the user and family members, making it easier for the user to keep track of their family’s locations and reunite or offer help when necessary.
 
-## Stand-up one
-**Project Progress:**
-
-* We provided updates on our individual contributions and collectively reviewed the current progress.
-* Summarized findings from various research methods (interviews, probes, observation) were discussed, illustrating how these contribute to our insights and design decisions.
-
-**Feedback from Tutor:**
-
-* **Family Chat Feature:** The tutor questioned the necessity of the family chat feature, noting that face-to-face communication is typically sufficient for families traveling together. The suggestion was to reconsider the utility of this feature if all interactions are happening in person.
-* **Creating Family Road Plans:** It was pointed out that typically, one person gathers opinions and then discusses them to reach a consensus, making it unnecessary for each family member to input preferences individually. This could lead to redundant account creation.
-* **Voting Function:** The existing voting function was deemed unnecessary as family members can discuss and modify plans directly when together, without the need for formal voting mechanisms.
-* **Consistency in Prototype Descriptions:** There was inconsistency in how team members described the prototypes, indicating a varying understanding of the project’s functionalities. This needs to be unified to ensure all team members have the same understanding.
-
-**Action Items for Moving Forward:**
-1. **Revise the Family Road Plan Creation:**
-* Simplify the process so only one user needs to operate the feature, collecting and entering preferences on behalf of other family members. This change will prevent the need for multiple accounts per family.
-2. **Redefine the Purpose of Family Chat and Voting Features:**
-* Make these features more practical and directly relevant to the users’ needs rather than including them just for the sake of having additional functionalities.
-3. **Enhance Team Collaboration on Prototypes:**
-* Ensure that all team members are involved in the creation and understanding of prototypes. Detailed discussions and reviews should be conducted post-completion to confirm everyone can articulate the functionalities represented in each part of the prototype accurately.
-4. **Redevelop User Stories:**
-* Create a persona based on real-life data rather than fictional characters to improve the relevance and authenticity of our user scenarios. This involves collecting real user information to refine the user background and needs.
-
-**Next Steps:**
-* Implement the changes discussed during the meeting and prepare for a follow-up session to review the adjustments to the family road plan and communication features.
-* Schedule another round of user testing with the revised prototype to validate changes and ensure usability improvements are effective.
-By addressing these action items, we aim to refine our project approach and develop a more user-centric application that aligns closely with the actual needs and behaviors of family groups during travel planning.
 
 ## Stand-up two
 In Stand Up 2, the team mainly completed the evaluation of the mid-fidelity prototype and finalized the design of the high-fidelity functional prototype.
