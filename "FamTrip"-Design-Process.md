@@ -1148,39 +1148,82 @@ Three users representing different backgrounds within the University of Queensla
 * Observe if they understand the purpose of the restaurant listings.
 6. Feedback & Discussion (10 mins)
 
-**User Profiles:**
-**User 1: Jack, Undergraduate IT Student**
-Profile: 21-year-old, Bachelor of IT, enjoys road trips with friends. Focuses on tech usability and app design.
-**Conversation:**
-Interviewer: "Can you walk me through how you'd create a new road trip plan?"
+Test Flow:
+**Task 1: Create a New Family Road Trip Plan (10 mins)**
 
-Jack: "Sure. I’ll input all the trip details... oh, wait, I can't seem to find the overview. Hmm, it just takes me back to the input page. How do I view my plan?"
+**Objective:** To test how easily users can input the trip details and generate a preview of the plan.
 
-Interviewer: "Great, any suggestions on improving that part?"
+**User 1: Jack**
+What happened: Jack navigated the form fields quickly but struggled to find where to view the final trip plan after inputting all the details. He expected a preview to pop up immediately after submitting the form, but the app returned him to the input page instead.
+Challenge: The lack of an automatic preview left Jack confused about whether the plan was successfully created.
+Feedback: Jack suggested that the app should immediately show a preview or overview page after inputting the details to provide confirmation.
+**User 2: Dr. Sarah**
+What happened: Dr. Sarah easily input the trip details but, like Jack, could not find a way to access the final trip plan. She searched for a "View Plan" button or link but could not locate one on her own.
+Challenge: The app didn’t give her clear feedback after input, which left her unsure if her plan was successfully created.
+Feedback: Dr. Sarah recommended adding a clear "View Plan" button after submitting the input to streamline the process.
+**User 3: Mei**
+What happened: Mei had no trouble filling out the trip details but was puzzled by the lack of an immediate preview of her created plan. She clicked around trying to find the correct screen.
+Challenge: The navigation back to the input page after submission confused her, as she expected to be taken to the trip overview.
+Feedback: Mei suggested the system should display a preview screen right after submission with a visual confirmation of the trip plan.
 
-Jack: "Maybe after submitting the info, a preview or outline of the trip could pop up immediately, so I know what my plan looks like."
+**Task 2: Use the Voting Feature in Family Chat (10 mins)**
 
-**User 2: Dr. Sarah, Married Professor in Engineering**
-Profile: 45-year-old engineering professor at UQ, often plans family vacations. Values practicality and efficiency.
-Conversation:
-Interviewer: "Could you show me how you'd use the voting feature in the app?"
+**Objective:** To test users' understanding of how to initiate and participate in the voting process within the family chat.
 
-Dr. Sarah: "Let me see... I’m not sure where to start. Is it in the chat section? Oh, here it is. But I wasn't sure at first, since it wasn’t clearly explained in the prototype."
+**User 1: Jack**
+What happened: Jack found the voting feature in the chat but didn’t initially realize that this was where he could initiate votes. After some clicking around, he figured out how to start a vote but wasn’t sure how others would participate.
+Challenge: The process of initiating and participating in a vote wasn’t clearly indicated.
+Feedback: Jack suggested that an instruction pop-up or a tooltip could appear in the chat to explain how to initiate and participate in a vote.
+**User 2: Dr. Sarah**
+What happened: Dr. Sarah eventually found the voting feature but expressed confusion about how it worked. She was unclear about the steps for setting up a vote and why it was integrated into the family chat instead of as a separate feature.
+Challenge: The integration of voting into the chat wasn’t intuitive, and it lacked instructions.
+Feedback: Dr. Sarah recommended providing a short tutorial on how the voting process works within the chat to avoid confusion.
+**User 3: Mei**
+What happened: Mei located the voting feature after some trial and error, but she didn’t immediately understand its purpose. She tried to use it but hesitated, as there was no clear indication of what would happen after initiating the vote.
+Challenge: Mei needed more context about what the vote impacted and how the results would affect the plan.
+Feedback: Mei suggested adding a small explanation or visual confirmation once a vote is initiated to ensure users understand the process.
 
-Interviewer: "Anything we could do to make it clearer?"
+**Task 3: Locate the Location Sharing Feature (5 mins)**
 
-Dr. Sarah: "Yes, a brief description or tutorial within the chat might help explain how the voting works."
+**Objective:** To test users' ability to find and use the location-sharing function to see family members' locations.
 
-**User 3: Mei, International Business Master's Student**
-Profile: 28-year-old from China, doing a Master's in Business. Frequently uses apps in both Chinese and English.
-Conversation:
-Interviewer: "Can you show me how you’d locate the family members' location-sharing page?"
+**User 1: Jack**
+What happened: Jack couldn’t immediately find the location-sharing option. After exploring the family chat, he found that the feature was integrated there but wasn’t obvious.
+Challenge: The location-sharing feature was difficult to locate within the chat interface.
+Feedback: Jack suggested adding a dedicated icon or a map in a more visible area of the app to improve its discoverability.
+**User 2: Dr. Sarah**
+What happened: Dr. Sarah also struggled to find the location-sharing feature. After looking through settings, she finally found it embedded in the chat, which wasn’t where she expected it to be.
+Challenge: The integration of location sharing into the chat made it harder for her to find.
+Feedback: Dr. Sarah recommended placing the location-sharing feature on a separate, dedicated page with a clear map display to make it easier to find and use.
+**User 3: Mei**
+What happened: Mei initially looked for a separate page for location sharing and eventually found it within the chat after some searching.
+Challenge: The feature wasn’t where she expected it to be, and its integration into the chat wasn’t intuitive.
+Feedback: Mei suggested using an icon in the chat that more clearly indicates it’s also for location sharing or providing a separate map page.
 
-Mei: "Let me look... I don’t see a specific location page. Maybe it’s under settings? No… oh, it's in the chat! I wouldn't have thought of that."
+**Task 4: Review the "Recommend" Page (5 mins)**
 
-Interviewer: "What could make this easier?"
+**Objective:** To assess if users can understand the purpose of the restaurant recommendations on the "Recommend" page.
 
-Mei: "A separate page with a map would be clearer. Or just an icon in the chat to show it’s also for location sharing."
+**User 1: Jack**
+What happened: Jack was unsure why certain restaurants were recommended. He couldn’t tell if these were for his current trip or just general suggestions.
+Challenge: The purpose of the recommendations wasn’t clear.
+Feedback: Jack suggested adding a title or a subtitle to explain that the recommendations are based on local options and are for future trip planning.
+**User 2: Dr. Sarah**
+What happened: Dr. Sarah was confused about why the restaurants were listed on the "Recommend" page. She didn’t see a clear connection to her trip planning process.
+Challenge: The recommendations seemed disconnected from the trip planning experience.
+Feedback: Dr. Sarah recommended including a brief explanation about how the restaurants were selected and why they were being suggested for her next trip.
+**User 3: Mei**
+What happened: Mei didn’t immediately understand the role of the restaurants listed on the page. She wasn’t sure whether they were recommendations for her current trip or general suggestions.
+Challenge: The recommendations lacked context.
+Feedback: Mei suggested using a subtitle to explain how the app selects restaurants and how users can bookmark them for future planning.
+
+**Feedback & Discussion (10 mins):**
+After completing each task, participants provided feedback on their experiences, highlighting areas of confusion and offering suggestions for improvement.
+
+**Common Themes:**
+* Lack of immediate feedback or confirmation after completing tasks (e.g., plan creation, voting).
+* Difficulty locating key features, particularly location sharing and the purpose of restaurant recommendations.
+* Need for clearer explanations or tooltips to guide users through key functions.
 
 ## Appendix G
 
