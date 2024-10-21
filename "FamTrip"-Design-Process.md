@@ -1155,11 +1155,11 @@ Three users representing different backgrounds within the University of Queensla
 **User 1: Jack**
 * What happened: Jack navigated the form fields quickly but struggled to find where to view the final trip plan after inputting all the details. He expected a preview to pop up immediately after submitting the form, but the app returned him to the input page instead.
 * Challenge: The lack of an automatic preview left Jack confused about whether the plan was successfully created.
-* Feedback: Jack suggested that the app should immediately show a preview or overview page after inputting the details to provide confirmation.
+* Feedback: Jack suggested that the app should immediately show a preview or overview page after inputting the details to provide confirmation.<br/>
 **User 2: Dr. Sarah**
 * What happened: Dr. Sarah easily input the trip details but, like Jack, could not find a way to access the final trip plan. She searched for a "View Plan" button or link but could not locate one on her own.
 * Challenge: The app didn’t give her clear feedback after input, which left her unsure if her plan was successfully created.
-* Feedback: Dr. Sarah recommended adding a clear "View Plan" button after submitting the input to streamline the process.
+* Feedback: Dr. Sarah recommended adding a clear "View Plan" button after submitting the input to streamline the process.<br/>
 **User 3: Mei**
 * What happened: Mei had no trouble filling out the trip details but was puzzled by the lack of an immediate preview of her created plan. She clicked around trying to find the correct screen.
 * Challenge: The navigation back to the input page after submission confused her, as she expected to be taken to the trip overview.
@@ -1172,11 +1172,11 @@ Three users representing different backgrounds within the University of Queensla
 **User 1: Jack**
 * What happened: Jack found the voting feature in the chat but didn’t initially realize that this was where he could initiate votes. After some clicking around, he figured out how to start a vote but wasn’t sure how others would participate.
 * Challenge: The process of initiating and participating in a vote wasn’t clearly indicated.
-* Feedback: Jack suggested that an instruction pop-up or a tooltip could appear in the chat to explain how to initiate and participate in a vote.
+* Feedback: Jack suggested that an instruction pop-up or a tooltip could appear in the chat to explain how to initiate and participate in a vote.<br/>
 **User 2: Dr. Sarah**
 * What happened: Dr. Sarah eventually found the voting feature but expressed confusion about how it worked. She was unclear about the steps for setting up a vote and why it was integrated into the family chat instead of as a separate feature.
 * Challenge: The integration of voting into the chat wasn’t intuitive, and it lacked instructions.
-* Feedback: Dr. Sarah recommended providing a short tutorial on how the voting process works within the chat to avoid confusion.
+* Feedback: Dr. Sarah recommended providing a short tutorial on how the voting process works within the chat to avoid confusion.<br/>
 **User 3: Mei**
 * What happened: Mei located the voting feature after some trial and error, but she didn’t immediately understand its purpose. She tried to use it but hesitated, as there was no clear indication of what would happen after initiating the vote.
 * Challenge: Mei needed more context about what the vote impacted and how the results would affect the plan.
@@ -1189,11 +1189,11 @@ Three users representing different backgrounds within the University of Queensla
 **User 1: Jack**
 * What happened: Jack couldn’t immediately find the location-sharing option. After exploring the family chat, he found that the feature was integrated there but wasn’t obvious.
 * Challenge: The location-sharing feature was difficult to locate within the chat interface.
-* Feedback: Jack suggested adding a dedicated icon or a map in a more visible area of the app to improve its discoverability.
+* Feedback: Jack suggested adding a dedicated icon or a map in a more visible area of the app to improve its discoverability.<br/>
 **User 2: Dr. Sarah**
 * What happened: Dr. Sarah also struggled to find the location-sharing feature. After looking through settings, she finally found it embedded in the chat, which wasn’t where she expected it to be.
 * Challenge: The integration of location sharing into the chat made it harder for her to find.
-* Feedback: Dr. Sarah recommended placing the location-sharing feature on a separate, dedicated page with a clear map display to make it easier to find and use.
+* Feedback: Dr. Sarah recommended placing the location-sharing feature on a separate, dedicated page with a clear map display to make it easier to find and use.<br/>
 **User 3: Mei**
 * What happened: Mei initially looked for a separate page for location sharing and eventually found it within the chat after some searching.
 * Challenge: The feature wasn’t where she expected it to be, and its integration into the chat wasn’t intuitive.
@@ -1206,15 +1206,15 @@ Three users representing different backgrounds within the University of Queensla
 **User 1: Jack**
 * What happened: Jack was unsure why certain restaurants were recommended. He couldn’t tell if these were for his current trip or just general suggestions.
 * Challenge: The purpose of the recommendations wasn’t clear.
-* Feedback: Jack suggested adding a title or a subtitle to explain that the recommendations are based on local options and are for future trip planning.
+* Feedback: Jack suggested adding a title or a subtitle to explain that the recommendations are based on local options and are for future trip planning.<br/>
 **User 2: Dr. Sarah**
 * What happened: Dr. Sarah was confused about why the restaurants were listed on the "Recommend" page. She didn’t see a clear connection to her trip planning process.
 * Challenge: The recommendations seemed disconnected from the trip planning experience.
-* Feedback: Dr. Sarah recommended including a brief explanation about how the restaurants were selected and why they were being suggested for her next trip.
+* Feedback: Dr. Sarah recommended including a brief explanation about how the restaurants were selected and why they were being suggested for her next trip.<br/>
 **User 3: Mei**
 * What happened: Mei didn’t immediately understand the role of the restaurants listed on the page. She wasn’t sure whether they were recommendations for her current trip or general suggestions.
 * Challenge: The recommendations lacked context.
-* Feedback: Mei suggested using a subtitle to explain how the app selects restaurants and how users can bookmark them for future planning.
+* Feedback: Mei suggested using a subtitle to explain how the app selects restaurants and how users can bookmark them for future planning.<br/>
 
 **Feedback & Discussion (10 mins):**
 * After completing each task, participants provided feedback on their experiences, highlighting areas of confusion and offering suggestions for improvement.
