@@ -1,6 +1,6 @@
 Welcome to the Team--2 plus 4 wiki!
 
-Team members: Jiawen Li(IT) 45787825, Wei Liu(Com/IT) 44575883, He Zong(IT), Weiduo Lin（IT）,Yao Xiao(ID) 48214377, Yuqing Zhang(ID) 47519655
+Team members: Jiawen Li(IT) 45787825, Wei Liu(Com/IT) 44575883, He Zong(IT) 46551836, Weiduo Lin（IT）,Yao Xiao(ID) 48214377, Yuqing Zhang(ID) 47519655
 
 GitHub repository link: https://github.com/vvvcccttt/DECO3500.git
 
@@ -429,6 +429,17 @@ Here's a table that outlines the key findings from the user tests of the high-fi
 |Detailed plan: Users found the plan details too sparse and didn’t know what activities were planned for specific locations.|- **Add Activity Descriptions to Detailed Plan:** Include specific activities (e.g., shopping, dining, resting) for each location to give more clarity about the plan’s purpose at each stop.|
 |Recommendation page: Users were confused about how recommended attractions were chosen.|- **Add Title and Subtitle for Recommendations:** Include a heading like "Carefully Selected Recommendations for Your Next Trip" to clarify how the suggestions are generated and their purpose.|
 |Family chat voting: Users didn’t understand the impact of voting and questioned why one person couldn’t simply collect suggestions and modify the plan.|- **Limit Voting to Host or Plan Creator:** Adjust the voting system so that only the host or plan creator can initiate votes.<br/> - **Show Plan Preview After Voting:** After a vote, show a new plan preview, asking users to confirm the changes before generating the final plan.|
+
+## **Conclusion**
+As we move forward with our project, one of the key improvements we plan to introduce is the voice input feature. This will provide users with an easier, hands-free method for interacting with the app, making it more accessible and user-friendly, especially for family members who may prefer speaking over typing. The voice input will allow users to set preferences, search for destinations, and initiate actions, such as voting, more efficiently, improving the overall user experience.
+
+In reflecting on the changes we need to implement, we recognize the importance of addressing several key areas:
+
+* Improving clarity and feedback: Ensuring users receive immediate visual confirmation after key actions, such as trip creation, voting, or preference adjustments, will enhance navigation and usability.
+* Refining the user interface: Adjustments like repositioning icons, adding clear labels (e.g., "Tier" for priority sorting), and enhancing the recommendation page with more context will make the app more intuitive.
+* Enhancing personalization: Providing clearer explanations for generated content, such as attraction recommendations, will help users feel more connected to the app's suggestions.
+* Simplifying decision-making: Reducing complexity in family voting by limiting it to the trip organizer and offering a plan preview after voting will streamline the collaborative process and ensure clarity.
+With these planned changes and improvements, we aim to create a more intuitive, efficient, and user-friendly app that caters to the diverse needs of families planning road trips. The introduction of new features, such as voice input, will be crucial in making the app accessible and enjoyable for all users.
 
 ## Appendix 
 
@@ -1226,7 +1237,7 @@ Three users representing different backgrounds within the University of Queensla
 * Difficulty locating key features, particularly location sharing and the purpose of restaurant recommendations.
 * Need for clearer explanations or tooltips to guide users through key functions.
 
-## Appendix G
+### Appendix G
 
 ### **High-fidelity Prototypes User Test Plan: Think Aloud Testing**
 
