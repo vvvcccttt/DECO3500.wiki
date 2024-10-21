@@ -152,6 +152,21 @@ via https://link.springer.com/chapter/10.1007/978-981-15-5780-4_8#citeas.
 ### Low-Fidelity Prototypes
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/sketch.png)
 
+### User Test: Paper Testing for Low-Fidelity Prototypes (See Appendix F)
+
+Here is a summary of the feedback we received from our user tests, which we have incorporated into our high-fidelity prototype:<br/>
+Here's a table that outlines the key findings from the user tests of the mid-fidelity prototype and the corresponding key changes made for the transition to the high-fidelity prototype:<br/>
+| Key Findings from User Tests | Key Changes for High-Fidelity Prototype |
+|:---------|------------------|
+|Unable to find the preview of the new road trip plan after creation.|**Plan Overview Generation:** After inputting all trip requirements, a daily itinerary in an overview format will be generated on the "Outline" page. This allows users to preview their trip.|
+|Users could only input their requirements without seeing a detailed plan.|**Detailed Plan Access:** By clicking on the overview plan, users will be able to view all the specific details of the trip and the routes.|
+|Users were unclear about the purpose of the voting feature from low-fidelity images.|**Clarification of Voting Feature:** The voting function will be clarified by explaining that it is part of the family chat feature. This makes it clear how voting is initiated within the chat.|
+|Unsure how to access the voting function.|**Voting Access:** Users will initiate votes directly within the family chat, making access intuitive and integrated with chat functions.|
+|Users couldn’t locate the location-sharing feature.|**Location Sharing in Family Chat:** The location-sharing feature will be added within the family chat, making it easily accessible and integrated into the same interface.|
+|Users needed a dedicated page to view family members' locations.|**Clear Location Indication:** The feature will clearly show which section in the family chat allows viewing shared locations of family members.|
+|On the "Recommend" page, users were unsure why “restaurant” appeared.|**Restaurant Listings Enhancement:** The restaurant listings will include star ratings and descriptions to help users understand the purpose of this section is to showcase local restaurants for consideration on future trips.|
+|Unclear if restaurants were being recommended or just nearby options.|**Clarification of Recommendations:** The page will make it clear that restaurant recommendations are provided for user consideration and can be bookmarked for future use.|
+
 ### Mid-Fidelity Prototype 
 
 ![pro2](https://github.com/user-attachments/assets/bd8e6fa2-61bf-44ab-89bd-b07c1c21eb6f)
