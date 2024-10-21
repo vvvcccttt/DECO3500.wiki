@@ -438,7 +438,7 @@ In reflecting on the changes we need to implement, we recognize the importance o
 * Improving clarity and feedback: Ensuring users receive immediate visual confirmation after key actions, such as trip creation, voting, or preference adjustments, will enhance navigation and usability.
 * Refining the user interface: Adjustments like repositioning icons, adding clear labels (e.g., "Tier" for priority sorting), and enhancing the recommendation page with more context will make the app more intuitive.
 * Enhancing personalization: Providing clearer explanations for generated content, such as attraction recommendations, will help users feel more connected to the app's suggestions.
-* Simplifying decision-making: Reducing complexity in family voting by limiting it to the trip organizer and offering a plan preview after voting will streamline the collaborative process and ensure clarity.
+* Simplifying decision-making: Reducing complexity in family voting by limiting it to the trip organizer and offering a plan preview after voting will streamline the collaborative process and ensure clarity.<br/>
 With these planned changes and improvements, we aim to create a more intuitive, efficient, and user-friendly app that caters to the diverse needs of families planning road trips. The introduction of new features, such as voice input, will be crucial in making the app accessible and enjoyable for all users.
 
 ## Appendix 
