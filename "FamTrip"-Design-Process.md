@@ -1067,3 +1067,78 @@ Liang, S., & Hu, H. (2023). Research on satisfaction of rural homestay tourism i
 
  https://doi.org/10.1145/3644479.3644487 
 
+###  Appendix F
+**User Test Plan & User Tests: Low-fidelity prototypes Paper Testing**
+**Objective:**
+To evaluate the usability and clarity of the family road trip planning app by testing with diverse users who will provide feedback on specific features. The test aims to identify issues in navigation, understanding of key features (plan creation, voting function, location sharing), and general usability.
+
+**Test Features:**
+1. Plan Creation and Overview Generation
+2. Voting Function in Family Chat
+3. Location Sharing in Family Chat
+4. Restaurant Recommendations on the "Recommend" Page
+**Testing Methodology:**
+The test will be conducted using paper prototypes (low-fidelity screens) and simulated real conversations between users to observe how they interact with the app, what issues they encounter, and how they communicate their challenges.
+
+**User Test Plan (Paper Testing):**
+**Participants:**
+Three users representing different backgrounds within the University of Queensland (UQ):
+* User 1: Undergraduate Student (Bachelor of IT)
+* User 2: Married Professor in Engineering
+* User 3: International Student (Master's in Business)
+**Test Flow:**
+1. Introduction (5 mins)
+
+* Brief the participants on the objective of the test.
+* Provide a scenario where they need to plan a family road trip using the app.
+2. Task 1: Create a New Family Road Trip Plan (10 mins)
+
+* Ask participants to input the trip details and create a new road trip plan.
+* Observe how they navigate and whether they can preview the plan after inputting requirements.
+3. Task 2: Use the Voting Feature in Family Chat (10 mins)
+
+* Ask participants to vote on a destination in the family chat.
+* Check if they understand how to initiate and participate in the voting process.
+4. Task 3: Locate the Location Sharing Feature (5 mins)
+
+* Ask participants to find the page or option that lets them see the location of their family members.
+5. Task 4: Review the "Recommend" Page (5 mins)
+
+* Ask participants to review restaurant recommendations on the "Recommend" page.
+* Observe if they understand the purpose of the restaurant listings.
+6. Feedback & Discussion (10 mins)
+
+**User Profiles:**
+**User 1: Jack, Undergraduate IT Student**
+Profile: 21-year-old, Bachelor of IT, enjoys road trips with friends. Focuses on tech usability and app design.
+**Conversation:**
+Interviewer: "Can you walk me through how you'd create a new road trip plan?"
+
+Jack: "Sure. I’ll input all the trip details... oh, wait, I can't seem to find the overview. Hmm, it just takes me back to the input page. How do I view my plan?"
+
+Interviewer: "Great, any suggestions on improving that part?"
+
+Jack: "Maybe after submitting the info, a preview or outline of the trip could pop up immediately, so I know what my plan looks like."
+
+User 2: Dr. Sarah, Married Professor in Engineering
+Profile: 45-year-old engineering professor at UQ, often plans family vacations. Values practicality and efficiency.
+Conversation:
+Interviewer: "Could you show me how you'd use the voting feature in the app?"
+
+Dr. Sarah: "Let me see... I’m not sure where to start. Is it in the chat section? Oh, here it is. But I wasn't sure at first, since it wasn’t clearly explained in the prototype."
+
+Interviewer: "Anything we could do to make it clearer?"
+
+Dr. Sarah: "Yes, a brief description or tutorial within the chat might help explain how the voting works."
+
+User 3: Mei, International Business Master's Student
+Profile: 28-year-old from China, doing a Master's in Business. Frequently uses apps in both Chinese and English.
+Conversation:
+Interviewer: "Can you show me how you’d locate the family members' location-sharing page?"
+
+Mei: "Let me look... I don’t see a specific location page. Maybe it’s under settings? No… oh, it's in the chat! I wouldn't have thought of that."
+
+Interviewer: "What could make this easier?"
+
+Mei: "A separate page with a map would be clearer. Or just an icon in the chat to show it’s also for location sharing."
+
