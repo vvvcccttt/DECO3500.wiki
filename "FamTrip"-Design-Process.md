@@ -390,9 +390,9 @@ Relevant documentation on user tests was updated and recorded in the project's W
 
 ### **Next Steps:**
 
-**Implement Feedback:** Begin incorporating tutor feedback into the app's next development stage, particularly focusing on the adjustments to price preferences, multi-country/city planning, and clearly defining age ranges for users.
-**Refine Presentation Skills:** Prepare for the upcoming Tradeshow by ensuring time is properly allocated for each feature in the presentation, with a practice session to avoid going overtime.
-**Further User Testing:** Conduct additional high-fidelity user tests to ensure the feedback is adequately addressed and new features are functioning as expected.
+* **Implement Feedback:** Begin incorporating tutor feedback into the app's next development stage, particularly focusing on the adjustments to price preferences, multi-country/city planning, and clearly defining age ranges for users.
+* **Refine Presentation Skills:** Prepare for the upcoming Tradeshow by ensuring time is properly allocated for each feature in the presentation, with a practice session to avoid going overtime.
+* **Further User Testing:** Conduct additional high-fidelity user tests to ensure the feedback is adequately addressed and new features are functioning as expected.
 
 [Refer to the user evaluation details](https://github.com/vvvcccttt/DECO3500/wiki/%22FamTrip%22-Design-Process#user-test-paper-testing-for-mid-fidelity-prototypes-see-appendix-c)
 
