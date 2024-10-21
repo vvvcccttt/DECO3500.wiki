@@ -342,9 +342,9 @@ This interface displays the vote count for different attractions.
 This interface shows the distance between the user and family members, making it easier for the user to keep track of their family’s locations and reunite or offer help when necessary.
 
 ## Stand-up two
-In Stand Up 2, the team mainly completed the evaluation of the Low-fidelity prototype and finalized the design of the Mid-fidelity functional prototype.
+In Stand Up 2, the team mainly completed the evaluation of the mid-fidelity prototype and finalized the design of the high-fidelity functional prototype.
 
-The project used the think-aloud method to evaluate the Low-fidelity prototype. The team invited members from three different households to participate in the evaluation of the Low-fidelity prototype. During the process, they described what they were doing and shared their opinions on the prototype.
+The project used the think-aloud method to evaluate the mid-fidelity prototype. The team invited members from three different households to participate in the evaluation of the mid-fidelity prototype. During the process, they described what they were doing and shared their opinions on the prototype.
 
 Through user evaluations, the team found that users experienced confusion regarding features such as selecting travel destinations, inputting preferences, prioritizing order, the recommended attractions page, and the text box on the homepage. The team took these insights and incorporated them into the design of the Mid-fidelity prototype: the team modified the trip planning process (adding prompts for selecting a destination), optimized the preference input method (replacing text input with selectable options), used a more intuitive prioritization system, and adjusted visual design elements. Additionally, the team reconsidered whether the family chat and voting features were necessary to retain.
 
