@@ -6,6 +6,7 @@ Welcome to the DECO3500 wiki!
 
 [Web Prototype Link](https://github.com/vvvcccttt/DECO3500/tree/main/Web%20Prototype)
 
+[Video link](https://github.com/vvvcccttt/DECO3500/blob/04f7771c4c8316d11b708723f665e1083fa2d7d9/Exhibition%20Materials/Vedio.mp4)
 
 ## Design Process Overview ## 
 
