@@ -1,5 +1,4 @@
-# Milestones
-# Workflow
+
 ## Week4
 1. Form a team, let all the people know each other and have a understanding of each other's advantages
 2. Start class discussions and brainstorming to identify topics and problem spaces related to social and mobile.
