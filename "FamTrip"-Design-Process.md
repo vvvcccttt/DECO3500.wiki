@@ -1216,7 +1216,7 @@ Three users from the University of Queensland (UQ):
 
 **Objective:** Test if users understand how to initiate or participate in voting within the family chat and how it impacts the plan:
 
-User 1: Michael, UQ Undergraduate Student
+**User 1: Michael, UQ Undergraduate Student**
 Task 1: Sign-up and Join a Family Road Trip Plan
 
 Michael: "Okay, I see the 'Join' button here... but where do I get the invitation link or safe password? Huh, nothing really explains it. Maybe I missed something earlier?"
@@ -1247,7 +1247,9 @@ Task 6: Use the Voting Feature in the Family Chat
 Michael: "Okay, here’s the voting option in the chat. I think I can start a vote... Wait, does everyone get a say, or can I decide? Maybe only the trip organizer should handle voting to avoid confusion."
 
 Observation: Michael is unsure about how voting should be handled and suggests that perhaps only the plan creator should initiate it. This feedback aligns with planned changes.
-User 2: Lisa, UQ Staff Member
+
+**User 2: Lisa, UQ Staff Member**
+
 Task 1: Sign-up and Join a Family Road Trip Plan
 
 Lisa: "Hmm, I don’t see where to get the invitation link or the safe password... Do I generate it here? It’s not really clear."
@@ -1278,7 +1280,9 @@ Task 6: Use the Voting Feature in the Family Chat
 Lisa: "I like the voting feature, but shouldn’t it be limited to the trip organizer? If everyone votes, it could get messy."
 
 Observation: Lisa suggests limiting voting to the organizer, reinforcing a change the team is considering.
-User 3: Ben, UQ Postgraduate Student
+
+**User 3: Ben, UQ Postgraduate Student**
+
 Task 1: Sign-up and Join a Family Road Trip Plan
 
 Ben: "Okay, I see the 'Join' option, but where do I get the invitation link? There’s no clear place to generate it."
