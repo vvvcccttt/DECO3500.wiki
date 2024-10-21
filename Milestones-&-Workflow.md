@@ -3,7 +3,7 @@
 1. Form a team, let all the people know each other and have a understanding of each other's advantages
 2. Start class discussions and brainstorming to identify topics and problem spaces related to social and mobile.
 ## Week5
-
+A meeting was held to decide the distribution of the task for the Design Proposal.
 ## Week6
 1. reate and compete our presentation slides
 2. Integrat our presentation scripts
