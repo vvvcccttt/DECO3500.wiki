@@ -150,20 +150,6 @@ via https://link.springer.com/chapter/10.1007/978-981-15-5780-4_8#citeas.
 ### Low-Fidelity Prototypes
 ![Description of the image](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/sketch.png)
 
-
-### User Test: Paper Testing for Low-Fidelity Prototypes (See Appendix C)
-
-Here is a summary of the feedback we received from our user tests, which we have incorporated into our high-fidelity prototype:<br/>
-Here's a table that outlines the key findings from the user tests of the mid-fidelity prototype and the corresponding key changes made for the transition to the high-fidelity prototype:<br/>
-| Key Findings from User Tests | Key Changes for High-Fidelity Prototype |
-|:---------|------------------|
-|1. Confusion on destination-based plans|Introduced a clear prompt to select a destination at the start of the planning process.|
-|2. Uncertainty on how to input preferences|Replaced text input fields with selectable options to simplify preference input and reduce errors.|
-|3. Difficulty with the prioritization of preferences|Implemented an intuitive priority-ranking system that is easier to use and understand.|
-|4. Misinterpretation of the recommended attractions page|Added distinct visual elements and clearer explanations to differentiate it from navigation pages.|
-|5. Unclear purpose of text boxes on the main page|Redesigned text boxes to display relevant content clearly linked to trip planning features.|
-|6. Questions about the necessity of family chat and voting functions|Revised the family chat feature to highlight its role in collaborative planning and ensured the voting function has a clear impact on decision-making processes.|
-
 ### Mid-Fidelity Prototype 
 
 ![pro2](https://github.com/user-attachments/assets/bd8e6fa2-61bf-44ab-89bd-b07c1c21eb6f)
@@ -197,6 +183,21 @@ Here's a table that outlines the key findings from the user tests of the mid-fid
 **"Personal" Interface**: Users can view personal information and settings, as well as history or saved preferences.
 
 **"Chat Manage" Interface**: Manages different conversations and groups in family chats, helping users view and manage communication information between family members.
+
+### User Test: Paper Testing for Low-Fidelity Prototypes (See Appendix C)
+
+Here is a summary of the feedback we received from our user tests, which we have incorporated into our high-fidelity prototype:<br/>
+Here's a table that outlines the key findings from the user tests of the mid-fidelity prototype and the corresponding key changes made for the transition to the high-fidelity prototype:<br/>
+| Key Findings from User Tests | Key Changes for High-Fidelity Prototype |
+|:---------|------------------|
+|1. Confusion on destination-based plans|Introduced a clear prompt to select a destination at the start of the planning process.|
+|2. Uncertainty on how to input preferences|Replaced text input fields with selectable options to simplify preference input and reduce errors.|
+|3. Difficulty with the prioritization of preferences|Implemented an intuitive priority-ranking system that is easier to use and understand.|
+|4. Misinterpretation of the recommended attractions page|Added distinct visual elements and clearer explanations to differentiate it from navigation pages.|
+|5. Unclear purpose of text boxes on the main page|Redesigned text boxes to display relevant content clearly linked to trip planning features.|
+|6. Questions about the necessity of family chat and voting functions|Revised the family chat feature to highlight its role in collaborative planning and ensured the voting function has a clear impact on decision-making processes.|
+
+
 ## Stand-up one
 **Project Progress:**
 
