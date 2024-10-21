@@ -365,7 +365,6 @@ Part D mainly includes the "Road" interface, "Recommend" interface, and "Place R
 [Refer to Part C high-fidelity prototype](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture4.png)
 
 [Refer to Part D high-fidelity prototype](https://github.com/vvvcccttt/DECO3500/blob/main/prototype/Picture3.png)
-### User Test: High-Fidelity Prototypes
 
 
 ## Reference List
