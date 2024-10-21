@@ -1,6 +1,6 @@
 Welcome to the Team--2 plus 4 wiki!
 
-Team members: Jiawen Li(IT) 45787825, Wei Liu(Com/IT) 44575883, He Zong(IT) 46551836, Weiduo Lin（IT）,Yao Xiao(ID) 48214377, Yuqing Zhang(ID) 47519655
+Team members: Jiawen Li(IT) 45787825, Wei Liu(Com/IT) 44575883, He Zong(IT) 46551836, Weiduo Lin（IT）46897075,Yao Xiao(ID) 48214377, Yuqing Zhang(ID) 47519655
 
 GitHub repository link: https://github.com/vvvcccttt/DECO3500.git
 
