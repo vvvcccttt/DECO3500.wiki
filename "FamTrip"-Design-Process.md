@@ -315,7 +315,6 @@ This interface shows the distance between the user and family members, making it
 **Project Progress:**
 
 * We provided updates on our individual contributions and collectively reviewed the current progress.
-* We have successfully completed the mid-fidelity prototype and shared results from our user testing.
 * Summarized findings from various research methods (interviews, probes, observation) were discussed, illustrating how these contribute to our insights and design decisions.
 
 **Feedback from Tutor:**
