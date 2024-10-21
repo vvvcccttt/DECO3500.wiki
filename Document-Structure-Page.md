@@ -6,7 +6,7 @@ The **"'FamTrip' Design Process Overview" page** focuses on the design process a
 
 Among them, **"Research Methods"** is subdivided into Interviews, Observation, and Probes. **"Prototypes"** is further broken down into Low-Fidelity Prototypes, Mid-Fidelity Prototypes, User Test: Paper Testing for Mid-Fidelity Prototypes (See Appendix F), and High-Fidelity Prototype. **"Stand-up One"** introduces the main process or content of the Stand-up 1 presentation, while **"Stand-up Two"** introduces the main process and content of the Stand-up 2 presentation.
 
-The Appendix is divided into Appendix A, Appendix B, Appendix C, Appendix D, and Appendix E.
+The Appendix is divided into Appendix A, Appendix B, Appendix C, Appendix D, Appendix E, Appendix F, Appendix G.
 
 The 14 parts of the "FamTrip" Design Process Overview are:
 
