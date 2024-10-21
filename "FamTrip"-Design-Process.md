@@ -154,8 +154,8 @@ via https://link.springer.com/chapter/10.1007/978-981-15-5780-4_8#citeas.
 
 ### User Test: Paper Testing for Low-Fidelity Prototypes (See Appendix F)
 
-Here is a summary of the feedback we received from our user tests, which we have incorporated into our high-fidelity prototype:<br/>
-Here's a table that outlines the key findings from the user tests of the mid-fidelity prototype and the corresponding key changes made for the transition to the high-fidelity prototype:<br/>
+Here is a summary of the feedback we received from our user tests, which we have incorporated into our mid-fidelity prototype:<br/>
+Here's a table that outlines the key findings from the user tests of the low-fidelity prototypes and the corresponding key changes made for the transition to the mid-fidelity prototype:<br/>
 | Key Findings from User Tests | Key Changes for High-Fidelity Prototype |
 |:---------|------------------|
 |Unable to find the preview of the new road trip plan after creation.|**Plan Overview Generation:** After inputting all trip requirements, a daily itinerary in an overview format will be generated on the "Outline" page. This allows users to preview their trip.|
