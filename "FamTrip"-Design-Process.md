@@ -1112,6 +1112,7 @@ Liang, S., & Hu, H. (2023). Research on satisfaction of rural homestay tourism i
  https://doi.org/10.1145/3644479.3644487 
 
 ###  Appendix F
+
 **User Test Plan & User Tests: Low-fidelity prototypes Paper Testing**
 **Objective:**
 To evaluate the usability and clarity of the family road trip planning app by testing with diverse users who will provide feedback on specific features. The test aims to identify issues in navigation, understanding of key features (plan creation, voting function, location sharing), and general usability.
@@ -1181,3 +1182,130 @@ Interviewer: "What could make this easier?"
 
 Mei: "A separate page with a map would be clearer. Or just an icon in the chat to show it’s also for location sharing."
 
+## Appendix G
+
+### **High-fidelity Prototypes User Test Plan: Think Aloud Testing**
+
+**Objective:**
+
+This test aims to gather insights into how users interact with the app's core features by encouraging them to verbalize their thoughts while completing tasks. We will observe their actions and note any difficulties or misunderstandings they encounter.
+
+**Participants:**
+Three users from the University of Queensland (UQ):
+* User 1: Michael, an undergraduate student majoring in Business, often plans family road trips with his parents and siblings.
+* User 2: Lisa, a UQ staff member in administration, regularly organizes family road trips with her children and elderly parents.
+* User 3: Ben, a postgraduate student in Engineering, frequently plans complex family trips with his spouse and two kids.
+
+**Test Tasks:**
+* **Task 1:** Sign-up and Join a Family Road Trip Plan**
+
+**Objective:** Evaluate if users understand how to generate and use the invitation link and safe password.**
+* **Task 2:** Use the "+" Icon on the Welcome Page**
+
+**Objective:** Test if users can identify the purpose and use of the "+" icon on the welcome page.**
+* **Task 3:** Prioritize Family Members for the Trip**
+
+**Objective:** Assess how users interact with the priority sorting system and whether they understand how to adjust user priorities.**
+* **Task 4:** Understand the Outline and Detailed Plan Pages**
+
+**Objective:** Test if users comprehend the outline view with daily activities and if they find the detailed plan content sufficient.**
+* **Task 5:** Review the Recommendation Page**
+
+**Objective:** Evaluate whether users understand how recommendations are generated and what information they provide.**
+* **Task 6:** Use the Voting Feature in the Family Chat**
+
+**Objective:** Test if users understand how to initiate or participate in voting within the family chat and how it impacts the plan:
+
+User 1: Michael, UQ Undergraduate Student
+Task 1: Sign-up and Join a Family Road Trip Plan
+
+Michael: "Okay, I see the 'Join' button here... but where do I get the invitation link or safe password? Huh, nothing really explains it. Maybe I missed something earlier?"
+
+Observation: Michael struggles with the concept of generating a link and password. This shows the need for clearer guidance on the process within the app.
+Task 2: Use the "+" Icon on the Welcome Page
+
+Michael: "What's this '+' below the text box for? Usually, I would expect it on the side or inside the box. Should I click it after typing something?"
+
+Observation: Michael is confused about the icon placement. The team could adjust the location or explain its purpose more clearly.
+Task 3: Prioritize Family Members for the Trip
+
+Michael: "Oh, this number next to my family members' names... Is this just their position in the list or something more? Maybe I can change it to reorder people? Let me try... Oh, it's for setting priority!"
+
+Observation: Michael initially misunderstands the priority sorting but figures it out after some trial and error. Adding a "Tier" label could help clarify.
+Task 4: Understand the Outline and Detailed Plan Pages
+
+Michael: "Hmm, what are these big images in the outline? Are these for the places we’ll visit? It’s not clear until I look at the details... The plan details seem really basic though, like where we’re going, but not what we’re doing."
+
+Observation: Michael finds the outline unclear and thinks the detailed plan lacks enough context about the activities. This indicates a need to add more descriptions and activity details.
+Task 5: Review the Recommendation Page
+
+Michael: "Why are these restaurants listed here? Is this a recommendation? It’s not obvious to me why they’re here. Maybe adding some context would help."
+
+Observation: Michael is unsure why restaurants are being recommended. Adding a title or brief explanation could make it clearer.
+Task 6: Use the Voting Feature in the Family Chat
+
+Michael: "Okay, here’s the voting option in the chat. I think I can start a vote... Wait, does everyone get a say, or can I decide? Maybe only the trip organizer should handle voting to avoid confusion."
+
+Observation: Michael is unsure about how voting should be handled and suggests that perhaps only the plan creator should initiate it. This feedback aligns with planned changes.
+User 2: Lisa, UQ Staff Member
+Task 1: Sign-up and Join a Family Road Trip Plan
+
+Lisa: "Hmm, I don’t see where to get the invitation link or the safe password... Do I generate it here? It’s not really clear."
+
+Observation: Lisa is confused about generating an invitation link. Clear instructions should be added to improve the user experience.
+Task 2: Use the "+" Icon on the Welcome Page
+
+Lisa: "I’m not sure why the '+' icon is here below the text box. It feels out of place, like it should be part of the input field."
+
+Observation: Lisa also struggles with the placement of the "+" icon, reinforcing the need to adjust its position.
+Task 3: Prioritize Family Members for the Trip
+
+Lisa: "This number... is it just their position? Oh, wait, I can change it. So, it’s for priority? A label would make that clearer."
+
+Observation: Lisa initially thinks the number is for ordering, not priority. Adding a clear label could prevent confusion.
+Task 4: Understand the Outline and Detailed Plan Pages
+
+Lisa: "These images don’t tell me much unless I click through... The plan itself is really basic. I’d like to see more details about what we’ll be doing."
+
+Observation: Lisa finds the outline vague and would like more details on the activities in the detailed plan.
+Task 5: Review the Recommendation Page
+
+Lisa: "These restaurant recommendations... Are they for this trip or future trips? It’s not clear why they’re here."
+
+Observation: Lisa doesn’t understand the purpose of the recommendations. Adding context to the page would help clarify its purpose.
+Task 6: Use the Voting Feature in the Family Chat
+
+Lisa: "I like the voting feature, but shouldn’t it be limited to the trip organizer? If everyone votes, it could get messy."
+
+Observation: Lisa suggests limiting voting to the organizer, reinforcing a change the team is considering.
+User 3: Ben, UQ Postgraduate Student
+Task 1: Sign-up and Join a Family Road Trip Plan
+
+Ben: "Okay, I see the 'Join' option, but where do I get the invitation link? There’s no clear place to generate it."
+
+Observation: Ben also struggles to understand how to generate the link, indicating a need for clearer instructions.
+Task 2: Use the "+" Icon on the Welcome Page
+
+Ben: "This plus sign below the text box is confusing. Why isn’t it to the side or inside the box?"
+
+Observation: Ben is unclear about the icon's placement, echoing feedback from other users.
+Task 3: Prioritize Family Members for the Trip
+
+Ben: "This number seems to be for sorting... but what does it mean exactly? Oh, I can adjust it for priority!"
+
+Observation: Ben figures out the priority sorting after some confusion, indicating that a label would improve clarity.
+Task 4: Understand the Outline and Detailed Plan Pages
+
+Ben: "The outline page doesn’t tell me much. I’d expect more details here, like timing or specific activities."
+
+Observation: Ben also finds the outline and detailed plan lacking in specific information about activities, supporting the need for more descriptions.
+Task 5: Review the Recommendation Page
+
+Ben: "Why are these restaurants being recommended? Are they based on where we’re going or just general recommendations?"
+
+Observation: Ben is unsure why recommendations are being made, reinforcing the need to add context or explanations.
+Task 6: Use the Voting Feature in the Family Chat
+
+Ben: "I can start a vote, but it would make more sense if only the trip leader could do that. Otherwise, things might get chaotic."
+
+Observation: Ben suggests limiting voting to the organizer, aligning with previous user feedback.
