@@ -184,7 +184,7 @@ via https://link.springer.com/chapter/10.1007/978-981-15-5780-4_8#citeas.
 
 **"Chat Manage" Interface**: Manages different conversations and groups in family chats, helping users view and manage communication information between family members.
 
-### User Test: Paper Testing for Low-Fidelity Prototypes (See Appendix C)
+### User Test: Paper Testing for Mid-Fidelity Prototypes (See Appendix C)
 
 Here is a summary of the feedback we received from our user tests, which we have incorporated into our high-fidelity prototype:<br/>
 Here's a table that outlines the key findings from the user tests of the mid-fidelity prototype and the corresponding key changes made for the transition to the high-fidelity prototype:<br/>
