@@ -144,9 +144,6 @@ When designing a family self-driving tour application, the team incorporated the
 
 In conclusion, while the design process has effectively addressed current ethical challenges, the dynamic nature of technology and its usage in family-oriented applications calls for continuous risk monitoring and improvement. Ensuring user privacy, promoting autonomy, combating bias, and fostering social connection are not one-time goals but ongoing commitments. By integrating flexible, adaptive solutions and staying proactive about risks, FamTrip can remain a trusted and ethical tool for family road trips into the future.
 
-Loke, L., & Matthews, B. (2020). Scaffolding of Interaction Design Education Towards Ethical Design Thinking. Available 
-via https://link.springer.com/chapter/10.1007/978-981-15-5780-4_8#citeas.
-
 ## Prototypes
 
 ### Low-Fidelity Prototypes
@@ -1061,7 +1058,8 @@ Mao, X., Zhuang, S., Koopman, B., & Zuccon, G. (2024). Dense retrieval with cont
 
 https://doi.org/10.1145/3626772.3657921 
 
-
+Loke, L., & Matthews, B. (2020). Scaffolding of Interaction Design Education Towards Ethical Design Thinking. Available 
+via https://link.springer.com/chapter/10.1007/978-981-15-5780-4_8#citeas.
 
 Liang, S., & Hu, H. (2023). Research on satisfaction of rural homestay tourism in Enshi Autonomous Prefecture of Hubei Province based on IPA Analysis Model. _Proceedings of the 2023 6th International Conference on E-Business, Information Management and Computer Science, 2022,_ 42–49.
 
