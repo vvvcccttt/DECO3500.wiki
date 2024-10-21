@@ -1116,13 +1116,8 @@ Liang, S., & Hu, H. (2023). Research on satisfaction of rural homestay tourism i
 **Objective:**
 To evaluate the usability and clarity of the family road trip planning app by testing with diverse users who will provide feedback on specific features. The test aims to identify issues in navigation, understanding of key features (plan creation, voting function, location sharing), and general usability.
 
-**Test Features:**
-1. Plan Creation and Overview Generation
-2. Voting Function in Family Chat
-3. Location Sharing in Family Chat
-4. Restaurant Recommendations on the "Recommend" Page
 **Testing Methodology:**
-The test will be conducted using paper prototypes (low-fidelity screens) and simulated real conversations between users to observe how they interact with the app, what issues they encounter, and how they communicate their challenges.
+The test will be conducted using paper prototypes (low-fidelity screens) and have conversations between users to observe how they interact with the app, what issues they encounter, and how they communicate their challenges.
 
 **User Test Plan (Paper Testing):**
 **Participants:**
