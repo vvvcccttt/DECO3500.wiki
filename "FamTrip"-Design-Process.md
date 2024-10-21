@@ -355,11 +355,40 @@ This interface shows the distance between the user and family members, making it
 
 
 ## Stand-up two
-In Stand Up 2, the team mainly completed the evaluation of the mid-fidelity prototype and finalized the design of the high-fidelity functional prototype.
+### **Project State Prior to Stand-up 2:**
 
-The project used the think-aloud method to evaluate the mid-fidelity prototype. The team invited members from three different households to participate in the evaluation of the mid-fidelity prototype. During the process, they described what they were doing and shared their opinions on the prototype.
+The team completed the development of a basic front-end webpage, reflecting the feedback and learnings from previous user tests (mid-fidelity stage).
+High-fidelity designs were produced based on the mid-fidelity feedback, focusing on user experience enhancements.
+Relevant documentation on user tests was updated and recorded in the project's WIKI.
+**Tasks Accomplished by Team Members:**
 
-Through user evaluations, the team found that users experienced confusion regarding features such as selecting travel destinations, inputting preferences, prioritizing order, the recommended attractions page, and the text box on the homepage. The team took these insights and incorporated them into the design of the high-fidelity prototype: the team modified the trip planning process (adding prompts for selecting a destination), optimized the preference input method (replacing text input with selectable options), used a more intuitive prioritization system, and adjusted visual design elements. Additionally, the team reconsidered whether the family chat and voting features were necessary to retain.
+* Front-End Developers (3 members): Each member was responsible for different components of the front-end design and implementation. This included layout design, interactive elements, and integration of user inputs.
+* High-Fidelity Design: One member was responsible for creating high-fidelity mockups and annotating them to ensure alignment with the user requirements.
+* Documentation and Support: One team member handled documentation, recording the process and updates on the WIKI. This member also supported the high-fidelity designer and ensured that the user tests were conducted and recorded accurately.
+
+### **Feedback from the Tutor during Stand-up 2:**
+
+**Price Preference Adjustment:**
+
+**Feedback:** The current system requires users to input their preferred spending amount for a family trip, which could be restrictive. Different cities and countries have varying cost levels, which might lead to unrealistic plans if users input low amounts for high-cost destinations.
+**Action:** Add an informational prompt that advises users on the average cost of living for their selected destination, guiding them to input a reasonable budget for the trip.
+**Multi-Country and Multi-City Travel Option:**
+
+**Feedback:** The app should allow families to select multiple countries and cities for their trip, as some families might prefer to visit multiple destinations.
+**Action:** Modify the plan creation feature to accommodate trips that span multiple cities and countries, enabling greater flexibility in travel planning.
+**Kid and Old Age Ranges:**
+
+**Feedback:** The current "Kid" and "Old" categories are too vague. There is no clear age boundary, leading to confusion about what age ranges constitute "kid" or "old."
+**Action:** Define and implement specific age ranges for the "Kid" and "Old" categories (e.g., 6-14 for "Kid" and 60+ for "Old"). This will provide clearer functionality and prevent misinterpretation by users.
+**Time Management in Presentation:**
+
+**Feedback:** The team did not manage time effectively during the stand-up, failing to cover all the planned features (e.g., Family Chat, Voting, and Share Location).
+**Action:** For the next Tradeshow, the team must practice and refine their presentation timing to ensure all features are covered. Greater focus on time management and concise communication will be key to a successful presentation.
+### **Next Steps:**
+
+**Implement Feedback:** Begin incorporating tutor feedback into the app's next development stage, particularly focusing on the adjustments to price preferences, multi-country/city planning, and clearly defining age ranges for users.
+**Refine Presentation Skills:** Prepare for the upcoming Tradeshow by ensuring time is properly allocated for each feature in the presentation, with a practice session to avoid going overtime.
+**Further User Testing:** Conduct additional high-fidelity user tests to ensure the feedback is adequately addressed and new features are functioning as expected.
 
 [Refer to the user evaluation details](https://github.com/vvvcccttt/DECO3500/wiki/%22FamTrip%22-Design-Process#user-test-paper-testing-for-mid-fidelity-prototypes-see-appendix-c)
 
