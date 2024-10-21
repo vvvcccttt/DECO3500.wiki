@@ -24,15 +24,12 @@ The 14 parts of the "FamTrip" Design Process Overview are:
 9. Functionalities Breakdown  
 10. Ethics  
 11. Prototypes  
-    - Sketches  
-    - Low-Fidelity Prototypes  
-    - User Test: Paper Testing for Low-Fidelity Prototypes (See Appendix C)  
+    - Low-Fidelity Prototypes    
     - Mid-Fidelity Prototypes  
+    - User Test: Paper Testing for Mid-Fidelity Prototypes (See Appendix C)  
+    - High-Fidelity Prototypes  
 12. Stand-up One  
-    - User Test: Paper Testing for Mid-Fidelity Prototypes  
-    - High-Fidelity Prototype  
-13. Stand-up Two  
-    - User Test: High-Fidelity Prototypes  
+13. Stand-up Two   
 14. Appendix:
     - Appendix A  
     - Appendix B  
